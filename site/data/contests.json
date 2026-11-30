@@ -1,672 +1,50 @@
 {
- "updatedAt": "2026-11-30T02:27:59Z",
+ "updatedAt": "2026-11-30T22:15:38Z",
  "sources": {
   "Codeforces": {
    "ok": true,
    "count": 4,
-   "checkedAt": "2026-11-30T02:27:59Z",
-   "lastSuccess": "2026-11-30T02:27:59Z"
+   "checkedAt": "2026-11-30T22:15:38Z",
+   "lastSuccess": "2026-11-30T22:15:38Z"
   },
   "AtCoder": {
    "ok": true,
    "count": 7,
-   "checkedAt": "2026-11-30T02:27:59Z",
-   "lastSuccess": "2026-11-30T02:27:59Z"
+   "checkedAt": "2026-11-30T22:15:38Z",
+   "lastSuccess": "2026-11-30T22:15:38Z"
   },
   "LeetCode": {
    "ok": true,
    "count": 2,
-   "checkedAt": "2026-11-30T02:27:59Z",
-   "lastSuccess": "2026-11-30T02:27:59Z"
+   "checkedAt": "2026-11-30T22:15:38Z",
+   "lastSuccess": "2026-11-30T22:15:38Z"
   },
   "CTFtime": {
    "ok": true,
    "count": 18,
-   "checkedAt": "2026-11-30T02:27:59Z",
-   "lastSuccess": "2026-11-30T02:27:59Z"
+   "checkedAt": "2026-11-30T22:15:38Z",
+   "lastSuccess": "2026-11-30T22:15:38Z"
   },
   "링커리어": {
    "ok": true,
-   "count": 61,
-   "checkedAt": "2026-11-30T02:27:59Z",
-   "lastSuccess": "2026-11-30T02:27:59Z"
+   "count": 47,
+   "checkedAt": "2026-11-30T22:15:38Z",
+   "lastSuccess": "2026-11-30T22:15:38Z"
   },
   "콘테스트코리아": {
    "ok": true,
-   "count": 13,
-   "checkedAt": "2026-11-30T02:27:59Z",
-   "lastSuccess": "2026-11-30T02:27:59Z"
+   "count": 8,
+   "checkedAt": "2026-11-30T22:15:38Z",
+   "lastSuccess": "2026-11-30T22:15:38Z"
   },
   "연례 대회": {
    "ok": true,
    "count": 9,
-   "checkedAt": "2026-11-30T02:27:59Z",
-   "lastSuccess": "2026-11-30T02:27:59Z"
+   "checkedAt": "2026-11-30T22:15:38Z",
+   "lastSuccess": "2026-11-30T22:15:38Z"
   }
  },
  "contests": [
-  {
-   "id": "lk-363177",
-   "source": "링커리어",
-   "cat": "contest",
-   "title": "2026 (사)한국화훼자조금협의회 30초 AI 영상 공모전",
-   "host": "(사)한국화훼자조금협의회",
-   "url": "https://linkareer.com/activity/363177",
-   "kind": "접수 마감",
-   "date": "2026-11-30T14:59:59Z",
-   "start": null,
-   "end": "2026-11-30T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null
-  },
-  {
-   "id": "ck-202611160042",
-   "source": "콘테스트코리아",
-   "cat": "contest",
-   "title": "2026 AI·데이터 기반 융복합 기업가정신 아이디어 공모전",
-   "host": "포스텍 산업경영공학과",
-   "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202611160042",
-   "kind": "접수 마감",
-   "date": "2026-11-30T14:59:59Z",
-   "start": null,
-   "end": "2026-11-30T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "참가 대상",
-     "value": "대학생"
-    },
-    {
-     "label": "참가비",
-     "value": "원문 확인"
-    },
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null,
-   "timeline": [
-    {
-     "label": "접수",
-     "start": "2026-09-29T15:00:00Z",
-     "end": "2026-11-30T14:59:59Z"
-    },
-    {
-     "label": "심사",
-     "start": "2026-09-29T15:00:00Z",
-     "end": "2026-11-30T14:59:59Z"
-    }
-   ]
-  },
-  {
-   "id": "lk-363760",
-   "source": "링커리어",
-   "cat": "ai",
-   "title": "2026 귀뚜라미 AI 숏폼 영상 챌린지",
-   "host": "귀뚜라미 보일러",
-   "url": "https://linkareer.com/activity/363760",
-   "kind": "접수 마감",
-   "date": "2026-11-30T14:59:59Z",
-   "start": null,
-   "end": "2026-11-30T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": "AI"
-  },
-  {
-   "id": "lk-363213",
-   "source": "링커리어",
-   "cat": "contest",
-   "title": "2026 김천 삼색이수 AI 영상·웹툰 공모전",
-   "host": "삼색이수상권상인 협동조합",
-   "url": "https://linkareer.com/activity/363213",
-   "kind": "접수 마감",
-   "date": "2026-11-30T14:59:59Z",
-   "start": null,
-   "end": "2026-11-30T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null
-  },
-  {
-   "id": "lk-362988",
-   "source": "링커리어",
-   "cat": "ai",
-   "title": "2026 대구 로컬AI그라운드 - 지역문제 해결형 AI활용 경진대회 공모전",
-   "host": "대구광역시",
-   "url": "https://linkareer.com/activity/362988",
-   "kind": "접수 마감",
-   "date": "2026-11-30T14:59:59Z",
-   "start": null,
-   "end": "2026-11-30T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": "AI"
-  },
-  {
-   "id": "ck-202611220001",
-   "source": "콘테스트코리아",
-   "cat": "ai",
-   "title": "2026 대구 로컬AI그라운드 지역문제 해결형 AI활용 경진대회",
-   "host": "대구광역시, 대구창조경제혁신센터",
-   "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202611220001",
-   "kind": "접수 마감",
-   "date": "2026-11-30T14:59:59Z",
-   "start": null,
-   "end": "2026-11-30T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "참가 대상",
-     "value": "누구나, 유치원, 초등학생, 중학생, 고등학생, 대학생, 대학원생, 일반인, 외국인"
-    },
-    {
-     "label": "참가비",
-     "value": "원문 확인"
-    },
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": "AI",
-   "timeline": [
-    {
-     "label": "접수",
-     "start": "2026-11-05T15:00:00Z",
-     "end": "2026-11-30T14:59:59Z"
-    },
-    {
-     "label": "심사",
-     "start": "2026-11-30T15:00:00Z",
-     "end": "2027-01-29T14:59:59Z"
-    },
-    {
-     "label": "발표",
-     "start": "2027-01-28T15:00:00Z",
-     "end": "2027-01-29T14:59:59Z"
-    }
-   ]
-  },
-  {
-   "id": "lk-360717",
-   "source": "링커리어",
-   "cat": "contest",
-   "title": "2026 문경시 관광 AI 영상 공모전",
-   "host": "(주)슬레이트미디어",
-   "url": "https://linkareer.com/activity/360717",
-   "kind": "접수 마감",
-   "date": "2026-11-30T14:59:59Z",
-   "start": null,
-   "end": "2026-11-30T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null
-  },
-  {
-   "id": "ck-202611090018",
-   "source": "콘테스트코리아",
-   "cat": "ai",
-   "title": "2026 창업도시 프로젝트 <지역문제 해결형 AI활용 경진대회>",
-   "host": "대구광역시, 대구창조경제혁신센터",
-   "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202611090018",
-   "kind": "접수 마감",
-   "date": "2026-11-30T14:59:59Z",
-   "start": null,
-   "end": "2026-11-30T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "참가 대상",
-     "value": "누구나, 유치원, 초등학생, 중학생, 고등학생, 대학생, 대학원생, 일반인, 외국인"
-    },
-    {
-     "label": "참가비",
-     "value": "원문 확인"
-    },
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": "AI",
-   "timeline": [
-    {
-     "label": "접수",
-     "start": "2026-11-05T15:00:00Z",
-     "end": "2026-11-30T14:59:59Z"
-    },
-    {
-     "label": "심사",
-     "start": "2026-11-30T15:00:00Z",
-     "end": "2027-01-29T14:59:59Z"
-    },
-    {
-     "label": "발표",
-     "start": "2027-01-28T15:00:00Z",
-     "end": "2027-01-29T14:59:59Z"
-    }
-   ]
-  },
-  {
-   "id": "lk-314144",
-   "source": "링커리어",
-   "cat": "contest",
-   "title": "2026 통영관광개발공사 제5회 통영관광 전국사진 공모전",
-   "host": "통영관광개발공사",
-   "url": "https://linkareer.com/activity/314144",
-   "kind": "접수 마감",
-   "date": "2026-11-30T14:59:59Z",
-   "start": null,
-   "end": "2026-11-30T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null
-  },
-  {
-   "id": "lk-365986",
-   "source": "링커리어",
-   "cat": "contest",
-   "title": "2026 통합데이터플랫폼(원-윈도우) 활용 아이디어 기획 공모전",
-   "host": "과학기술정보통신부",
-   "url": "https://linkareer.com/activity/365986",
-   "kind": "접수 마감",
-   "date": "2026-11-30T14:59:59Z",
-   "start": null,
-   "end": "2026-11-30T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null
-  },
-  {
-   "id": "lk-365981",
-   "source": "링커리어",
-   "cat": "hack",
-   "title": "2026 포항 MICE 창업 해커톤",
-   "host": "포항시",
-   "url": "https://linkareer.com/activity/365981",
-   "kind": "접수 마감",
-   "date": "2026-11-30T14:59:59Z",
-   "start": null,
-   "end": "2026-11-30T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null
-  },
-  {
-   "id": "lk-365425",
-   "source": "링커리어",
-   "cat": "contest",
-   "title": "[강원연구개발지원단] 2026 강원 차세대 과학전문가상 공모전",
-   "host": "강원연구개발지원단",
-   "url": "https://linkareer.com/activity/365425",
-   "kind": "접수 마감",
-   "date": "2026-11-30T14:59:59Z",
-   "start": null,
-   "end": "2026-11-30T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null
-  },
-  {
-   "id": "lk-363787",
-   "source": "링커리어",
-   "cat": "ai",
-   "title": "[공모전 TALK] AI 숏폼으로 상금 도전! 귀뚜라미 챌린지",
-   "host": "귀뚜라미",
-   "url": "https://linkareer.com/activity/363787",
-   "kind": "접수 마감",
-   "date": "2026-11-30T14:59:59Z",
-   "start": null,
-   "end": "2026-11-30T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": "AI"
-  },
-  {
-   "id": "lk-359793",
-   "source": "링커리어",
-   "cat": "contest",
-   "title": "[제3회] 매경 AI 광고 공모전 대한민국 AI 광고대상",
-   "host": "매경미디어",
-   "url": "https://linkareer.com/activity/359793",
-   "kind": "접수 마감",
-   "date": "2026-11-30T14:59:59Z",
-   "start": null,
-   "end": "2026-11-30T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null
-  },
-  {
-   "id": "lk-359512",
-   "source": "링커리어",
-   "cat": "contest",
-   "title": "[제3회] 매경 AI 광고 공모전 대한민국 AI 광고대상",
-   "host": "(주)오레이어(O'Layer corp)",
-   "url": "https://linkareer.com/activity/359512",
-   "kind": "접수 마감",
-   "date": "2026-11-30T14:59:59Z",
-   "start": null,
-   "end": "2026-11-30T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null
-  },
-  {
-   "id": "ck-202610270002",
-   "source": "콘테스트코리아",
-   "cat": "contest",
-   "title": "[한국프로세스혁신협회] 2026 AI 서비스 기획 공모전",
-   "host": "한국프로세스혁신협회",
-   "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202610270002",
-   "kind": "접수 마감",
-   "date": "2026-11-30T14:59:59Z",
-   "start": null,
-   "end": "2026-11-30T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "참가 대상",
-     "value": "대학생, 대학원생, 일반인"
-    },
-    {
-     "label": "참가비",
-     "value": "원문 확인"
-    },
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null,
-   "timeline": [
-    {
-     "label": "접수",
-     "start": "2026-10-25T15:00:00Z",
-     "end": "2026-11-30T14:59:59Z"
-    },
-    {
-     "label": "심사",
-     "start": "2026-10-25T15:00:00Z",
-     "end": "2026-11-30T14:59:59Z"
-    },
-    {
-     "label": "발표",
-     "start": "2027-01-29T15:00:00Z",
-     "end": "2027-01-30T14:59:59Z"
-    }
-   ]
-  },
-  {
-   "id": "lk-363048",
-   "source": "링커리어",
-   "cat": "contest",
-   "title": "제12회 수원시 건강한 내-일, 행복한 내일 (AI동영상) 공모전",
-   "host": "수원시비정규직노동자복지센터",
-   "url": "https://linkareer.com/activity/363048",
-   "kind": "접수 마감",
-   "date": "2026-11-30T14:59:59Z",
-   "start": null,
-   "end": "2026-11-30T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null
-  },
-  {
-   "id": "ck-202611200010",
-   "source": "콘테스트코리아",
-   "cat": "contest",
-   "title": "제1회 통합데이터플랫폼(원-윈도우) 활용 아이디어 공모전",
-   "host": "과학기술정보통신부",
-   "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202611200010",
-   "kind": "접수 마감",
-   "date": "2026-11-30T14:59:59Z",
-   "start": null,
-   "end": "2026-11-30T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "참가 대상",
-     "value": "누구나, 유치원, 초등학생, 중학생, 고등학생, 대학생, 대학원생, 일반인, 외국인"
-    },
-    {
-     "label": "참가비",
-     "value": "원문 확인"
-    },
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null,
-   "timeline": [
-    {
-     "label": "접수",
-     "start": "2026-11-11T15:00:00Z",
-     "end": "2026-11-30T14:59:59Z"
-    },
-    {
-     "label": "심사",
-     "start": "2026-11-30T15:00:00Z",
-     "end": "2026-12-09T14:59:59Z"
-    },
-    {
-     "label": "발표",
-     "start": "2026-12-09T15:00:00Z",
-     "end": "2026-12-10T14:59:59Z"
-    }
-   ]
-  },
   {
    "id": "cf-2286",
    "source": "Codeforces",
@@ -2090,6 +1468,35 @@
    "tag": null
   },
   {
+   "id": "lk-367844",
+   "source": "링커리어",
+   "cat": "hack",
+   "title": "[짓다 해커톤] NEXT GEUMSAN 중부대 AI 해커톤 12/15~16",
+   "host": "팀모노리스",
+   "url": "https://linkareer.com/activity/367844",
+   "kind": "접수 마감",
+   "date": "2026-12-13T14:59:59Z",
+   "start": null,
+   "end": "2026-12-13T14:59:59Z",
+   "allDay": true,
+   "meta": [
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "원문 확인"
+    },
+    {
+     "label": "팀 구성",
+     "value": "원문 확인"
+    }
+   ],
+   "summary": "",
+   "tag": null
+  },
+  {
    "id": "lk-359442",
    "source": "링커리어",
    "cat": "contest",
@@ -2199,6 +1606,35 @@
      "end": "2026-12-31T14:59:59Z"
     }
    ]
+  },
+  {
+   "id": "lk-367864",
+   "source": "링커리어",
+   "cat": "contest",
+   "title": "상상초월 무비대작전! · 제1회 RAYPLE AI 콘텐츠 공모전",
+   "host": "주식회사 님에이아이",
+   "url": "https://linkareer.com/activity/367864",
+   "kind": "접수 마감",
+   "date": "2026-12-15T14:59:59Z",
+   "start": null,
+   "end": "2026-12-15T14:59:59Z",
+   "allDay": true,
+   "meta": [
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "원문 확인"
+    },
+    {
+     "label": "팀 구성",
+     "value": "원문 확인"
+    }
+   ],
+   "summary": "",
+   "tag": null
   },
   {
    "id": "lk-367212",
@@ -3188,35 +2624,6 @@
    "title": "[청년 콘텐츠 공모전] 《인간인 줄 알았는데, AI였습니다.》",
    "host": "루프웍스",
    "url": "https://linkareer.com/activity/355997",
-   "kind": "접수 마감",
-   "date": "2027-01-10T14:59:59Z",
-   "start": null,
-   "end": "2027-01-10T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null
-  },
-  {
-   "id": "lk-366078",
-   "source": "링커리어",
-   "cat": "contest",
-   "title": "제1회 멜로이 대학생 AI 채팅 콘텐츠 공모전",
-   "host": "네오사피엔스 주식회사",
-   "url": "https://linkareer.com/activity/366078",
    "kind": "접수 마감",
    "date": "2027-01-10T14:59:59Z",
    "start": null,
