@@ -1,47 +1,47 @@
 {
- "updatedAt": "2026-12-02T06:44:28Z",
+ "updatedAt": "2026-12-02T16:35:53Z",
  "sources": {
   "Codeforces": {
    "ok": true,
    "count": 4,
-   "checkedAt": "2026-12-02T06:44:28Z",
-   "lastSuccess": "2026-12-02T06:44:28Z"
+   "checkedAt": "2026-12-02T16:35:53Z",
+   "lastSuccess": "2026-12-02T16:35:53Z"
   },
   "AtCoder": {
    "ok": true,
-   "count": 8,
-   "checkedAt": "2026-12-02T06:44:28Z",
-   "lastSuccess": "2026-12-02T06:44:28Z"
+   "count": 9,
+   "checkedAt": "2026-12-02T16:35:53Z",
+   "lastSuccess": "2026-12-02T16:35:53Z"
   },
   "LeetCode": {
    "ok": true,
    "count": 2,
-   "checkedAt": "2026-12-02T06:44:28Z",
-   "lastSuccess": "2026-12-02T06:44:28Z"
+   "checkedAt": "2026-12-02T16:35:53Z",
+   "lastSuccess": "2026-12-02T16:35:53Z"
   },
   "CTFtime": {
    "ok": true,
    "count": 19,
-   "checkedAt": "2026-12-02T06:44:28Z",
-   "lastSuccess": "2026-12-02T06:44:28Z"
+   "checkedAt": "2026-12-02T16:35:53Z",
+   "lastSuccess": "2026-12-02T16:35:53Z"
   },
   "링커리어": {
    "ok": true,
-   "count": 56,
-   "checkedAt": "2026-12-02T06:44:28Z",
-   "lastSuccess": "2026-12-02T06:44:28Z"
+   "count": 57,
+   "checkedAt": "2026-12-02T16:35:53Z",
+   "lastSuccess": "2026-12-02T16:35:53Z"
   },
   "콘테스트코리아": {
    "ok": true,
    "count": 7,
-   "checkedAt": "2026-12-02T06:44:28Z",
-   "lastSuccess": "2026-12-02T06:44:28Z"
+   "checkedAt": "2026-12-02T16:35:53Z",
+   "lastSuccess": "2026-12-02T16:35:53Z"
   },
   "연례 대회": {
    "ok": true,
    "count": 9,
-   "checkedAt": "2026-12-02T06:44:28Z",
-   "lastSuccess": "2026-12-02T06:44:28Z"
+   "checkedAt": "2026-12-02T16:35:53Z",
+   "lastSuccess": "2026-12-02T16:35:53Z"
   }
  },
  "contests": [
@@ -614,6 +614,35 @@
      "end": "2026-12-31T14:59:59Z"
     }
    ]
+  },
+  {
+   "id": "lk-368577",
+   "source": "링커리어",
+   "cat": "contest",
+   "title": "한국건강증진개발원 X 한국해양교통안전공단 음주폐해예방 공동캠페인",
+   "host": "링커리어",
+   "url": "https://linkareer.com/activity/368577",
+   "kind": "접수 마감",
+   "date": "2026-12-06T14:59:59Z",
+   "start": null,
+   "end": "2026-12-06T14:59:59Z",
+   "allDay": true,
+   "meta": [
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "원문 확인"
+    },
+    {
+     "label": "팀 구성",
+     "value": "원문 확인"
+    }
+   ],
+   "summary": "",
+   "tag": null
   },
   {
    "id": "lk-366175",
@@ -1268,35 +1297,6 @@
      "end": "2026-12-19T14:59:59Z"
     }
    ]
-  },
-  {
-   "id": "lk-367572",
-   "source": "링커리어",
-   "cat": "contest",
-   "title": "[대상 100만원] ⌜AI 안씀 공모전⌟ ✏️이번만큼은 '직접' 써볼게",
-   "host": "theloginlab | 로그인 연구소",
-   "url": "https://linkareer.com/activity/367572",
-   "kind": "접수 마감",
-   "date": "2026-12-12T14:59:59Z",
-   "start": null,
-   "end": "2026-12-12T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null
   },
   {
    "id": "lk-366610",
@@ -2152,6 +2152,35 @@
    "tag": "AI"
   },
   {
+   "id": "lk-368649",
+   "source": "링커리어",
+   "cat": "contest",
+   "title": "더마드라이 AI디어 영상 광고 공모전",
+   "host": "(주)트루석세스헬스앤메디컬",
+   "url": "https://linkareer.com/activity/368649",
+   "kind": "접수 마감",
+   "date": "2026-12-20T14:59:59Z",
+   "start": null,
+   "end": "2026-12-20T14:59:59Z",
+   "allDay": true,
+   "meta": [
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "원문 확인"
+    },
+    {
+     "label": "팀 구성",
+     "value": "원문 확인"
+    }
+   ],
+   "summary": "",
+   "tag": null
+  },
+  {
    "id": "lk-365596",
    "source": "링커리어",
    "cat": "contest",
@@ -2274,6 +2303,38 @@
    ],
    "summary": "After coming together with an amazing run in 2026, the team at idktheflag is excited to announce our first, end of year CTF! Categories will include Crypto, Pwn, Rev, Forensics, OSINT and NOT Web (maybe)! We've taken a lot of care to ensure each challenge we put out is original and not slopped with AI. Likewise, we will take a stance against fully autonomou…",
    "tag": "CTF"
+  },
+  {
+   "id": "atc-abc490",
+   "source": "AtCoder",
+   "cat": "algo",
+   "title": "AtCoder Goods Programming Contest (AtCoder Beginner Contest 490)",
+   "host": "AtCoder",
+   "url": "https://atcoder.jp/contests/abc490",
+   "kind": "대회일",
+   "date": "2026-12-26T12:00:00Z",
+   "start": "2026-12-26T12:00:00Z",
+   "end": "2026-12-26T13:40:00Z",
+   "allDay": false,
+   "meta": [
+    {
+     "label": "진행 시간",
+     "value": "1시간 40분"
+    },
+    {
+     "label": "진행 방식",
+     "value": "온라인"
+    },
+    {
+     "label": "레이팅 범위",
+     "value": "- 1999"
+    },
+    {
+     "label": "팀 구성",
+     "value": "개인"
+    }
+   ],
+   "summary": ""
   },
   {
    "id": "atc-agc081",
