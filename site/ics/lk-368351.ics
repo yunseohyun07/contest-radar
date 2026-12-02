@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//contest-radar//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:[충주] FLIP 48 충주: 48시간 지역 문제해결 해커
+ 톤 참가자 모집 (대상 200만원\, ~12/14)
+X-WR-TIMEZONE:Asia/Seoul
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:lk-368351@contest-radar
+DTSTAMP:20261202T064428Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:[접수 마감] [충주] FLIP 48 충주: 48시간 지역 문제
+ 해결 해커톤 참가자 모집 (대상 200만원\, ~12/14)
+URL:https://linkareer.com/activity/368351
+DESCRIPTION:뉴키즈인베스트먼트\nhttps://linkareer.com/activity/3
+ 68351
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3일 전: [충주] FLIP 48 충주: 48시간 지역 문제해
+ 결 해커톤 참가자 모집 (대상 200만원\, ~12/14)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:하루 전: [충주] FLIP 48 충주: 48시간 지역 문제
+ 해결 해커톤 참가자 모집 (대상 200만원\, ~12/14)
+END:VALARM
+END:VEVENT
+END:VCALENDAR
