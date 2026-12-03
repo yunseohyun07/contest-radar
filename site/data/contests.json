@@ -1,47 +1,47 @@
 {
- "updatedAt": "2026-12-03T11:10:24Z",
+ "updatedAt": "2026-12-03T20:52:39Z",
  "sources": {
   "Codeforces": {
    "ok": true,
    "count": 4,
-   "checkedAt": "2026-12-03T11:10:24Z",
-   "lastSuccess": "2026-12-03T11:10:24Z"
+   "checkedAt": "2026-12-03T20:52:39Z",
+   "lastSuccess": "2026-12-03T20:52:39Z"
   },
   "AtCoder": {
    "ok": true,
    "count": 9,
-   "checkedAt": "2026-12-03T11:10:24Z",
-   "lastSuccess": "2026-12-03T11:10:24Z"
+   "checkedAt": "2026-12-03T20:52:39Z",
+   "lastSuccess": "2026-12-03T20:52:39Z"
   },
   "LeetCode": {
    "ok": true,
    "count": 2,
-   "checkedAt": "2026-12-03T11:10:24Z",
-   "lastSuccess": "2026-12-03T11:10:24Z"
+   "checkedAt": "2026-12-03T20:52:39Z",
+   "lastSuccess": "2026-12-03T20:52:39Z"
   },
   "CTFtime": {
    "ok": true,
    "count": 18,
-   "checkedAt": "2026-12-03T11:10:24Z",
-   "lastSuccess": "2026-12-03T11:10:24Z"
+   "checkedAt": "2026-12-03T20:52:39Z",
+   "lastSuccess": "2026-12-03T20:52:39Z"
   },
   "링커리어": {
    "ok": true,
    "count": 63,
-   "checkedAt": "2026-12-03T11:10:24Z",
-   "lastSuccess": "2026-12-03T11:10:24Z"
+   "checkedAt": "2026-12-03T20:52:39Z",
+   "lastSuccess": "2026-12-03T20:52:39Z"
   },
   "콘테스트코리아": {
    "ok": true,
    "count": 8,
-   "checkedAt": "2026-12-03T11:10:24Z",
-   "lastSuccess": "2026-12-03T11:10:24Z"
+   "checkedAt": "2026-12-03T20:52:39Z",
+   "lastSuccess": "2026-12-03T20:52:39Z"
   },
   "연례 대회": {
    "ok": true,
    "count": 9,
-   "checkedAt": "2026-12-03T11:10:24Z",
-   "lastSuccess": "2026-12-03T11:10:24Z"
+   "checkedAt": "2026-12-03T20:52:39Z",
+   "lastSuccess": "2026-12-03T20:52:39Z"
   }
  },
  "contests": [
@@ -406,7 +406,7 @@
      "value": "원문 확인"
     }
    ],
-   "summary": "OpenPandora Arena's first public event. Story-driven jeopardy challenges built from real CTF war stories — crypto, forensics, reversing, web, misc and OSINT. Teams of up to 6. New players welcome. Teams play at three levels — pure human, human-led with AI help, and fully AI-run — each level with its own records, and every level's winners earn the same prize…",
+   "summary": "OpenPandora Arena's first public event. Story-driven jeopardy challenges built from real CTF war stories — crypto, forensics, reversing, web, pwn and misc. Teams of up to 6. New players welcome. Teams play at three levels — pure human, human-led with AI help, and fully AI-run — each level with its own records. No cash prizes this round — each level's winner…",
    "tag": "CTF"
   },
   {
@@ -2050,7 +2050,7 @@
      "value": "77.38"
     }
    ],
-   "summary": "BackdoorCTF is the flagship event of InfoSecIITR. Categories will include Pwn, Rev, Web, Crypto, Forensics, Misc Discord invite for the competition is https://discord.gg/chHtsSTQ2 Supported by our Sponsors: Infrastructure Sponsored by: - Google Cloud (https://goo.gle/ctfsponsorship) Other Sponsors for BackdoorCTF 2026 will be announced soon. Happy Hacking!",
+   "summary": "BackdoorCTF is the flagship event of InfoSecIITR. Categories will include Pwn, Rev, Web, Crypto, Forensics, Misc Discord invite for the competition is https://discord.gg/chHtsSTQ2 Supported by our Sponsors: Infra sponsored by <a href=\"https://goo.gle/ctfsponsorship\">goo.gle/ctfsponsorship</a> Other Sponsors for BackdoorCTF 2026 will be announced soon. Happy…",
    "tag": "CTF"
   },
   {
