@@ -1,87 +1,50 @@
 {
- "updatedAt": "2026-12-02T16:35:53Z",
+ "updatedAt": "2026-12-03T11:10:24Z",
  "sources": {
   "Codeforces": {
    "ok": true,
    "count": 4,
-   "checkedAt": "2026-12-02T16:35:53Z",
-   "lastSuccess": "2026-12-02T16:35:53Z"
+   "checkedAt": "2026-12-03T11:10:24Z",
+   "lastSuccess": "2026-12-03T11:10:24Z"
   },
   "AtCoder": {
    "ok": true,
    "count": 9,
-   "checkedAt": "2026-12-02T16:35:53Z",
-   "lastSuccess": "2026-12-02T16:35:53Z"
+   "checkedAt": "2026-12-03T11:10:24Z",
+   "lastSuccess": "2026-12-03T11:10:24Z"
   },
   "LeetCode": {
    "ok": true,
    "count": 2,
-   "checkedAt": "2026-12-02T16:35:53Z",
-   "lastSuccess": "2026-12-02T16:35:53Z"
+   "checkedAt": "2026-12-03T11:10:24Z",
+   "lastSuccess": "2026-12-03T11:10:24Z"
   },
   "CTFtime": {
    "ok": true,
-   "count": 19,
-   "checkedAt": "2026-12-02T16:35:53Z",
-   "lastSuccess": "2026-12-02T16:35:53Z"
+   "count": 18,
+   "checkedAt": "2026-12-03T11:10:24Z",
+   "lastSuccess": "2026-12-03T11:10:24Z"
   },
   "링커리어": {
    "ok": true,
-   "count": 57,
-   "checkedAt": "2026-12-02T16:35:53Z",
-   "lastSuccess": "2026-12-02T16:35:53Z"
+   "count": 63,
+   "checkedAt": "2026-12-03T11:10:24Z",
+   "lastSuccess": "2026-12-03T11:10:24Z"
   },
   "콘테스트코리아": {
    "ok": true,
-   "count": 7,
-   "checkedAt": "2026-12-02T16:35:53Z",
-   "lastSuccess": "2026-12-02T16:35:53Z"
+   "count": 8,
+   "checkedAt": "2026-12-03T11:10:24Z",
+   "lastSuccess": "2026-12-03T11:10:24Z"
   },
   "연례 대회": {
    "ok": true,
    "count": 9,
-   "checkedAt": "2026-12-02T16:35:53Z",
-   "lastSuccess": "2026-12-02T16:35:53Z"
+   "checkedAt": "2026-12-03T11:10:24Z",
+   "lastSuccess": "2026-12-03T11:10:24Z"
   }
  },
  "contests": [
-  {
-   "id": "ctf-3509",
-   "source": "CTFtime",
-   "cat": "ai",
-   "title": "2026 Qiangwang Challenge on Cyber Mimic Defense Finals",
-   "host": "LoveFromMimic",
-   "url": "https://ctftime.org/event/3509/",
-   "kind": "대회일",
-   "date": "2026-12-03T04:00:00Z",
-   "start": "2026-12-03T04:00:00Z",
-   "end": "2026-12-06T04:00:00Z",
-   "allDay": false,
-   "meta": [
-    {
-     "label": "형식",
-     "value": "Hack quest"
-    },
-    {
-     "label": "진행 방식",
-     "value": "오프라인 · Nanjing, China"
-    },
-    {
-     "label": "참가 자격",
-     "value": "누구나"
-    },
-    {
-     "label": "진행 시간",
-     "value": "3일"
-    },
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "The 2026 Qiangwang Challenge on Cyber Mimic Defense Finals is the on-site final round of the 9th Qiangwang International Elite Challenge on Cyber Mimic Defense in Nanjing, China. Qualified and invited teams conduct security research on physical targets within the competition scope across six tracks. Judges evaluate the teams’ technical reports under the com…",
-   "tag": "CTF"
-  },
   {
    "id": "ctf-3518",
    "source": "CTFtime",
@@ -620,7 +583,7 @@
    "source": "링커리어",
    "cat": "contest",
    "title": "한국건강증진개발원 X 한국해양교통안전공단 음주폐해예방 공동캠페인",
-   "host": "링커리어",
+   "host": "한국건강증진개발원 X 한국해양교통안전공단",
    "url": "https://linkareer.com/activity/368577",
    "kind": "접수 마감",
    "date": "2026-12-06T14:59:59Z",
@@ -1299,6 +1262,64 @@
    ]
   },
   {
+   "id": "lk-368794",
+   "source": "링커리어",
+   "cat": "hack",
+   "title": "[HACK:ON] AI 게임 해커톤 2026, 로블록스·마인크래프트로 우리 동네 축제 만들기",
+   "host": "해커온",
+   "url": "https://linkareer.com/activity/368794",
+   "kind": "접수 마감",
+   "date": "2026-12-12T14:59:59Z",
+   "start": null,
+   "end": "2026-12-12T14:59:59Z",
+   "allDay": true,
+   "meta": [
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "원문 확인"
+    },
+    {
+     "label": "팀 구성",
+     "value": "원문 확인"
+    }
+   ],
+   "summary": "",
+   "tag": null
+  },
+  {
+   "id": "lk-367572",
+   "source": "링커리어",
+   "cat": "contest",
+   "title": "[대상 100만원] ⌜AI 안씀 공모전⌟ ✏️이번만큼은 '직접' 써볼게",
+   "host": "theloginlab | 로그인 연구소",
+   "url": "https://linkareer.com/activity/367572",
+   "kind": "접수 마감",
+   "date": "2026-12-12T14:59:59Z",
+   "start": null,
+   "end": "2026-12-12T14:59:59Z",
+   "allDay": true,
+   "meta": [
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "원문 확인"
+    },
+    {
+     "label": "팀 구성",
+     "value": "원문 확인"
+    }
+   ],
+   "summary": "",
+   "tag": null
+  },
+  {
    "id": "lk-366610",
    "source": "링커리어",
    "cat": "contest",
@@ -1416,6 +1437,35 @@
    ],
    "summary": "",
    "tag": "AI"
+  },
+  {
+   "id": "lk-368792",
+   "source": "링커리어",
+   "cat": "contest",
+   "title": "AI게임·아트페스타 대학생디지털아트 공모전 with NACI",
+   "host": "AI게임·아트페스타 조직위원회",
+   "url": "https://linkareer.com/activity/368792",
+   "kind": "접수 마감",
+   "date": "2026-12-13T14:59:59Z",
+   "start": null,
+   "end": "2026-12-13T14:59:59Z",
+   "allDay": true,
+   "meta": [
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "원문 확인"
+    },
+    {
+     "label": "팀 구성",
+     "value": "원문 확인"
+    }
+   ],
+   "summary": "",
+   "tag": null
   },
   {
    "id": "lk-368498",
@@ -1651,6 +1701,35 @@
    "title": "[충주] FLIP 48 충주: 48시간 지역 문제해결 해커톤 참가자 모집 (대상 200만원, ~12/14)",
    "host": "뉴키즈인베스트먼트",
    "url": "https://linkareer.com/activity/368351",
+   "kind": "접수 마감",
+   "date": "2026-12-14T14:59:59Z",
+   "start": null,
+   "end": "2026-12-14T14:59:59Z",
+   "allDay": true,
+   "meta": [
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "원문 확인"
+    },
+    {
+     "label": "팀 구성",
+     "value": "원문 확인"
+    }
+   ],
+   "summary": "",
+   "tag": null
+  },
+  {
+   "id": "lk-368742",
+   "source": "링커리어",
+   "cat": "contest",
+   "title": "경남관광 AI콘텐츠 사진·영상 공모전",
+   "host": "디지틀조선",
+   "url": "https://linkareer.com/activity/368742",
    "kind": "접수 마감",
    "date": "2026-12-14T14:59:59Z",
    "start": null,
@@ -2181,6 +2260,35 @@
    "tag": null
   },
   {
+   "id": "lk-368456",
+   "source": "링커리어",
+   "cat": "contest",
+   "title": "더마드라이 AI디어 영상 광고 공모전",
+   "host": "(주)트루석세스헬스앤메디컬",
+   "url": "https://linkareer.com/activity/368456",
+   "kind": "접수 마감",
+   "date": "2026-12-20T14:59:59Z",
+   "start": null,
+   "end": "2026-12-20T14:59:59Z",
+   "allDay": true,
+   "meta": [
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "원문 확인"
+    },
+    {
+     "label": "팀 구성",
+     "value": "원문 확인"
+    }
+   ],
+   "summary": "",
+   "tag": null
+  },
+  {
    "id": "lk-365596",
    "source": "링커리어",
    "cat": "contest",
@@ -2542,6 +2650,35 @@
    "tag": null
   },
   {
+   "id": "lk-368880",
+   "source": "링커리어",
+   "cat": "ai",
+   "title": "2026 AMT 크리스마스 AI 음악 챌린지 – 신나는 크리스마스",
+   "host": "프롬프트뱅크",
+   "url": "https://linkareer.com/activity/368880",
+   "kind": "접수 마감",
+   "date": "2026-12-31T14:59:59Z",
+   "start": null,
+   "end": "2026-12-31T14:59:59Z",
+   "allDay": true,
+   "meta": [
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "원문 확인"
+    },
+    {
+     "label": "팀 구성",
+     "value": "원문 확인"
+    }
+   ],
+   "summary": "",
+   "tag": "AI"
+  },
+  {
    "id": "lk-363354",
    "source": "링커리어",
    "cat": "contest",
@@ -2694,12 +2831,12 @@
    "tag": "CTF"
   },
   {
-   "id": "lk-368430",
-   "source": "링커리어",
+   "id": "ck-202612020036",
+   "source": "콘테스트코리아",
    "cat": "hack",
-   "title": "[데이콘] 월간 해커톤: HUMAN IN THE LOOP(~01/04)",
-   "host": "데이콘 주식회사",
-   "url": "https://linkareer.com/activity/368430",
+   "title": "[데이콘] 월간 해커톤: HUMAN IN THE LOOP",
+   "host": "데이콘",
+   "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612020036",
    "kind": "접수 마감",
    "date": "2027-01-04T14:59:59Z",
    "start": null,
@@ -2707,11 +2844,15 @@
    "allDay": true,
    "meta": [
     {
-     "label": "상금",
+     "label": "참가 대상",
+     "value": "유치원, 초등학생, 중학생, 대학생, 대학원생, 일반인, 외국인"
+    },
+    {
+     "label": "참가비",
      "value": "원문 확인"
     },
     {
-     "label": "참가 자격",
+     "label": "상금",
      "value": "원문 확인"
     },
     {
@@ -2720,7 +2861,24 @@
     }
    ],
    "summary": "",
-   "tag": null
+   "tag": null,
+   "timeline": [
+    {
+     "label": "접수",
+     "start": "2026-12-01T15:00:00Z",
+     "end": "2027-01-04T14:59:59Z"
+    },
+    {
+     "label": "심사",
+     "start": "2027-01-04T15:00:00Z",
+     "end": "2027-01-29T14:59:59Z"
+    },
+    {
+     "label": "발표",
+     "start": "2027-01-28T15:00:00Z",
+     "end": "2027-01-29T14:59:59Z"
+    }
+   ]
   },
   {
    "id": "lk-367347",
