@@ -2,32 +2,31 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//contest-radar//KO
 CALSCALE:GREGORIAN
-X-WR-CALNAME:[매일경제] 매경 AladdinX AI 창업경진대회 (총 
- 상금 1\,700만원)
+X-WR-CALNAME:[매일경제] 매경 AladdinX AI 창업경진대회
 X-WR-TIMEZONE:Asia/Seoul
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:lk-368058@contest-radar
-DTSTAMP:20261203T205239Z
+UID:ck-202612010019@contest-radar
+DTSTAMP:20261204T103137Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:[접수 마감] [매일경제] 매경 AladdinX AI 창업경진대
- 회 (총 상금 1\,700만원)
-URL:https://linkareer.com/activity/368058
-DESCRIPTION:주식회사 고투엑스코리아\nhttps://linkareer.com/act
- ivity/368058
+ 회
+URL:https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=0314100
+ 01&str_no=202612010019
+DESCRIPTION:매일경제\nhttps://www.contestkorea.com/sub/view.php?int_g
+ bn=1&Txt_bcode=031410001&str_no=202612010019
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
-DESCRIPTION:3일 전: [매일경제] 매경 AladdinX AI 창업경진대
- 회 (총 상금 1\,700만원)
+DESCRIPTION:3일 전: [매일경제] 매경 AladdinX AI 창업경진대회
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
 DESCRIPTION:하루 전: [매일경제] 매경 AladdinX AI 창업경진대
- 회 (총 상금 1\,700만원)
+ 회
 END:VALARM
 END:VEVENT
 END:VCALENDAR
