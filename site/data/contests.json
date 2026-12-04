@@ -1,137 +1,50 @@
 {
- "updatedAt": "2026-12-04T10:31:37Z",
+ "updatedAt": "2026-12-04T17:50:00Z",
  "sources": {
   "Codeforces": {
    "ok": true,
    "count": 4,
-   "checkedAt": "2026-12-04T10:31:37Z",
-   "lastSuccess": "2026-12-04T10:31:37Z"
+   "checkedAt": "2026-12-04T17:50:00Z",
+   "lastSuccess": "2026-12-04T17:50:00Z"
   },
   "AtCoder": {
    "ok": true,
    "count": 9,
-   "checkedAt": "2026-12-04T10:31:37Z",
-   "lastSuccess": "2026-12-04T10:31:37Z"
+   "checkedAt": "2026-12-04T17:50:00Z",
+   "lastSuccess": "2026-12-04T17:50:00Z"
   },
   "LeetCode": {
    "ok": true,
    "count": 2,
-   "checkedAt": "2026-12-04T10:31:37Z",
-   "lastSuccess": "2026-12-04T10:31:37Z"
+   "checkedAt": "2026-12-04T17:50:00Z",
+   "lastSuccess": "2026-12-04T17:50:00Z"
   },
   "CTFtime": {
    "ok": true,
-   "count": 18,
-   "checkedAt": "2026-12-04T10:31:37Z",
-   "lastSuccess": "2026-12-04T10:31:37Z"
+   "count": 19,
+   "checkedAt": "2026-12-04T17:50:00Z",
+   "lastSuccess": "2026-12-04T17:50:00Z"
   },
   "링커리어": {
    "ok": true,
-   "count": 65,
-   "checkedAt": "2026-12-04T10:31:37Z",
-   "lastSuccess": "2026-12-04T10:31:37Z"
+   "count": 64,
+   "checkedAt": "2026-12-04T17:50:00Z",
+   "lastSuccess": "2026-12-04T17:50:00Z"
   },
   "콘테스트코리아": {
    "ok": true,
    "count": 9,
-   "checkedAt": "2026-12-04T10:31:37Z",
-   "lastSuccess": "2026-12-04T10:31:37Z"
+   "checkedAt": "2026-12-04T17:50:00Z",
+   "lastSuccess": "2026-12-04T17:50:00Z"
   },
   "연례 대회": {
    "ok": true,
    "count": 9,
-   "checkedAt": "2026-12-04T10:31:37Z",
-   "lastSuccess": "2026-12-04T10:31:37Z"
+   "checkedAt": "2026-12-04T17:50:00Z",
+   "lastSuccess": "2026-12-04T17:50:00Z"
   }
  },
  "contests": [
-  {
-   "id": "lk-367359",
-   "source": "링커리어",
-   "cat": "contest",
-   "title": "사운드 오브 어스 - 2026 장애인식개선 AI 음원 공모전",
-   "host": "스터닝",
-   "url": "https://linkareer.com/activity/367359",
-   "kind": "접수 마감",
-   "date": "2026-12-04T14:59:59Z",
-   "start": null,
-   "end": "2026-12-04T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null
-  },
-  {
-   "id": "lk-363957",
-   "source": "링커리어",
-   "cat": "contest",
-   "title": "서울 로컬브랜드 AI 기반 콘텐츠 마케팅 공모전",
-   "host": "한국에스엔에스인재개발원",
-   "url": "https://linkareer.com/activity/363957",
-   "kind": "접수 마감",
-   "date": "2026-12-04T14:59:59Z",
-   "start": null,
-   "end": "2026-12-04T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null
-  },
-  {
-   "id": "lk-363649",
-   "source": "링커리어",
-   "cat": "contest",
-   "title": "제2회 저상버스 인식개선 사진·AI 이미지 공모전",
-   "host": "부산뇌병변복지관",
-   "url": "https://linkareer.com/activity/363649",
-   "kind": "접수 마감",
-   "date": "2026-12-04T14:59:59Z",
-   "start": null,
-   "end": "2026-12-04T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null
-  },
   {
    "id": "ctf-3450",
    "source": "CTFtime",
@@ -1371,6 +1284,35 @@
     }
    ],
    "summary": ""
+  },
+  {
+   "id": "lk-369259",
+   "source": "링커리어",
+   "cat": "contest",
+   "title": "2026 사회연대경제 AI뮤직비디오(영상) 공모전",
+   "host": "경상북도",
+   "url": "https://linkareer.com/activity/369259",
+   "kind": "접수 마감",
+   "date": "2026-12-13T14:59:59Z",
+   "start": null,
+   "end": "2026-12-13T14:59:59Z",
+   "allDay": true,
+   "meta": [
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "원문 확인"
+    },
+    {
+     "label": "팀 구성",
+     "value": "원문 확인"
+    }
+   ],
+   "summary": "",
+   "tag": null
   },
   {
    "id": "lk-363775",
@@ -2869,6 +2811,35 @@
    "summary": ""
   },
   {
+   "id": "lk-369260",
+   "source": "링커리어",
+   "cat": "contest",
+   "title": "ZENprep Global AI Marketing Challenge",
+   "host": "Zentryx",
+   "url": "https://linkareer.com/activity/369260",
+   "kind": "접수 마감",
+   "date": "2027-01-02T14:59:59Z",
+   "start": null,
+   "end": "2027-01-02T14:59:59Z",
+   "allDay": true,
+   "meta": [
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "원문 확인"
+    },
+    {
+     "label": "팀 구성",
+     "value": "원문 확인"
+    }
+   ],
+   "summary": "",
+   "tag": null
+  },
+  {
    "id": "ctf-3492",
    "source": "CTFtime",
    "cat": "ai",
@@ -3337,6 +3308,43 @@
     }
    ],
    "summary": ""
+  },
+  {
+   "id": "ctf-3530",
+   "source": "CTFtime",
+   "cat": "ai",
+   "title": "Rawstrix CTF 2027",
+   "host": "Rawstrix CTF",
+   "url": "https://ctftime.org/event/3530/",
+   "kind": "대회일",
+   "date": "2027-01-26T04:30:00Z",
+   "start": "2027-01-26T04:30:00Z",
+   "end": "2027-01-27T04:30:00Z",
+   "allDay": false,
+   "meta": [
+    {
+     "label": "형식",
+     "value": "Jeopardy"
+    },
+    {
+     "label": "진행 방식",
+     "value": "온라인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "누구나"
+    },
+    {
+     "label": "진행 시간",
+     "value": "24시간"
+    },
+    {
+     "label": "상금",
+     "value": "Winning team: CRTP (Certified Red Team Professional) exam voucher by Altered Se…"
+    }
+   ],
+   "summary": "Rawstrix CTF 2027, Republic Day Edition: a free, international, 24-hour online Jeopardy CTF marking India's 78th Republic Day, organised by Rawstrix (RAWSTRIX PRIVATE LIMITED), Ahmedabad, India. Open to players from every country, solo or in teams of up to 4. Categories: web, pwn, crypto, reverse engineering, forensics, OSINT and misc, from entry level to h…",
+   "tag": "CTF"
   },
   {
    "id": "lk-361280",
