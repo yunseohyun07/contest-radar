@@ -1,216 +1,50 @@
 {
- "updatedAt": "2026-12-05T02:46:08Z",
+ "updatedAt": "2026-12-05T17:51:34Z",
  "sources": {
   "Codeforces": {
    "ok": true,
    "count": 4,
-   "checkedAt": "2026-12-05T02:46:08Z",
-   "lastSuccess": "2026-12-05T02:46:08Z"
+   "checkedAt": "2026-12-05T17:51:34Z",
+   "lastSuccess": "2026-12-05T17:51:34Z"
   },
   "AtCoder": {
    "ok": true,
-   "count": 9,
-   "checkedAt": "2026-12-05T02:46:08Z",
-   "lastSuccess": "2026-12-05T02:46:08Z"
+   "count": 8,
+   "checkedAt": "2026-12-05T17:51:34Z",
+   "lastSuccess": "2026-12-05T17:51:34Z"
   },
   "LeetCode": {
    "ok": true,
-   "count": 2,
-   "checkedAt": "2026-12-05T02:46:08Z",
-   "lastSuccess": "2026-12-05T02:46:08Z"
+   "count": 1,
+   "checkedAt": "2026-12-05T17:51:34Z",
+   "lastSuccess": "2026-12-05T17:51:34Z"
   },
   "CTFtime": {
    "ok": true,
-   "count": 18,
-   "checkedAt": "2026-12-05T02:46:08Z",
-   "lastSuccess": "2026-12-05T02:46:08Z"
+   "count": 17,
+   "checkedAt": "2026-12-05T17:51:34Z",
+   "lastSuccess": "2026-12-05T17:51:34Z"
   },
   "링커리어": {
    "ok": true,
-   "count": 64,
-   "checkedAt": "2026-12-05T02:46:08Z",
-   "lastSuccess": "2026-12-05T02:46:08Z"
+   "count": 63,
+   "checkedAt": "2026-12-05T17:51:34Z",
+   "lastSuccess": "2026-12-05T17:51:34Z"
   },
   "콘테스트코리아": {
    "ok": true,
    "count": 9,
-   "checkedAt": "2026-12-05T02:46:08Z",
-   "lastSuccess": "2026-12-05T02:46:08Z"
+   "checkedAt": "2026-12-05T17:51:34Z",
+   "lastSuccess": "2026-12-05T17:51:34Z"
   },
   "연례 대회": {
    "ok": true,
    "count": 9,
-   "checkedAt": "2026-12-05T02:46:08Z",
-   "lastSuccess": "2026-12-05T02:46:08Z"
+   "checkedAt": "2026-12-05T17:51:34Z",
+   "lastSuccess": "2026-12-05T17:51:34Z"
   }
  },
  "contests": [
-  {
-   "id": "ctf-3480",
-   "source": "CTFtime",
-   "cat": "ai",
-   "title": "bi0sCTF 2026",
-   "host": "bi0s",
-   "url": "https://ctftime.org/event/3480/",
-   "kind": "대회일",
-   "date": "2026-12-05T05:00:00Z",
-   "start": "2026-12-05T05:00:00Z",
-   "end": "2026-12-06T17:00:00Z",
-   "allDay": false,
-   "meta": [
-    {
-     "label": "형식",
-     "value": "Jeopardy"
-    },
-    {
-     "label": "진행 방식",
-     "value": "온라인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "누구나"
-    },
-    {
-     "label": "진행 시간",
-     "value": "36시간"
-    },
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "CTFtime 가중치",
-     "value": "79.51"
-    }
-   ],
-   "summary": "Team bi0s invites you to our prestigious bi0sCTF 2026, a premier hacking event designed for hackers of all generations. We are dedicated to crafting challenges that incorporate the latest vulnerabilities, responsibly pushing the boundaries of innovation to ensure a delightful and enriching experience for all participants. Stay tuned for official updates by…",
-   "tag": "CTF"
-  },
-  {
-   "id": "atc-abc487",
-   "source": "AtCoder",
-   "cat": "algo",
-   "title": "AtCoder Beginner Contest 487",
-   "host": "AtCoder",
-   "url": "https://atcoder.jp/contests/abc487",
-   "kind": "대회일",
-   "date": "2026-12-05T12:00:00Z",
-   "start": "2026-12-05T12:00:00Z",
-   "end": "2026-12-05T13:40:00Z",
-   "allDay": false,
-   "meta": [
-    {
-     "label": "진행 시간",
-     "value": "1시간 40분"
-    },
-    {
-     "label": "진행 방식",
-     "value": "온라인"
-    },
-    {
-     "label": "레이팅 범위",
-     "value": "- 1999"
-    },
-    {
-     "label": "팀 구성",
-     "value": "개인"
-    }
-   ],
-   "summary": ""
-  },
-  {
-   "id": "lc-biweekly-contest-197",
-   "source": "LeetCode",
-   "cat": "algo",
-   "title": "LeetCode Biweekly Contest 197",
-   "host": "LeetCode",
-   "url": "https://leetcode.com/contest/biweekly-contest-197",
-   "kind": "대회일",
-   "date": "2026-12-05T14:30:00Z",
-   "start": "2026-12-05T14:30:00Z",
-   "end": "2026-12-05T16:00:00Z",
-   "allDay": false,
-   "meta": [
-    {
-     "label": "진행 시간",
-     "value": "1시간 30분"
-    },
-    {
-     "label": "진행 방식",
-     "value": "온라인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "누구나"
-    },
-    {
-     "label": "팀 구성",
-     "value": "개인"
-    }
-   ],
-   "summary": ""
-  },
-  {
-   "id": "cf-2294",
-   "source": "Codeforces",
-   "cat": "algo",
-   "title": "Codeforces Round 1139 (Div. 2)",
-   "host": "Codeforces",
-   "url": "https://codeforces.com/contests/2294",
-   "kind": "대회일",
-   "date": "2026-12-05T14:35:00Z",
-   "start": "2026-12-05T14:35:00Z",
-   "end": "2026-12-05T16:35:00Z",
-   "allDay": false,
-   "meta": [
-    {
-     "label": "진행 시간",
-     "value": "2시간"
-    },
-    {
-     "label": "진행 방식",
-     "value": "온라인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "누구나 (Div. 2)"
-    },
-    {
-     "label": "팀 구성",
-     "value": "개인"
-    }
-   ],
-   "summary": ""
-  },
-  {
-   "id": "lk-362057",
-   "source": "링커리어",
-   "cat": "contest",
-   "title": "제1회 CLIIP AI 웹툰 영상화 공모전",
-   "host": "시원아트",
-   "url": "https://linkareer.com/activity/362057",
-   "kind": "접수 마감",
-   "date": "2026-12-05T14:59:59Z",
-   "start": null,
-   "end": "2026-12-05T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null
-  },
   {
    "id": "ctf-3519",
    "source": "CTFtime",
@@ -827,6 +661,38 @@
    ],
    "summary": "niteCTF, hosted by Cryptonite, is designed to help students explore new & diverse areas of cybersecurity while providing a platform for experienced players to sharpen their skills. The CTF features a wide range of challenges spanning multiple domains including Hardware Security, Cryptography, Web Exploitation, Digital Forensics, Binary Exploitation, Reverse…",
    "tag": "CTF"
+  },
+  {
+   "id": "cf-2295",
+   "source": "Codeforces",
+   "cat": "algo",
+   "title": "Codeforces Round (Div. 3)",
+   "host": "Codeforces",
+   "url": "https://codeforces.com/contests/2295",
+   "kind": "대회일",
+   "date": "2026-12-11T14:35:00Z",
+   "start": "2026-12-11T14:35:00Z",
+   "end": "2026-12-11T16:50:00Z",
+   "allDay": false,
+   "meta": [
+    {
+     "label": "진행 시간",
+     "value": "2시간 15분"
+    },
+    {
+     "label": "진행 방식",
+     "value": "온라인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "누구나 (Div. 3)"
+    },
+    {
+     "label": "팀 구성",
+     "value": "개인"
+    }
+   ],
+   "summary": ""
   },
   {
    "id": "lk-367616",
