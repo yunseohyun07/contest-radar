@@ -1,248 +1,50 @@
 {
- "updatedAt": "2026-12-06T02:05:43Z",
+ "updatedAt": "2026-12-06T17:45:09Z",
  "sources": {
   "Codeforces": {
    "ok": true,
-   "count": 4,
-   "checkedAt": "2026-12-06T02:05:43Z",
-   "lastSuccess": "2026-12-06T02:05:43Z"
+   "count": 5,
+   "checkedAt": "2026-12-06T17:45:09Z",
+   "lastSuccess": "2026-12-06T17:45:09Z"
   },
   "AtCoder": {
    "ok": true,
    "count": 8,
-   "checkedAt": "2026-12-06T02:05:43Z",
-   "lastSuccess": "2026-12-06T02:05:43Z"
+   "checkedAt": "2026-12-06T17:45:09Z",
+   "lastSuccess": "2026-12-06T17:45:09Z"
   },
   "LeetCode": {
    "ok": true,
    "count": 1,
-   "checkedAt": "2026-12-06T02:05:43Z",
-   "lastSuccess": "2026-12-06T02:05:43Z"
+   "checkedAt": "2026-12-06T17:45:09Z",
+   "lastSuccess": "2026-12-06T17:45:09Z"
   },
   "CTFtime": {
    "ok": true,
    "count": 16,
-   "checkedAt": "2026-12-06T02:05:43Z",
-   "lastSuccess": "2026-12-06T02:05:43Z"
+   "checkedAt": "2026-12-06T17:45:09Z",
+   "lastSuccess": "2026-12-06T17:45:09Z"
   },
   "링커리어": {
    "ok": true,
-   "count": 63,
-   "checkedAt": "2026-12-06T02:05:43Z",
-   "lastSuccess": "2026-12-06T02:05:43Z"
+   "count": 58,
+   "checkedAt": "2026-12-06T17:45:09Z",
+   "lastSuccess": "2026-12-06T17:45:09Z"
   },
   "콘테스트코리아": {
    "ok": true,
-   "count": 9,
-   "checkedAt": "2026-12-06T02:05:43Z",
-   "lastSuccess": "2026-12-06T02:05:43Z"
+   "count": 8,
+   "checkedAt": "2026-12-06T17:45:09Z",
+   "lastSuccess": "2026-12-06T17:45:09Z"
   },
   "연례 대회": {
    "ok": true,
    "count": 9,
-   "checkedAt": "2026-12-06T02:05:43Z",
-   "lastSuccess": "2026-12-06T02:05:43Z"
+   "checkedAt": "2026-12-06T17:45:09Z",
+   "lastSuccess": "2026-12-06T17:45:09Z"
   }
  },
  "contests": [
-  {
-   "id": "lc-weekly-contest-531",
-   "source": "LeetCode",
-   "cat": "algo",
-   "title": "LeetCode Weekly Contest 531",
-   "host": "LeetCode",
-   "url": "https://leetcode.com/contest/weekly-contest-531",
-   "kind": "대회일",
-   "date": "2026-12-06T02:30:00Z",
-   "start": "2026-12-06T02:30:00Z",
-   "end": "2026-12-06T04:00:00Z",
-   "allDay": false,
-   "meta": [
-    {
-     "label": "진행 시간",
-     "value": "1시간 30분"
-    },
-    {
-     "label": "진행 방식",
-     "value": "온라인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "누구나"
-    },
-    {
-     "label": "팀 구성",
-     "value": "개인"
-    }
-   ],
-   "summary": ""
-  },
-  {
-   "id": "lk-368061",
-   "source": "링커리어",
-   "cat": "ai",
-   "title": "2026 AI 크리에이티브 챌린지 (AI CREATOR CHALLENGE)",
-   "host": "서울사이버대학교",
-   "url": "https://linkareer.com/activity/368061",
-   "kind": "접수 마감",
-   "date": "2026-12-06T14:59:59Z",
-   "start": null,
-   "end": "2026-12-06T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": "AI"
-  },
-  {
-   "id": "lk-367086",
-   "source": "링커리어",
-   "cat": "ai",
-   "title": "2026 제5회 대국민 K-water AI 경진대회",
-   "host": "한국수자원공사",
-   "url": "https://linkareer.com/activity/367086",
-   "kind": "접수 마감",
-   "date": "2026-12-06T14:59:59Z",
-   "start": null,
-   "end": "2026-12-06T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": "AI"
-  },
-  {
-   "id": "lk-368354",
-   "source": "링커리어",
-   "cat": "contest",
-   "title": "2026년 제2회 충청권 SW중심대학 인공지능 활용 아이디어 공모전",
-   "host": "KISTI 한국과학기술정보연구원",
-   "url": "https://linkareer.com/activity/368354",
-   "kind": "접수 마감",
-   "date": "2026-12-06T14:59:59Z",
-   "start": null,
-   "end": "2026-12-06T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null
-  },
-  {
-   "id": "ck-202611200017",
-   "source": "콘테스트코리아",
-   "cat": "contest",
-   "title": "AI활용 전력설비 정비 및 안전지원 서비스 아이디어 공모전",
-   "host": "한전KPS",
-   "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202611200017",
-   "kind": "접수 마감",
-   "date": "2026-12-06T14:59:59Z",
-   "start": null,
-   "end": "2026-12-06T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "참가 대상",
-     "value": "일반인"
-    },
-    {
-     "label": "참가비",
-     "value": "원문 확인"
-    },
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null,
-   "timeline": [
-    {
-     "label": "접수",
-     "start": "2026-11-22T15:00:00Z",
-     "end": "2026-12-06T14:59:59Z"
-    },
-    {
-     "label": "심사",
-     "start": "2026-12-06T15:00:00Z",
-     "end": "2026-12-30T14:59:59Z"
-    },
-    {
-     "label": "발표",
-     "start": "2026-12-30T15:00:00Z",
-     "end": "2026-12-31T14:59:59Z"
-    }
-   ]
-  },
-  {
-   "id": "lk-368577",
-   "source": "링커리어",
-   "cat": "contest",
-   "title": "한국건강증진개발원 X 한국해양교통안전공단 음주폐해예방 공동캠페인",
-   "host": "한국건강증진개발원 X 한국해양교통안전공단",
-   "url": "https://linkareer.com/activity/368577",
-   "kind": "접수 마감",
-   "date": "2026-12-06T14:59:59Z",
-   "start": null,
-   "end": "2026-12-06T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null
-  },
   {
    "id": "lk-366175",
    "source": "링커리어",
@@ -615,7 +417,7 @@
     },
     {
      "label": "상금",
-     "value": "원문 확인"
+     "value": "1st - $300 + IDA Pro Expert-2 Licence 2nd - $200+ IDA Pro Expert-2 Licence 3rd…"
     },
     {
      "label": "CTFtime 가중치",
@@ -1044,6 +846,70 @@
    ],
    "summary": "",
    "tag": null
+  },
+  {
+   "id": "lc-weekly-contest-532",
+   "source": "LeetCode",
+   "cat": "algo",
+   "title": "LeetCode Weekly Contest 532",
+   "host": "LeetCode",
+   "url": "https://leetcode.com/contest/weekly-contest-532",
+   "kind": "대회일",
+   "date": "2026-12-13T02:30:00Z",
+   "start": "2026-12-13T02:30:00Z",
+   "end": "2026-12-13T04:00:00Z",
+   "allDay": false,
+   "meta": [
+    {
+     "label": "진행 시간",
+     "value": "1시간 30분"
+    },
+    {
+     "label": "진행 방식",
+     "value": "온라인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "누구나"
+    },
+    {
+     "label": "팀 구성",
+     "value": "개인"
+    }
+   ],
+   "summary": ""
+  },
+  {
+   "id": "cf-2296",
+   "source": "Codeforces",
+   "cat": "algo",
+   "title": "2026-2027 ICPC, NERC, Northern Eurasia Finals (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
+   "host": "Codeforces",
+   "url": "https://codeforces.com/contests/2296",
+   "kind": "대회일",
+   "date": "2026-12-13T08:05:00Z",
+   "start": "2026-12-13T08:05:00Z",
+   "end": "2026-12-13T13:05:00Z",
+   "allDay": false,
+   "meta": [
+    {
+     "label": "진행 시간",
+     "value": "5시간"
+    },
+    {
+     "label": "진행 방식",
+     "value": "온라인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "누구나"
+    },
+    {
+     "label": "팀 구성",
+     "value": "개인"
+    }
+   ],
+   "summary": ""
   },
   {
    "id": "atc-agc080",
@@ -1813,7 +1679,7 @@
      "value": "77.38"
     }
    ],
-   "summary": "BackdoorCTF is the flagship event of InfoSecIITR. Categories will include Pwn, Rev, Web, Crypto, Forensics, Misc Discord invite for the competition is https://discord.gg/chHtsSTQ2 Supported by our Sponsors: Infra sponsored by <a href=\"https://goo.gle/ctfsponsorship\">goo.gle/ctfsponsorship</a> Other Sponsors for BackdoorCTF 2026 will be announced soon. Happy…",
+   "summary": "BackdoorCTF is the flagship event of InfoSecIITR. Categories will include Pwn, Rev, Web, Crypto, Forensics, Misc Discord invite for the competition is https://discord.gg/chHtsSTQ2 Supported by our Sponsors: <b>Diamond Sponsor: - Exabite</b> (https://exabite.ai/) Platinum Sponsors: - Hex-Rays (https://hex-rays.com/) - Dataflow Security (https://dfsec.com/) -…",
    "tag": "CTF"
   },
   {

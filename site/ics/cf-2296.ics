@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//contest-radar//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:2026-2027 ICPC\, NERC\, Northern Eurasia Finals (Unrated\, O
+ nline Mirror\, ICPC Rules\, Teams Preferred)
+X-WR-TIMEZONE:Asia/Seoul
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:cf-2296@contest-radar
+DTSTAMP:20261206T174509Z
+DTSTART:20261213T080500Z
+DTEND:20261213T130500Z
+SUMMARY:2026-2027 ICPC\, NERC\, Northern Eurasia Finals (Unrated\, Online
+  Mirror\, ICPC Rules\, Teams Preferred)
+URL:https://codeforces.com/contests/2296
+DESCRIPTION:Codeforces\nhttps://codeforces.com/contests/2296
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3일 전: 2026-2027 ICPC\, NERC\, Northern Eurasia Finals (Un
+ rated\, Online Mirror\, ICPC Rules\, Teams Preferred)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:하루 전: 2026-2027 ICPC\, NERC\, Northern Eurasia Finals (
+ Unrated\, Online Mirror\, ICPC Rules\, Teams Preferred)
+END:VALARM
+END:VEVENT
+END:VCALENDAR
