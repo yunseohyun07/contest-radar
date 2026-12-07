@@ -1,47 +1,47 @@
 {
- "updatedAt": "2026-12-06T17:45:09Z",
+ "updatedAt": "2026-12-07T02:17:15Z",
  "sources": {
   "Codeforces": {
    "ok": true,
    "count": 5,
-   "checkedAt": "2026-12-06T17:45:09Z",
-   "lastSuccess": "2026-12-06T17:45:09Z"
+   "checkedAt": "2026-12-07T02:17:15Z",
+   "lastSuccess": "2026-12-07T02:17:15Z"
   },
   "AtCoder": {
    "ok": true,
    "count": 8,
-   "checkedAt": "2026-12-06T17:45:09Z",
-   "lastSuccess": "2026-12-06T17:45:09Z"
+   "checkedAt": "2026-12-07T02:17:15Z",
+   "lastSuccess": "2026-12-07T02:17:15Z"
   },
   "LeetCode": {
    "ok": true,
    "count": 1,
-   "checkedAt": "2026-12-06T17:45:09Z",
-   "lastSuccess": "2026-12-06T17:45:09Z"
+   "checkedAt": "2026-12-07T02:17:15Z",
+   "lastSuccess": "2026-12-07T02:17:15Z"
   },
   "CTFtime": {
    "ok": true,
-   "count": 16,
-   "checkedAt": "2026-12-06T17:45:09Z",
-   "lastSuccess": "2026-12-06T17:45:09Z"
+   "count": 22,
+   "checkedAt": "2026-12-07T02:17:15Z",
+   "lastSuccess": "2026-12-07T02:17:15Z"
   },
   "링커리어": {
    "ok": true,
    "count": 58,
-   "checkedAt": "2026-12-06T17:45:09Z",
-   "lastSuccess": "2026-12-06T17:45:09Z"
+   "checkedAt": "2026-12-07T02:17:15Z",
+   "lastSuccess": "2026-12-07T02:17:15Z"
   },
   "콘테스트코리아": {
    "ok": true,
    "count": 8,
-   "checkedAt": "2026-12-06T17:45:09Z",
-   "lastSuccess": "2026-12-06T17:45:09Z"
+   "checkedAt": "2026-12-07T02:17:15Z",
+   "lastSuccess": "2026-12-07T02:17:15Z"
   },
   "연례 대회": {
    "ok": true,
    "count": 9,
-   "checkedAt": "2026-12-06T17:45:09Z",
-   "lastSuccess": "2026-12-06T17:45:09Z"
+   "checkedAt": "2026-12-07T02:17:15Z",
+   "lastSuccess": "2026-12-07T02:17:15Z"
   }
  },
  "contests": [
@@ -642,6 +642,43 @@
    "tag": "CTF"
   },
   {
+   "id": "ctf-3532",
+   "source": "CTFtime",
+   "cat": "ai",
+   "title": "L3m0n CTF 2026 (Finals)",
+   "host": "L3m0n CTF",
+   "url": "https://ctftime.org/event/3532/",
+   "kind": "대회일",
+   "date": "2026-12-12T04:30:00Z",
+   "start": "2026-12-12T04:30:00Z",
+   "end": "2026-12-13T04:30:00Z",
+   "allDay": false,
+   "meta": [
+    {
+     "label": "형식",
+     "value": "Jeopardy"
+    },
+    {
+     "label": "진행 방식",
+     "value": "오프라인 · Amrita Vishwa Vidhyapeetham, Ettimadai Campus, Coimbatore"
+    },
+    {
+     "label": "참가 자격",
+     "value": "누구나"
+    },
+    {
+     "label": "진행 시간",
+     "value": "24시간"
+    },
+    {
+     "label": "상금",
+     "value": "1st Place: 3-months CyberDefenders Pro Subscription (1) $500 TrainSec course vo…"
+    }
+   ],
+   "summary": "TIFAC-CORE, Amrita Vishwa Vidyapeetham, Coimbatore, invites you to \"L3m0n CTF 2026\", our annual flagship Capture The Flag competition! - Challenges across Web, Pwn, Cryptography, AI/LLM, Forensics, OSINT and more. - Top teams have been invited to the on-campus finals at Coimbatore to be held from December 12th to 13th, 2026. (4:30 AM – 4:30 AM GMT)",
+   "tag": "CTF"
+  },
+  {
    "id": "ctf-3505",
    "source": "CTFtime",
    "cat": "ai",
@@ -676,6 +713,43 @@
     }
    ],
    "summary": "# OTERIA Cyber ​​Cup #4 Rejoignez-nous le 12 décembre 2026 pour la quatrième édition de l'OTERIA Cyber ​​Cup, une compétition de type « Capture The Flag » (CTF) destinée aux étudiants, organisée par l'OTERIA Cyber ​​School à Gennevilliers, en France. Détails de l'événement - Date : 12 décembre 2026 - Lieu : OTERIA Cyber ​​School, 1 Rue du 19 Mars 1962, 9223…",
+   "tag": "CTF"
+  },
+  {
+   "id": "ctf-3524",
+   "source": "CTFtime",
+   "cat": "ai",
+   "title": "SecurITy Challenge - VianuCTF 2026 Qualifiers",
+   "host": "vianu_hack",
+   "url": "https://ctftime.org/event/3524/",
+   "kind": "대회일",
+   "date": "2026-12-12T10:00:00Z",
+   "start": "2026-12-12T10:00:00Z",
+   "end": "2026-12-13T10:00:00Z",
+   "allDay": false,
+   "meta": [
+    {
+     "label": "형식",
+     "value": "Jeopardy"
+    },
+    {
+     "label": "진행 방식",
+     "value": "온라인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "개인 참가"
+    },
+    {
+     "label": "진행 시간",
+     "value": "24시간"
+    },
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    }
+   ],
+   "summary": "SecurITy Challenge - VianuCTF 2026 is a cybersecurity competition for students, organized by the “Tudor Vianu” National College of Computer Science in Bucharest, Romania, together with the Vianu Cybersecurity Club. The event promotes cybersecurity education by helping students develop the technical skills and knowledge needed to stay safe in the digital wor…",
    "tag": "CTF"
   },
   {
@@ -2936,6 +3010,43 @@
    "summary": ""
   },
   {
+   "id": "ctf-3525",
+   "source": "CTFtime",
+   "cat": "ai",
+   "title": "SecurITy Challenge - VianuCTF 2026 Finals",
+   "host": "vianu_hack",
+   "url": "https://ctftime.org/event/3525/",
+   "kind": "대회일",
+   "date": "2027-01-23T09:00:00Z",
+   "start": "2027-01-23T09:00:00Z",
+   "end": "2027-01-23T09:00:00Z",
+   "allDay": false,
+   "meta": [
+    {
+     "label": "형식",
+     "value": "Jeopardy"
+    },
+    {
+     "label": "진행 방식",
+     "value": "오프라인 · Bucharest, Romania"
+    },
+    {
+     "label": "참가 자격",
+     "value": "개인 참가"
+    },
+    {
+     "label": "진행 시간",
+     "value": "0분"
+    },
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    }
+   ],
+   "summary": "This is the FINALS of the SecurITy Challenge – VianuCTF 2026. To qualify to the finals, participants need to be top30 in their category at the qualifiers: https://app.cyber-edu.co/competition/security-challenge-2026 SecurITy Challenge – VianuCTF 2026 is a cybersecurity competition for students, organized by the “Tudor Vianu” National College of Computer Sci…",
+   "tag": "CTF"
+  },
+  {
    "id": "atc-agc083",
    "source": "AtCoder",
    "cat": "algo",
@@ -3034,6 +3145,47 @@
    "tag": null
   },
   {
+   "id": "ctf-3533",
+   "source": "CTFtime",
+   "cat": "ai",
+   "title": "BITSCTF 2027",
+   "host": "BITSkrieg",
+   "url": "https://ctftime.org/event/3533/",
+   "kind": "대회일",
+   "date": "2027-02-05T06:30:00Z",
+   "start": "2027-02-05T06:30:00Z",
+   "end": "2027-02-07T06:30:00Z",
+   "allDay": false,
+   "meta": [
+    {
+     "label": "형식",
+     "value": "Jeopardy"
+    },
+    {
+     "label": "진행 방식",
+     "value": "온라인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "누구나"
+    },
+    {
+     "label": "진행 시간",
+     "value": "2일"
+    },
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    },
+    {
+     "label": "CTFtime 가중치",
+     "value": "28.32"
+    }
+   ],
+   "summary": "BITSCTF {2027} is our annual CTF competition organized by BITSkrieg from BITS Goa, India. This flagship event of our annual tech festival, Quark, caters to all skill levels. The event will be fully online without needing to participate offline in any way or form. Challenge authors and core members of BITSkrieg would be forbidden to participate. Details: - D…",
+   "tag": "CTF"
+  },
+  {
    "id": "ctf-3515",
    "source": "CTFtime",
    "cat": "ai",
@@ -3072,6 +3224,88 @@
     }
    ],
    "summary": "LA CTF is an annual Capture the Flag (CTF) competition hosted by ACM Cyber at UCLA and its CTF team, Psi Beta Rho. LA CTF has challenges for all skill levels, whether you're tackling your first exploit or have professional cybersecurity experience. The event will feature a jeopardy-style CTF competition, talks from cybersecurity professionals, and (for in-p…",
+   "tag": "CTF"
+  },
+  {
+   "id": "ctf-3528",
+   "source": "CTFtime",
+   "cat": "ai",
+   "title": "NullOrigin CTF Qualifier 2027: Space Edition ",
+   "host": "CyberXoX",
+   "url": "https://ctftime.org/event/3528/",
+   "kind": "대회일",
+   "date": "2027-02-27T04:30:00Z",
+   "start": "2027-02-27T04:30:00Z",
+   "end": "2027-02-27T16:30:00Z",
+   "allDay": false,
+   "meta": [
+    {
+     "label": "형식",
+     "value": "Jeopardy"
+    },
+    {
+     "label": "진행 방식",
+     "value": "온라인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "누구나"
+    },
+    {
+     "label": "진행 시간",
+     "value": "12시간"
+    },
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    },
+    {
+     "label": "CTFtime 가중치",
+     "value": "25"
+    }
+   ],
+   "summary": "Null Origin: Beyond the Earth 2027 is CyberHx's International Cybersecurity Space Challenge: a free, online, 12-hour Jeopardy CTF built around space systems. Challenges: a space systems track (satellite communication, ground stations, navigation and telemetry) alongside web, cryptography, digital forensics, OSINT and pwn. - Free to play - Online, open to ev…",
+   "tag": "CTF"
+  },
+  {
+   "id": "ctf-3522",
+   "source": "CTFtime",
+   "cat": "ai",
+   "title": "EHAX CTF 2027",
+   "host": "EHAX",
+   "url": "https://ctftime.org/event/3522/",
+   "kind": "대회일",
+   "date": "2027-02-27T06:30:00Z",
+   "start": "2027-02-27T06:30:00Z",
+   "end": "2027-02-28T18:30:00Z",
+   "allDay": false,
+   "meta": [
+    {
+     "label": "형식",
+     "value": "Jeopardy"
+    },
+    {
+     "label": "진행 방식",
+     "value": "온라인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "누구나"
+    },
+    {
+     "label": "진행 시간",
+     "value": "36시간"
+    },
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    },
+    {
+     "label": "CTFtime 가중치",
+     "value": "31.47"
+    }
+   ],
+   "summary": "EHAX CTF 2026 is a 36 hour long jeopardy style capture the flag competition. Team size: no limit The challenges cover various topics such as: Cryptography, Web Security, Reverse Engineering, Binary Exploitation, Forensics, AI/ML security and IOT security. There is a flag associated to each level, players have to solve the challenges and submit the flags to…",
    "tag": "CTF"
   }
  ],
