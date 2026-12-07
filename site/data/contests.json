@@ -1,137 +1,50 @@
 {
- "updatedAt": "2026-12-07T02:17:15Z",
+ "updatedAt": "2026-12-07T22:40:39Z",
  "sources": {
   "Codeforces": {
    "ok": true,
-   "count": 5,
-   "checkedAt": "2026-12-07T02:17:15Z",
-   "lastSuccess": "2026-12-07T02:17:15Z"
+   "count": 6,
+   "checkedAt": "2026-12-07T22:40:39Z",
+   "lastSuccess": "2026-12-07T22:40:39Z"
   },
   "AtCoder": {
    "ok": true,
    "count": 8,
-   "checkedAt": "2026-12-07T02:17:15Z",
-   "lastSuccess": "2026-12-07T02:17:15Z"
+   "checkedAt": "2026-12-07T22:40:39Z",
+   "lastSuccess": "2026-12-07T22:40:39Z"
   },
   "LeetCode": {
    "ok": true,
    "count": 1,
-   "checkedAt": "2026-12-07T02:17:15Z",
-   "lastSuccess": "2026-12-07T02:17:15Z"
+   "checkedAt": "2026-12-07T22:40:39Z",
+   "lastSuccess": "2026-12-07T22:40:39Z"
   },
   "CTFtime": {
    "ok": true,
    "count": 22,
-   "checkedAt": "2026-12-07T02:17:15Z",
-   "lastSuccess": "2026-12-07T02:17:15Z"
+   "checkedAt": "2026-12-07T22:40:39Z",
+   "lastSuccess": "2026-12-07T22:40:39Z"
   },
   "링커리어": {
    "ok": true,
-   "count": 58,
-   "checkedAt": "2026-12-07T02:17:15Z",
-   "lastSuccess": "2026-12-07T02:17:15Z"
+   "count": 60,
+   "checkedAt": "2026-12-07T22:40:39Z",
+   "lastSuccess": "2026-12-07T22:40:39Z"
   },
   "콘테스트코리아": {
    "ok": true,
    "count": 8,
-   "checkedAt": "2026-12-07T02:17:15Z",
-   "lastSuccess": "2026-12-07T02:17:15Z"
+   "checkedAt": "2026-12-07T22:40:39Z",
+   "lastSuccess": "2026-12-07T22:40:39Z"
   },
   "연례 대회": {
    "ok": true,
    "count": 9,
-   "checkedAt": "2026-12-07T02:17:15Z",
-   "lastSuccess": "2026-12-07T02:17:15Z"
+   "checkedAt": "2026-12-07T22:40:39Z",
+   "lastSuccess": "2026-12-07T22:40:39Z"
   }
  },
  "contests": [
-  {
-   "id": "lk-366175",
-   "source": "링커리어",
-   "cat": "hack",
-   "title": "2026 서울 야간경제 활성화 해커톤 (Dopamine Seoul 24)",
-   "host": "(주)인공지능팩토리",
-   "url": "https://linkareer.com/activity/366175",
-   "kind": "접수 마감",
-   "date": "2026-12-07T14:59:59Z",
-   "start": null,
-   "end": "2026-12-07T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null
-  },
-  {
-   "id": "lk-366279",
-   "source": "링커리어",
-   "cat": "hack",
-   "title": "2026 서울 야간경제 활성화 해커톤(Dopamine 24)",
-   "host": "서울특별시",
-   "url": "https://linkareer.com/activity/366279",
-   "kind": "접수 마감",
-   "date": "2026-12-07T14:59:59Z",
-   "start": null,
-   "end": "2026-12-07T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null
-  },
-  {
-   "id": "lk-366908",
-   "source": "링커리어",
-   "cat": "ai",
-   "title": "[상지대학교 앵커사업단] 2026 강원 AI 창업아이디어 경진대회",
-   "host": "상지대학교 앵커사업단",
-   "url": "https://linkareer.com/activity/366908",
-   "kind": "접수 마감",
-   "date": "2026-12-07T14:59:59Z",
-   "start": null,
-   "end": "2026-12-07T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": "AI"
-  },
   {
    "id": "cf-2291",
    "source": "Codeforces",
@@ -431,7 +344,7 @@
    "id": "cf-2295",
    "source": "Codeforces",
    "cat": "algo",
-   "title": "Codeforces Round (Div. 3)",
+   "title": "Codeforces Round 1140 (Div. 3)",
    "host": "Codeforces",
    "url": "https://codeforces.com/contests/2295",
    "kind": "대회일",
@@ -1448,6 +1361,38 @@
    "tag": null
   },
   {
+   "id": "cf-2297",
+   "source": "Codeforces",
+   "cat": "algo",
+   "title": "Codeforces Round (Div. 2)",
+   "host": "Codeforces",
+   "url": "https://codeforces.com/contests/2297",
+   "kind": "대회일",
+   "date": "2026-12-15T14:35:00Z",
+   "start": "2026-12-15T14:35:00Z",
+   "end": "2026-12-15T16:35:00Z",
+   "allDay": false,
+   "meta": [
+    {
+     "label": "진행 시간",
+     "value": "2시간"
+    },
+    {
+     "label": "진행 방식",
+     "value": "온라인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "누구나 (Div. 2)"
+    },
+    {
+     "label": "팀 구성",
+     "value": "개인"
+    }
+   ],
+   "summary": ""
+  },
+  {
    "id": "lk-367864",
    "source": "링커리어",
    "cat": "contest",
@@ -1512,6 +1457,35 @@
    "title": "숏만연구소X칼로데이터 AI 제품광고 공모전(크레딧 무료 지급)",
    "host": "숏만연구소",
    "url": "https://linkareer.com/activity/366884",
+   "kind": "접수 마감",
+   "date": "2026-12-15T14:59:59Z",
+   "start": null,
+   "end": "2026-12-15T14:59:59Z",
+   "allDay": true,
+   "meta": [
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "원문 확인"
+    },
+    {
+     "label": "팀 구성",
+     "value": "원문 확인"
+    }
+   ],
+   "summary": "",
+   "tag": null
+  },
+  {
+   "id": "lk-369547",
+   "source": "링커리어",
+   "cat": "contest",
+   "title": "해양안전 마일리지앱 서비스기획 공모전",
+   "host": "해양수산부",
+   "url": "https://linkareer.com/activity/369547",
    "kind": "접수 마감",
    "date": "2026-12-15T14:59:59Z",
    "start": null,
@@ -2071,6 +2045,35 @@
    "tag": null
   },
   {
+   "id": "lk-369682",
+   "source": "링커리어",
+   "cat": "contest",
+   "title": "커뮤니버시티 AI 공모전 (우리 삶 속의 열린 대학, AI로 보고 듣고 디자인 하다)",
+   "host": "전남대학교 앵커사업단",
+   "url": "https://linkareer.com/activity/369682",
+   "kind": "접수 마감",
+   "date": "2026-12-22T14:59:59Z",
+   "start": null,
+   "end": "2026-12-22T14:59:59Z",
+   "allDay": true,
+   "meta": [
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "원문 확인"
+    },
+    {
+     "label": "팀 구성",
+     "value": "원문 확인"
+    }
+   ],
+   "summary": "",
+   "tag": null
+  },
+  {
    "id": "lk-362093",
    "source": "링커리어",
    "cat": "contest",
@@ -2338,10 +2341,10 @@
     },
     {
      "label": "상금",
-     "value": "Sponsors::::: Infrastructure: Google Cloud • AlexHost Diamond: Replit • The XSS…"
+     "value": "Sponsors::::: Infrastructure: Google Cloud • AlexHost • ntop • Simafri • SmartN…"
     }
    ],
-   "summary": "THE FINAL EXPLOIT CTF 2026 ━━━━━━━━━━━━━━━━━━━━━━━━ $3,000,000+ IN VOUCHERS & REWARDS Aiming to deliver the largest voucher pool in the history of CTF competitions, cybersecurity conferences, and hackathons worldwide. ━━━━━━━━━━━━━━━━━━━━━━━━ • $3 MILLION+ in exclusive rewards. • 45+ global sponsors and industry leaders. • 48 hours of real-world cybersecuri…",
+   "summary": "THE FINAL EXPLOIT CTF 2026 ━━━━━━━━━━━━━━━━━━━━━━━━ $5,000,000+ IN VOUCHERS & REWARDS Aiming to deliver the largest voucher pool in the history of CTF competitions, cybersecurity conferences, and hackathons worldwide. ━━━━━━━━━━━━━━━━━━━━━━━━ • $5 MILLION+ in exclusive rewards. • 100+ global sponsors and industry leaders. • 48 hours of real-world cybersecur…",
    "tag": "CTF"
   },
   {
@@ -2791,6 +2794,35 @@
    "tag": "CTF"
   },
   {
+   "id": "lk-369646",
+   "source": "링커리어",
+   "cat": "contest",
+   "title": "2027 Beyond Your Imagination AI 숏폼 콘테스트",
+   "host": "아도바 주식회사",
+   "url": "https://linkareer.com/activity/369646",
+   "kind": "접수 마감",
+   "date": "2027-01-10T14:59:59Z",
+   "start": null,
+   "end": "2027-01-10T14:59:59Z",
+   "allDay": true,
+   "meta": [
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "원문 확인"
+    },
+    {
+     "label": "팀 구성",
+     "value": "원문 확인"
+    }
+   ],
+   "summary": "",
+   "tag": null
+  },
+  {
    "id": "ck-202611170034",
    "source": "콘테스트코리아",
    "cat": "hack",
@@ -2905,6 +2937,35 @@
    "title": "제1회 멜로이 대학생 AI 채팅 콘텐츠 공모전",
    "host": "네오사피엔스 주식회사",
    "url": "https://linkareer.com/activity/366078",
+   "kind": "접수 마감",
+   "date": "2027-01-10T14:59:59Z",
+   "start": null,
+   "end": "2027-01-10T14:59:59Z",
+   "allDay": true,
+   "meta": [
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "원문 확인"
+    },
+    {
+     "label": "팀 구성",
+     "value": "원문 확인"
+    }
+   ],
+   "summary": "",
+   "tag": null
+  },
+  {
+   "id": "lk-369449",
+   "source": "링커리어",
+   "cat": "contest",
+   "title": "제1회 착한전국꽃배달 AI CM송 SNS 홍보 공모전",
+   "host": "꽃사자",
+   "url": "https://linkareer.com/activity/369449",
    "kind": "접수 마감",
    "date": "2027-01-10T14:59:59Z",
    "start": null,
@@ -3079,6 +3140,35 @@
    "summary": ""
   },
   {
+   "id": "lk-369701",
+   "source": "링커리어",
+   "cat": "contest",
+   "title": "한국인공지능올림피아드 (KOAI) 2027",
+   "host": "한국정보기술진흥원",
+   "url": "https://linkareer.com/activity/369701",
+   "kind": "접수 마감",
+   "date": "2027-01-24T14:59:59Z",
+   "start": null,
+   "end": "2027-01-24T14:59:59Z",
+   "allDay": true,
+   "meta": [
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "원문 확인"
+    },
+    {
+     "label": "팀 구성",
+     "value": "원문 확인"
+    }
+   ],
+   "summary": "",
+   "tag": null
+  },
+  {
    "id": "ctf-3530",
    "source": "CTFtime",
    "cat": "ai",
@@ -3109,10 +3199,10 @@
     },
     {
      "label": "상금",
-     "value": "Winning team: CRTP (Certified Red Team Professional) exam voucher by Altered Se…"
+     "value": "Winning team: CRTP (Certified Red Team Professional) voucher from Altered Secur…"
     }
    ],
-   "summary": "Rawstrix CTF 2027, Republic Day Edition: a free, international, 24-hour online Jeopardy CTF marking India's 78th Republic Day, organised by Rawstrix (RAWSTRIX PRIVATE LIMITED), Ahmedabad, India. Open to players from every country, solo or in teams of up to 4. Categories: web, pwn, crypto, reverse engineering, forensics, OSINT and misc, from entry level to h…",
+   "summary": "Rawstrix CTF 2027, Republic Day Edition. A free, international, 24-hour online Jeopardy CTF organised by Rawstrix (RAWSTRIX PRIVATE LIMITED), Ahmedabad, India. Solo or teams of up to 4, open to players from every country. Categories: web, pwn, crypto, reverse, forensics, OSINT, misc, stego, network, mobile, cloud, IoT, AI and web3, from entry level to hard.…",
    "tag": "CTF"
   },
   {

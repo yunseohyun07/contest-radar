@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//contest-radar//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:커뮤니버시티 AI 공모전 (우리 삶 속의 열린 
+ 대학\, AI로 보고 듣고 디자인 하다)
+X-WR-TIMEZONE:Asia/Seoul
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:lk-369682@contest-radar
+DTSTAMP:20261207T224039Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:[접수 마감] 커뮤니버시티 AI 공모전 (우리 삶 속
+ 의 열린 대학\, AI로 보고 듣고 디자인 하다)
+URL:https://linkareer.com/activity/369682
+DESCRIPTION:전남대학교 앵커사업단\nhttps://linkareer.com/activi
+ ty/369682
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3일 전: 커뮤니버시티 AI 공모전 (우리 삶 속의 
+ 열린 대학\, AI로 보고 듣고 디자인 하다)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:하루 전: 커뮤니버시티 AI 공모전 (우리 삶 속
+ 의 열린 대학\, AI로 보고 듣고 디자인 하다)
+END:VALARM
+END:VEVENT
+END:VCALENDAR
