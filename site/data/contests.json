@@ -1,143 +1,50 @@
 {
- "updatedAt": "2026-12-08T06:59:27Z",
+ "updatedAt": "2026-12-08T21:16:08Z",
  "sources": {
   "Codeforces": {
    "ok": true,
-   "count": 6,
-   "checkedAt": "2026-12-08T06:59:27Z",
-   "lastSuccess": "2026-12-08T06:59:27Z"
+   "count": 4,
+   "checkedAt": "2026-12-08T21:16:08Z",
+   "lastSuccess": "2026-12-08T21:16:08Z"
   },
   "AtCoder": {
    "ok": true,
    "count": 8,
-   "checkedAt": "2026-12-08T06:59:27Z",
-   "lastSuccess": "2026-12-08T06:59:27Z"
+   "checkedAt": "2026-12-08T21:16:08Z",
+   "lastSuccess": "2026-12-08T21:16:08Z"
   },
   "LeetCode": {
    "ok": true,
    "count": 1,
-   "checkedAt": "2026-12-08T06:59:27Z",
-   "lastSuccess": "2026-12-08T06:59:27Z"
+   "checkedAt": "2026-12-08T21:16:08Z",
+   "lastSuccess": "2026-12-08T21:16:08Z"
   },
   "CTFtime": {
    "ok": true,
    "count": 22,
-   "checkedAt": "2026-12-08T06:59:27Z",
-   "lastSuccess": "2026-12-08T06:59:27Z"
+   "checkedAt": "2026-12-08T21:16:08Z",
+   "lastSuccess": "2026-12-08T21:16:08Z"
   },
   "링커리어": {
    "ok": true,
-   "count": 61,
-   "checkedAt": "2026-12-08T06:59:27Z",
-   "lastSuccess": "2026-12-08T06:59:27Z"
+   "count": 60,
+   "checkedAt": "2026-12-08T21:16:08Z",
+   "lastSuccess": "2026-12-08T21:16:08Z"
   },
   "콘테스트코리아": {
    "ok": true,
    "count": 8,
-   "checkedAt": "2026-12-08T06:59:27Z",
-   "lastSuccess": "2026-12-08T06:59:27Z"
+   "checkedAt": "2026-12-08T21:16:08Z",
+   "lastSuccess": "2026-12-08T21:16:08Z"
   },
   "연례 대회": {
    "ok": true,
    "count": 9,
-   "checkedAt": "2026-12-08T06:59:27Z",
-   "lastSuccess": "2026-12-08T06:59:27Z"
+   "checkedAt": "2026-12-08T21:16:08Z",
+   "lastSuccess": "2026-12-08T21:16:08Z"
   }
  },
  "contests": [
-  {
-   "id": "cf-2291",
-   "source": "Codeforces",
-   "cat": "algo",
-   "title": "ICPC 2026 Online Challenge 2 powered by Huawei",
-   "host": "Codeforces",
-   "url": "https://codeforces.com/contests/2291",
-   "kind": "대회일",
-   "date": "2026-12-08T11:00:00Z",
-   "start": "2026-12-08T11:00:00Z",
-   "end": "2026-12-22T11:00:00Z",
-   "allDay": false,
-   "meta": [
-    {
-     "label": "진행 시간",
-     "value": "14일"
-    },
-    {
-     "label": "진행 방식",
-     "value": "온라인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "누구나"
-    },
-    {
-     "label": "팀 구성",
-     "value": "개인"
-    }
-   ],
-   "summary": ""
-  },
-  {
-   "id": "cf-2282",
-   "source": "Codeforces",
-   "cat": "algo",
-   "title": "Kotlin Heroes: Episode 15",
-   "host": "Codeforces",
-   "url": "https://codeforces.com/contests/2282",
-   "kind": "대회일",
-   "date": "2026-12-08T14:35:00Z",
-   "start": "2026-12-08T14:35:00Z",
-   "end": "2026-12-08T17:05:00Z",
-   "allDay": false,
-   "meta": [
-    {
-     "label": "진행 시간",
-     "value": "2시간 30분"
-    },
-    {
-     "label": "진행 방식",
-     "value": "온라인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "누구나"
-    },
-    {
-     "label": "팀 구성",
-     "value": "개인"
-    }
-   ],
-   "summary": ""
-  },
-  {
-   "id": "lk-367083",
-   "source": "링커리어",
-   "cat": "contest",
-   "title": "2026 삼색이수 브랜드 홍보 AI 숏폼 영상 공모전",
-   "host": "삼색이수상권상인 협동조합",
-   "url": "https://linkareer.com/activity/367083",
-   "kind": "접수 마감",
-   "date": "2026-12-08T14:59:59Z",
-   "start": null,
-   "end": "2026-12-08T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null
-  },
   {
    "id": "ck-202611240040",
    "source": "콘테스트코리아",
@@ -2336,7 +2243,7 @@
      "value": "원문 확인"
     }
    ],
-   "summary": "",
+   "summary": "TODO --- Infra sponsored by goo.gle/ctfsponsorship",
    "tag": "CTF"
   },
   {
@@ -3424,7 +3331,7 @@
      "value": "31.47"
     }
    ],
-   "summary": "EHAX CTF 2026 is a 36 hour long jeopardy style capture the flag competition. Team size: no limit The challenges cover various topics such as: Cryptography, Web Security, Reverse Engineering, Binary Exploitation, Forensics, AI/ML security and IOT security. There is a flag associated to each level, players have to solve the challenges and submit the flags to…",
+   "summary": "EHAX CTF 2027 is a 36 hour long jeopardy style capture the flag competition. Team size: no limit The challenges cover various topics such as: Cryptography, Web Security, Reverse Engineering, Binary Exploitation, Forensics, AI/ML security and IOT security. There is a flag associated to each level, players have to solve the challenges and submit the flags to…",
    "tag": "CTF"
   }
  ],
