@@ -1,153 +1,50 @@
 {
- "updatedAt": "2026-12-09T05:19:57Z",
+ "updatedAt": "2026-12-09T23:58:36Z",
  "sources": {
   "Codeforces": {
    "ok": true,
    "count": 4,
-   "checkedAt": "2026-12-09T05:19:57Z",
-   "lastSuccess": "2026-12-09T05:19:57Z"
+   "checkedAt": "2026-12-09T23:58:36Z",
+   "lastSuccess": "2026-12-09T23:58:36Z"
   },
   "AtCoder": {
    "ok": true,
-   "count": 8,
-   "checkedAt": "2026-12-09T05:19:57Z",
-   "lastSuccess": "2026-12-09T05:19:57Z"
+   "count": 9,
+   "checkedAt": "2026-12-09T23:58:36Z",
+   "lastSuccess": "2026-12-09T23:58:36Z"
   },
   "LeetCode": {
    "ok": true,
    "count": 1,
-   "checkedAt": "2026-12-09T05:19:57Z",
-   "lastSuccess": "2026-12-09T05:19:57Z"
+   "checkedAt": "2026-12-09T23:58:36Z",
+   "lastSuccess": "2026-12-09T23:58:36Z"
   },
   "CTFtime": {
    "ok": true,
    "count": 22,
-   "checkedAt": "2026-12-09T05:19:57Z",
-   "lastSuccess": "2026-12-09T05:19:57Z"
+   "checkedAt": "2026-12-09T23:58:36Z",
+   "lastSuccess": "2026-12-09T23:58:36Z"
   },
   "링커리어": {
    "ok": true,
-   "count": 60,
-   "checkedAt": "2026-12-09T05:19:57Z",
-   "lastSuccess": "2026-12-09T05:19:57Z"
+   "count": 59,
+   "checkedAt": "2026-12-09T23:58:36Z",
+   "lastSuccess": "2026-12-09T23:58:36Z"
   },
   "콘테스트코리아": {
    "ok": true,
-   "count": 10,
-   "checkedAt": "2026-12-09T05:19:57Z",
-   "lastSuccess": "2026-12-09T05:19:57Z"
+   "count": 9,
+   "checkedAt": "2026-12-09T23:58:36Z",
+   "lastSuccess": "2026-12-09T23:58:36Z"
   },
   "연례 대회": {
    "ok": true,
    "count": 9,
-   "checkedAt": "2026-12-09T05:19:57Z",
-   "lastSuccess": "2026-12-09T05:19:57Z"
+   "checkedAt": "2026-12-09T23:58:36Z",
+   "lastSuccess": "2026-12-09T23:58:36Z"
   }
  },
  "contests": [
-  {
-   "id": "ck-202611240040",
-   "source": "콘테스트코리아",
-   "cat": "ai",
-   "title": "[대구광역시 남구] AI 행정혁신 경진대회",
-   "host": "대구광역시 남구청, 계명대학교 창업지원단",
-   "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202611240040",
-   "kind": "접수 마감",
-   "date": "2026-12-09T14:59:59Z",
-   "start": null,
-   "end": "2026-12-09T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "참가 대상",
-     "value": "대학생, 대학원생, 일반인"
-    },
-    {
-     "label": "참가비",
-     "value": "원문 확인"
-    },
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": "AI",
-   "timeline": [
-    {
-     "label": "접수",
-     "start": "2026-11-23T15:00:00Z",
-     "end": "2026-12-09T14:59:59Z"
-    },
-    {
-     "label": "발표",
-     "start": "2026-12-13T15:00:00Z",
-     "end": "2026-12-14T14:59:59Z"
-    }
-   ]
-  },
-  {
-   "id": "lk-367037",
-   "source": "링커리어",
-   "cat": "ai",
-   "title": "대구광역시 남구 AI 행정혁신 경진대회",
-   "host": "대구광역시 남구청, 계명대학교 창업지원단",
-   "url": "https://linkareer.com/activity/367037",
-   "kind": "접수 마감",
-   "date": "2026-12-09T14:59:59Z",
-   "start": null,
-   "end": "2026-12-09T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": "AI"
-  },
-  {
-   "id": "lk-369046",
-   "source": "링커리어",
-   "cat": "contest",
-   "title": "생성형 AI를 활용한 사학연금 ESG경영 콘텐츠 공모전",
-   "host": "사립학교교직원연금공단",
-   "url": "https://linkareer.com/activity/369046",
-   "kind": "접수 마감",
-   "date": "2026-12-09T14:59:59Z",
-   "start": null,
-   "end": "2026-12-09T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null
-  },
   {
    "id": "lk-367085",
    "source": "링커리어",
@@ -2205,6 +2102,42 @@
    "tag": "CTF"
   },
   {
+   "id": "atc-ahc076",
+   "source": "AtCoder",
+   "cat": "algo",
+   "title": "AtCoder Heuristic Contest 076",
+   "host": "AtCoder",
+   "url": "https://atcoder.jp/contests/ahc076",
+   "kind": "대회일",
+   "date": "2026-12-26T06:00:00Z",
+   "start": "2026-12-26T06:00:00Z",
+   "end": "2026-12-26T10:00:00Z",
+   "allDay": false,
+   "meta": [
+    {
+     "label": "진행 시간",
+     "value": "4시간"
+    },
+    {
+     "label": "진행 방식",
+     "value": "온라인"
+    },
+    {
+     "label": "레이팅 범위",
+     "value": "All"
+    },
+    {
+     "label": "팀 구성",
+     "value": "개인"
+    },
+    {
+     "label": "종류",
+     "value": "휴리스틱(최적화)"
+    }
+   ],
+   "summary": ""
+  },
+  {
    "id": "atc-abc490",
    "source": "AtCoder",
    "cat": "algo",
@@ -2580,6 +2513,35 @@
     }
    ],
    "summary": ""
+  },
+  {
+   "id": "lk-370190",
+   "source": "링커리어",
+   "cat": "ai",
+   "title": "2026 천안시 AI 기본사회를 위한 아이디어 경진대회",
+   "host": "한국기술교육대학교 앵커사업단",
+   "url": "https://linkareer.com/activity/370190",
+   "kind": "접수 마감",
+   "date": "2027-01-02T14:59:59Z",
+   "start": null,
+   "end": "2027-01-02T14:59:59Z",
+   "allDay": true,
+   "meta": [
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "원문 확인"
+    },
+    {
+     "label": "팀 구성",
+     "value": "원문 확인"
+    }
+   ],
+   "summary": "",
+   "tag": "AI"
   },
   {
    "id": "lk-369260",
