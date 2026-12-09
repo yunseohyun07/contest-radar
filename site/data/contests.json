@@ -1,47 +1,47 @@
 {
- "updatedAt": "2026-12-08T21:16:08Z",
+ "updatedAt": "2026-12-09T05:19:57Z",
  "sources": {
   "Codeforces": {
    "ok": true,
    "count": 4,
-   "checkedAt": "2026-12-08T21:16:08Z",
-   "lastSuccess": "2026-12-08T21:16:08Z"
+   "checkedAt": "2026-12-09T05:19:57Z",
+   "lastSuccess": "2026-12-09T05:19:57Z"
   },
   "AtCoder": {
    "ok": true,
    "count": 8,
-   "checkedAt": "2026-12-08T21:16:08Z",
-   "lastSuccess": "2026-12-08T21:16:08Z"
+   "checkedAt": "2026-12-09T05:19:57Z",
+   "lastSuccess": "2026-12-09T05:19:57Z"
   },
   "LeetCode": {
    "ok": true,
    "count": 1,
-   "checkedAt": "2026-12-08T21:16:08Z",
-   "lastSuccess": "2026-12-08T21:16:08Z"
+   "checkedAt": "2026-12-09T05:19:57Z",
+   "lastSuccess": "2026-12-09T05:19:57Z"
   },
   "CTFtime": {
    "ok": true,
    "count": 22,
-   "checkedAt": "2026-12-08T21:16:08Z",
-   "lastSuccess": "2026-12-08T21:16:08Z"
+   "checkedAt": "2026-12-09T05:19:57Z",
+   "lastSuccess": "2026-12-09T05:19:57Z"
   },
   "링커리어": {
    "ok": true,
    "count": 60,
-   "checkedAt": "2026-12-08T21:16:08Z",
-   "lastSuccess": "2026-12-08T21:16:08Z"
+   "checkedAt": "2026-12-09T05:19:57Z",
+   "lastSuccess": "2026-12-09T05:19:57Z"
   },
   "콘테스트코리아": {
    "ok": true,
-   "count": 8,
-   "checkedAt": "2026-12-08T21:16:08Z",
-   "lastSuccess": "2026-12-08T21:16:08Z"
+   "count": 10,
+   "checkedAt": "2026-12-09T05:19:57Z",
+   "lastSuccess": "2026-12-09T05:19:57Z"
   },
   "연례 대회": {
    "ok": true,
    "count": 9,
-   "checkedAt": "2026-12-08T21:16:08Z",
-   "lastSuccess": "2026-12-08T21:16:08Z"
+   "checkedAt": "2026-12-09T05:19:57Z",
+   "lastSuccess": "2026-12-09T05:19:57Z"
   }
  },
  "contests": [
@@ -1152,6 +1152,56 @@
    ]
   },
   {
+   "id": "ck-202612010027",
+   "source": "콘테스트코리아",
+   "cat": "contest",
+   "title": "2026 서울대 소형 자율드론 챌린지",
+   "host": "서울대학교 ANCHOR 사업단",
+   "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612010027",
+   "kind": "접수 마감",
+   "date": "2026-12-14T14:59:59Z",
+   "start": null,
+   "end": "2026-12-14T14:59:59Z",
+   "allDay": true,
+   "meta": [
+    {
+     "label": "참가 대상",
+     "value": "대학생, 대학원생"
+    },
+    {
+     "label": "참가비",
+     "value": "원문 확인"
+    },
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    },
+    {
+     "label": "팀 구성",
+     "value": "원문 확인"
+    }
+   ],
+   "summary": "",
+   "tag": null,
+   "timeline": [
+    {
+     "label": "접수",
+     "start": "2026-11-29T15:00:00Z",
+     "end": "2026-12-14T14:59:59Z"
+    },
+    {
+     "label": "심사",
+     "start": "2026-12-14T15:00:00Z",
+     "end": "2027-01-29T14:59:59Z"
+    },
+    {
+     "label": "발표",
+     "start": "2027-01-28T15:00:00Z",
+     "end": "2027-01-29T14:59:59Z"
+    }
+   ]
+  },
+  {
    "id": "lk-369648",
    "source": "링커리어",
    "cat": "contest",
@@ -1266,6 +1316,56 @@
    ],
    "summary": "",
    "tag": null
+  },
+  {
+   "id": "ck-202612010009",
+   "source": "콘테스트코리아",
+   "cat": "contest",
+   "title": "제1회 선봄 AI 박람회",
+   "host": "선봄(SEONBOM)",
+   "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612010009",
+   "kind": "접수 마감",
+   "date": "2026-12-14T14:59:59Z",
+   "start": null,
+   "end": "2026-12-14T14:59:59Z",
+   "allDay": true,
+   "meta": [
+    {
+     "label": "참가 대상",
+     "value": "누구나, 유치원, 초등학생, 중학생, 고등학생, 대학생, 대학원생, 일반인, 외국인"
+    },
+    {
+     "label": "참가비",
+     "value": "원문 확인"
+    },
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    },
+    {
+     "label": "팀 구성",
+     "value": "원문 확인"
+    }
+   ],
+   "summary": "",
+   "tag": null,
+   "timeline": [
+    {
+     "label": "접수",
+     "start": "2026-11-30T15:00:00Z",
+     "end": "2026-12-14T14:59:59Z"
+    },
+    {
+     "label": "심사",
+     "start": "2026-12-14T15:00:00Z",
+     "end": "2026-12-21T14:59:59Z"
+    },
+    {
+     "label": "발표",
+     "start": "2026-12-21T15:00:00Z",
+     "end": "2026-12-22T14:59:59Z"
+    }
+   ]
   },
   {
    "id": "lk-368357",
