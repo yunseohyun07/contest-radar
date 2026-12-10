@@ -8,15 +8,17 @@ X-WR-TIMEZONE:Asia/Seoul
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:lk-370190@contest-radar
-DTSTAMP:20261209T235836Z
+UID:ck-202612090022@contest-radar
+DTSTAMP:20261210T091328Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:[접수 마감] 2026 천안시 AI 기본사회를 위한 아이
  디어 경진대회
-URL:https://linkareer.com/activity/370190
-DESCRIPTION:한국기술교육대학교 앵커사업단\nhttps://linkaree
- r.com/activity/370190
+URL:https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=0314100
+ 01&str_no=202612090022
+DESCRIPTION:한국기술교육대학교 앵커사업단\nhttps://www.cont
+ estkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=2026120900
+ 22
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
