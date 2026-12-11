@@ -1,108 +1,50 @@
 {
- "updatedAt": "2026-12-10T09:13:28Z",
+ "updatedAt": "2026-12-11T02:27:45Z",
  "sources": {
   "Codeforces": {
    "ok": true,
    "count": 4,
-   "checkedAt": "2026-12-10T09:13:28Z",
-   "lastSuccess": "2026-12-10T09:13:28Z"
+   "checkedAt": "2026-12-11T02:27:45Z",
+   "lastSuccess": "2026-12-11T02:27:45Z"
   },
   "AtCoder": {
    "ok": true,
-   "count": 9,
-   "checkedAt": "2026-12-10T09:13:28Z",
-   "lastSuccess": "2026-12-10T09:13:28Z"
+   "count": 11,
+   "checkedAt": "2026-12-11T02:27:45Z",
+   "lastSuccess": "2026-12-11T02:27:45Z"
   },
   "LeetCode": {
    "ok": true,
    "count": 1,
-   "checkedAt": "2026-12-10T09:13:28Z",
-   "lastSuccess": "2026-12-10T09:13:28Z"
+   "checkedAt": "2026-12-11T02:27:45Z",
+   "lastSuccess": "2026-12-11T02:27:45Z"
   },
   "CTFtime": {
    "ok": true,
    "count": 22,
-   "checkedAt": "2026-12-10T09:13:28Z",
-   "lastSuccess": "2026-12-10T09:13:28Z"
+   "checkedAt": "2026-12-11T02:27:45Z",
+   "lastSuccess": "2026-12-11T02:27:45Z"
   },
   "링커리어": {
    "ok": true,
-   "count": 59,
-   "checkedAt": "2026-12-10T09:13:28Z",
-   "lastSuccess": "2026-12-10T09:13:28Z"
+   "count": 57,
+   "checkedAt": "2026-12-11T02:27:45Z",
+   "lastSuccess": "2026-12-11T02:27:45Z"
   },
   "콘테스트코리아": {
    "ok": true,
    "count": 10,
-   "checkedAt": "2026-12-10T09:13:28Z",
-   "lastSuccess": "2026-12-10T09:13:28Z"
+   "checkedAt": "2026-12-11T02:27:45Z",
+   "lastSuccess": "2026-12-11T02:27:45Z"
   },
   "연례 대회": {
    "ok": true,
    "count": 9,
-   "checkedAt": "2026-12-10T09:13:28Z",
-   "lastSuccess": "2026-12-10T09:13:28Z"
+   "checkedAt": "2026-12-11T02:27:45Z",
+   "lastSuccess": "2026-12-11T02:27:45Z"
   }
  },
  "contests": [
-  {
-   "id": "lk-367085",
-   "source": "링커리어",
-   "cat": "contest",
-   "title": "AI·공공데이터·정보공개 대국민 혁신 아이디어 공모전",
-   "host": "국토안전관리원",
-   "url": "https://linkareer.com/activity/367085",
-   "kind": "접수 마감",
-   "date": "2026-12-10T14:59:59Z",
-   "start": null,
-   "end": "2026-12-10T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null
-  },
-  {
-   "id": "lk-360286",
-   "source": "링커리어",
-   "cat": "contest",
-   "title": "춘천MBC AI영상 공모전",
-   "host": "춘천MBC",
-   "url": "https://linkareer.com/activity/360286",
-   "kind": "접수 마감",
-   "date": "2026-12-10T14:59:59Z",
-   "start": null,
-   "end": "2026-12-10T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null
-  },
   {
    "id": "ctf-3367",
    "source": "CTFtime",
@@ -357,6 +299,42 @@
    ],
    "summary": "Hey! You there! Do you like programming? Do you like puzzles? Do you like... money? Leo's 20th Birthday Bash is a 24-hour online team contest that's competitive-programming-ish, CTF-ish, math-olympiad-ish, and puzzle-hunt-ish, all wrapped into one. The contest runs on DMOJ, an online judge for competitive programming, and each team shares one DMOJ account t…",
    "tag": "CTF"
+  },
+  {
+   "id": "atc-future-contest-2027-final-open",
+   "source": "AtCoder",
+   "cat": "algo",
+   "title": "HACK TO THE FUTURE 2027 10回目記念特別本選 オープンコンテスト",
+   "host": "AtCoder",
+   "url": "https://atcoder.jp/contests/future-contest-2027-final-open",
+   "kind": "대회일",
+   "date": "2026-12-12T01:30:00Z",
+   "start": "2026-12-12T01:30:00Z",
+   "end": "2026-12-12T07:30:00Z",
+   "allDay": false,
+   "meta": [
+    {
+     "label": "진행 시간",
+     "value": "6시간"
+    },
+    {
+     "label": "진행 방식",
+     "value": "온라인"
+    },
+    {
+     "label": "레이팅 범위",
+     "value": "Unrated"
+    },
+    {
+     "label": "팀 구성",
+     "value": "개인"
+    },
+    {
+     "label": "종류",
+     "value": "휴리스틱(최적화)"
+    }
+   ],
+   "summary": ""
   },
   {
    "id": "ctf-3532",
@@ -2811,6 +2789,38 @@
    ],
    "summary": "UofTCTF 2027 is the annual capture-the-flag competition organized by the UofTCTF team. This year’s event will take place online from January 8, 2027, at 7:00 PM EST to January 10, 2027, at 7:00 PM EST. It will be a jeopardy-style CTF with classic categories like web, pwn, crypto, rev, forensics, and misc. Join the event discord server: https://discord.gg/4m…",
    "tag": "CTF"
+  },
+  {
+   "id": "atc-arc235",
+   "source": "AtCoder",
+   "cat": "algo",
+   "title": "ALGO ARTIS Programming Contest 2027 January（AtCoder Regular Contest-- 235）",
+   "host": "AtCoder",
+   "url": "https://atcoder.jp/contests/arc235",
+   "kind": "대회일",
+   "date": "2027-01-10T12:00:00Z",
+   "start": "2027-01-10T12:00:00Z",
+   "end": "2027-01-10T14:00:00Z",
+   "allDay": false,
+   "meta": [
+    {
+     "label": "진행 시간",
+     "value": "2시간"
+    },
+    {
+     "label": "진행 방식",
+     "value": "온라인"
+    },
+    {
+     "label": "레이팅 범위",
+     "value": "800 - 2399"
+    },
+    {
+     "label": "팀 구성",
+     "value": "개인"
+    }
+   ],
+   "summary": ""
   },
   {
    "id": "lk-369646",
