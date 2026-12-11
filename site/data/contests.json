@@ -1,47 +1,47 @@
 {
- "updatedAt": "2026-12-11T02:27:45Z",
+ "updatedAt": "2026-12-11T10:47:49Z",
  "sources": {
   "Codeforces": {
    "ok": true,
    "count": 4,
-   "checkedAt": "2026-12-11T02:27:45Z",
-   "lastSuccess": "2026-12-11T02:27:45Z"
+   "checkedAt": "2026-12-11T10:47:49Z",
+   "lastSuccess": "2026-12-11T10:47:49Z"
   },
   "AtCoder": {
    "ok": true,
    "count": 11,
-   "checkedAt": "2026-12-11T02:27:45Z",
-   "lastSuccess": "2026-12-11T02:27:45Z"
+   "checkedAt": "2026-12-11T10:47:49Z",
+   "lastSuccess": "2026-12-11T10:47:49Z"
   },
   "LeetCode": {
    "ok": true,
    "count": 1,
-   "checkedAt": "2026-12-11T02:27:45Z",
-   "lastSuccess": "2026-12-11T02:27:45Z"
+   "checkedAt": "2026-12-11T10:47:49Z",
+   "lastSuccess": "2026-12-11T10:47:49Z"
   },
   "CTFtime": {
    "ok": true,
    "count": 22,
-   "checkedAt": "2026-12-11T02:27:45Z",
-   "lastSuccess": "2026-12-11T02:27:45Z"
+   "checkedAt": "2026-12-11T10:47:49Z",
+   "lastSuccess": "2026-12-11T10:47:49Z"
   },
   "링커리어": {
    "ok": true,
-   "count": 57,
-   "checkedAt": "2026-12-11T02:27:45Z",
-   "lastSuccess": "2026-12-11T02:27:45Z"
+   "count": 59,
+   "checkedAt": "2026-12-11T10:47:49Z",
+   "lastSuccess": "2026-12-11T10:47:49Z"
   },
   "콘테스트코리아": {
    "ok": true,
    "count": 10,
-   "checkedAt": "2026-12-11T02:27:45Z",
-   "lastSuccess": "2026-12-11T02:27:45Z"
+   "checkedAt": "2026-12-11T10:47:49Z",
+   "lastSuccess": "2026-12-11T10:47:49Z"
   },
   "연례 대회": {
    "ok": true,
    "count": 9,
-   "checkedAt": "2026-12-11T02:27:45Z",
-   "lastSuccess": "2026-12-11T02:27:45Z"
+   "checkedAt": "2026-12-11T10:47:49Z",
+   "lastSuccess": "2026-12-11T10:47:49Z"
   }
  },
  "contests": [
@@ -1674,6 +1674,35 @@
    "summary": ""
   },
   {
+   "id": "lk-370690",
+   "source": "링커리어",
+   "cat": "hack",
+   "title": "BAGELJAM : CAMPUS — 서울대학교 AI 게임잼",
+   "host": "베이글코드",
+   "url": "https://linkareer.com/activity/370690",
+   "kind": "접수 마감",
+   "date": "2026-12-20T14:59:59Z",
+   "start": null,
+   "end": "2026-12-20T14:59:59Z",
+   "allDay": true,
+   "meta": [
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "원문 확인"
+    },
+    {
+     "label": "팀 구성",
+     "value": "원문 확인"
+    }
+   ],
+   "summary": "",
+   "tag": null
+  },
+  {
    "id": "lk-367363",
    "source": "링커리어",
    "cat": "contest",
@@ -2459,6 +2488,35 @@
      "end": "2027-01-11T14:59:59Z"
     }
    ]
+  },
+  {
+   "id": "lk-370697",
+   "source": "링커리어",
+   "cat": "ai",
+   "title": "[총상금 140만원!] AI 실무 역량도 쌓고 수상경력도 얻자! 2027년 AI 직무 실무 과제 경진대회",
+   "host": "우석대학교",
+   "url": "https://linkareer.com/activity/370697",
+   "kind": "접수 마감",
+   "date": "2027-01-01T14:59:59Z",
+   "start": null,
+   "end": "2027-01-01T14:59:59Z",
+   "allDay": true,
+   "meta": [
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "원문 확인"
+    },
+    {
+     "label": "팀 구성",
+     "value": "원문 확인"
+    }
+   ],
+   "summary": "",
+   "tag": "AI"
   },
   {
    "id": "atc-abc491",
