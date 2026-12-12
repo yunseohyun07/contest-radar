@@ -1,341 +1,50 @@
 {
- "updatedAt": "2026-12-11T10:47:49Z",
+ "updatedAt": "2026-12-12T02:20:00Z",
  "sources": {
   "Codeforces": {
    "ok": true,
-   "count": 4,
-   "checkedAt": "2026-12-11T10:47:49Z",
-   "lastSuccess": "2026-12-11T10:47:49Z"
+   "count": 3,
+   "checkedAt": "2026-12-12T02:20:00Z",
+   "lastSuccess": "2026-12-12T02:20:00Z"
   },
   "AtCoder": {
    "ok": true,
-   "count": 11,
-   "checkedAt": "2026-12-11T10:47:49Z",
-   "lastSuccess": "2026-12-11T10:47:49Z"
+   "count": 10,
+   "checkedAt": "2026-12-12T02:20:00Z",
+   "lastSuccess": "2026-12-12T02:20:00Z"
   },
   "LeetCode": {
    "ok": true,
    "count": 1,
-   "checkedAt": "2026-12-11T10:47:49Z",
-   "lastSuccess": "2026-12-11T10:47:49Z"
+   "checkedAt": "2026-12-12T02:20:00Z",
+   "lastSuccess": "2026-12-12T02:20:00Z"
   },
   "CTFtime": {
    "ok": true,
-   "count": 22,
-   "checkedAt": "2026-12-11T10:47:49Z",
-   "lastSuccess": "2026-12-11T10:47:49Z"
+   "count": 20,
+   "checkedAt": "2026-12-12T02:20:00Z",
+   "lastSuccess": "2026-12-12T02:20:00Z"
   },
   "링커리어": {
    "ok": true,
-   "count": 59,
-   "checkedAt": "2026-12-11T10:47:49Z",
-   "lastSuccess": "2026-12-11T10:47:49Z"
+   "count": 55,
+   "checkedAt": "2026-12-12T02:20:00Z",
+   "lastSuccess": "2026-12-12T02:20:00Z"
   },
   "콘테스트코리아": {
    "ok": true,
    "count": 10,
-   "checkedAt": "2026-12-11T10:47:49Z",
-   "lastSuccess": "2026-12-11T10:47:49Z"
+   "checkedAt": "2026-12-12T02:20:00Z",
+   "lastSuccess": "2026-12-12T02:20:00Z"
   },
   "연례 대회": {
    "ok": true,
    "count": 9,
-   "checkedAt": "2026-12-11T10:47:49Z",
-   "lastSuccess": "2026-12-11T10:47:49Z"
+   "checkedAt": "2026-12-12T02:20:00Z",
+   "lastSuccess": "2026-12-12T02:20:00Z"
   }
  },
  "contests": [
-  {
-   "id": "ctf-3367",
-   "source": "CTFtime",
-   "cat": "ai",
-   "title": "niteCTF 2026",
-   "host": "Cryptonite",
-   "url": "https://ctftime.org/event/3367/",
-   "kind": "대회일",
-   "date": "2026-12-11T12:00:00Z",
-   "start": "2026-12-11T12:00:00Z",
-   "end": "2026-12-13T12:00:00Z",
-   "allDay": false,
-   "meta": [
-    {
-     "label": "형식",
-     "value": "Jeopardy"
-    },
-    {
-     "label": "진행 방식",
-     "value": "온라인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "누구나"
-    },
-    {
-     "label": "진행 시간",
-     "value": "2일"
-    },
-    {
-     "label": "상금",
-     "value": "1st - $300 + IDA Pro Expert-2 Licence 2nd - $200+ IDA Pro Expert-2 Licence 3rd…"
-    },
-    {
-     "label": "CTFtime 가중치",
-     "value": "59"
-    }
-   ],
-   "summary": "niteCTF, hosted by Cryptonite, is designed to help students explore new & diverse areas of cybersecurity while providing a platform for experienced players to sharpen their skills. The CTF features a wide range of challenges spanning multiple domains including Hardware Security, Cryptography, Web Exploitation, Digital Forensics, Binary Exploitation, Reverse…",
-   "tag": "CTF"
-  },
-  {
-   "id": "cf-2295",
-   "source": "Codeforces",
-   "cat": "algo",
-   "title": "Codeforces Round 1140 (Div. 3)",
-   "host": "Codeforces",
-   "url": "https://codeforces.com/contests/2295",
-   "kind": "대회일",
-   "date": "2026-12-11T14:35:00Z",
-   "start": "2026-12-11T14:35:00Z",
-   "end": "2026-12-11T16:50:00Z",
-   "allDay": false,
-   "meta": [
-    {
-     "label": "진행 시간",
-     "value": "2시간 15분"
-    },
-    {
-     "label": "진행 방식",
-     "value": "온라인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "누구나 (Div. 3)"
-    },
-    {
-     "label": "팀 구성",
-     "value": "개인"
-    }
-   ],
-   "summary": ""
-  },
-  {
-   "id": "lk-367616",
-   "source": "링커리어",
-   "cat": "contest",
-   "title": "2026 비 마이 에이전트(Be My Agent) 공모전",
-   "host": "과학기술정보통신부",
-   "url": "https://linkareer.com/activity/367616",
-   "kind": "접수 마감",
-   "date": "2026-12-11T14:59:59Z",
-   "start": null,
-   "end": "2026-12-11T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null
-  },
-  {
-   "id": "lk-366278",
-   "source": "링커리어",
-   "cat": "contest",
-   "title": "AI학과 2026『일상의 편리를 위한 AI서비스개발 공모전』",
-   "host": "세종사이버대학교 AI학과",
-   "url": "https://linkareer.com/activity/366278",
-   "kind": "접수 마감",
-   "date": "2026-12-11T14:59:59Z",
-   "start": null,
-   "end": "2026-12-11T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null
-  },
-  {
-   "id": "lk-365775",
-   "source": "링커리어",
-   "cat": "contest",
-   "title": "[밀양시] 밀양아리랑대축제 AI 포스터 공모전",
-   "host": "밀양시청",
-   "url": "https://linkareer.com/activity/365775",
-   "kind": "접수 마감",
-   "date": "2026-12-11T14:59:59Z",
-   "start": null,
-   "end": "2026-12-11T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null
-  },
-  {
-   "id": "lk-367472",
-   "source": "링커리어",
-   "cat": "contest",
-   "title": "[서울특별시동부교육지원청] 2026년 서울교육 AI 활용 공모전",
-   "host": "서울특별시동부교육지원청",
-   "url": "https://linkareer.com/activity/367472",
-   "kind": "접수 마감",
-   "date": "2026-12-11T14:59:59Z",
-   "start": null,
-   "end": "2026-12-11T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null
-  },
-  {
-   "id": "lk-367521",
-   "source": "링커리어",
-   "cat": "contest",
-   "title": "「2026 비 마이 에이전트(Be My Agent) 공모전」",
-   "host": "(주)인공지능팩토리",
-   "url": "https://linkareer.com/activity/367521",
-   "kind": "접수 마감",
-   "date": "2026-12-11T14:59:59Z",
-   "start": null,
-   "end": "2026-12-11T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null
-  },
-  {
-   "id": "ctf-3498",
-   "source": "CTFtime",
-   "cat": "ai",
-   "title": "Leo's 20th Birthday Bash",
-   "host": "SanguineChameleon",
-   "url": "https://ctftime.org/event/3498/",
-   "kind": "대회일",
-   "date": "2026-12-12T01:00:00Z",
-   "start": "2026-12-12T01:00:00Z",
-   "end": "2026-12-13T01:00:00Z",
-   "allDay": false,
-   "meta": [
-    {
-     "label": "형식",
-     "value": "Hack quest"
-    },
-    {
-     "label": "진행 방식",
-     "value": "온라인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "Casual"
-    },
-    {
-     "label": "진행 시간",
-     "value": "24시간"
-    },
-    {
-     "label": "상금",
-     "value": "1st place: USD 512 2nd place: USD 256 3rd place: USD 128 Bounty: USD 64 for the…"
-    }
-   ],
-   "summary": "Hey! You there! Do you like programming? Do you like puzzles? Do you like... money? Leo's 20th Birthday Bash is a 24-hour online team contest that's competitive-programming-ish, CTF-ish, math-olympiad-ish, and puzzle-hunt-ish, all wrapped into one. The contest runs on DMOJ, an online judge for competitive programming, and each team shares one DMOJ account t…",
-   "tag": "CTF"
-  },
-  {
-   "id": "atc-future-contest-2027-final-open",
-   "source": "AtCoder",
-   "cat": "algo",
-   "title": "HACK TO THE FUTURE 2027 10回目記念特別本選 オープンコンテスト",
-   "host": "AtCoder",
-   "url": "https://atcoder.jp/contests/future-contest-2027-final-open",
-   "kind": "대회일",
-   "date": "2026-12-12T01:30:00Z",
-   "start": "2026-12-12T01:30:00Z",
-   "end": "2026-12-12T07:30:00Z",
-   "allDay": false,
-   "meta": [
-    {
-     "label": "진행 시간",
-     "value": "6시간"
-    },
-    {
-     "label": "진행 방식",
-     "value": "온라인"
-    },
-    {
-     "label": "레이팅 범위",
-     "value": "Unrated"
-    },
-    {
-     "label": "팀 구성",
-     "value": "개인"
-    },
-    {
-     "label": "종류",
-     "value": "휴리스틱(최적화)"
-    }
-   ],
-   "summary": ""
-  },
   {
    "id": "ctf-3532",
    "source": "CTFtime",
@@ -2053,6 +1762,35 @@
    "date": "2026-12-23T14:59:59Z",
    "start": null,
    "end": "2026-12-23T14:59:59Z",
+   "allDay": true,
+   "meta": [
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "원문 확인"
+    },
+    {
+     "label": "팀 구성",
+     "value": "원문 확인"
+    }
+   ],
+   "summary": "",
+   "tag": null
+  },
+  {
+   "id": "lk-370823",
+   "source": "링커리어",
+   "cat": "contest",
+   "title": "AiM 크리스마스 캐롤 '대놓고 AI' 작곡 공모전",
+   "host": "나인뮤직 아카데미",
+   "url": "https://linkareer.com/activity/370823",
+   "kind": "접수 마감",
+   "date": "2026-12-25T14:59:59Z",
+   "start": null,
+   "end": "2026-12-25T14:59:59Z",
    "allDay": true,
    "meta": [
     {
