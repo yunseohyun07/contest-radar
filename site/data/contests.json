@@ -1,114 +1,50 @@
 {
- "updatedAt": "2026-12-13T01:01:55Z",
+ "updatedAt": "2026-12-13T08:59:21Z",
  "sources": {
   "Codeforces": {
    "ok": true,
-   "count": 3,
-   "checkedAt": "2026-12-13T01:01:55Z",
-   "lastSuccess": "2026-12-13T01:01:55Z"
+   "count": 2,
+   "checkedAt": "2026-12-13T08:59:21Z",
+   "lastSuccess": "2026-12-13T08:59:21Z"
   },
   "AtCoder": {
    "ok": true,
    "count": 9,
-   "checkedAt": "2026-12-13T01:01:55Z",
-   "lastSuccess": "2026-12-13T01:01:55Z"
+   "checkedAt": "2026-12-13T08:59:21Z",
+   "lastSuccess": "2026-12-13T08:59:21Z"
   },
   "LeetCode": {
    "ok": true,
    "count": 2,
-   "checkedAt": "2026-12-13T01:01:55Z",
-   "lastSuccess": "2026-12-13T01:01:55Z"
+   "checkedAt": "2026-12-13T08:59:21Z",
+   "lastSuccess": "2026-12-13T08:59:21Z"
   },
   "CTFtime": {
    "ok": true,
    "count": 17,
-   "checkedAt": "2026-12-13T01:01:55Z",
-   "lastSuccess": "2026-12-13T01:01:55Z"
+   "checkedAt": "2026-12-13T08:59:21Z",
+   "lastSuccess": "2026-12-13T08:59:21Z"
   },
   "링커리어": {
    "ok": true,
    "count": 52,
-   "checkedAt": "2026-12-13T01:01:55Z",
-   "lastSuccess": "2026-12-13T01:01:55Z"
+   "checkedAt": "2026-12-13T08:59:21Z",
+   "lastSuccess": "2026-12-13T08:59:21Z"
   },
   "콘테스트코리아": {
    "ok": true,
-   "count": 9,
-   "checkedAt": "2026-12-13T01:01:55Z",
-   "lastSuccess": "2026-12-13T01:01:55Z"
+   "count": 10,
+   "checkedAt": "2026-12-13T08:59:21Z",
+   "lastSuccess": "2026-12-13T08:59:21Z"
   },
   "연례 대회": {
    "ok": true,
    "count": 9,
-   "checkedAt": "2026-12-13T01:01:55Z",
-   "lastSuccess": "2026-12-13T01:01:55Z"
+   "checkedAt": "2026-12-13T08:59:21Z",
+   "lastSuccess": "2026-12-13T08:59:21Z"
   }
  },
  "contests": [
-  {
-   "id": "lc-weekly-contest-532",
-   "source": "LeetCode",
-   "cat": "algo",
-   "title": "LeetCode Weekly Contest 532",
-   "host": "LeetCode",
-   "url": "https://leetcode.com/contest/weekly-contest-532",
-   "kind": "대회일",
-   "date": "2026-12-13T02:30:00Z",
-   "start": "2026-12-13T02:30:00Z",
-   "end": "2026-12-13T04:00:00Z",
-   "allDay": false,
-   "meta": [
-    {
-     "label": "진행 시간",
-     "value": "1시간 30분"
-    },
-    {
-     "label": "진행 방식",
-     "value": "온라인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "누구나"
-    },
-    {
-     "label": "팀 구성",
-     "value": "개인"
-    }
-   ],
-   "summary": ""
-  },
-  {
-   "id": "cf-2296",
-   "source": "Codeforces",
-   "cat": "algo",
-   "title": "2026-2027 ICPC, NERC, Northern Eurasia Finals (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
-   "host": "Codeforces",
-   "url": "https://codeforces.com/contests/2296",
-   "kind": "대회일",
-   "date": "2026-12-13T08:05:00Z",
-   "start": "2026-12-13T08:05:00Z",
-   "end": "2026-12-13T13:05:00Z",
-   "allDay": false,
-   "meta": [
-    {
-     "label": "진행 시간",
-     "value": "5시간"
-    },
-    {
-     "label": "진행 방식",
-     "value": "온라인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "누구나"
-    },
-    {
-     "label": "팀 구성",
-     "value": "개인"
-    }
-   ],
-   "summary": ""
-  },
   {
    "id": "atc-agc080",
    "source": "AtCoder",
@@ -1103,6 +1039,38 @@
    "summary": ""
   },
   {
+   "id": "lc-weekly-contest-533",
+   "source": "LeetCode",
+   "cat": "algo",
+   "title": "LeetCode Weekly Contest 533",
+   "host": "LeetCode",
+   "url": "https://leetcode.com/contest/weekly-contest-533",
+   "kind": "대회일",
+   "date": "2026-12-20T02:30:00Z",
+   "start": "2026-12-20T02:30:00Z",
+   "end": "2026-12-20T04:00:00Z",
+   "allDay": false,
+   "meta": [
+    {
+     "label": "진행 시간",
+     "value": "1시간 30분"
+    },
+    {
+     "label": "진행 방식",
+     "value": "온라인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "누구나"
+    },
+    {
+     "label": "팀 구성",
+     "value": "개인"
+    }
+   ],
+   "summary": ""
+  },
+  {
    "id": "atc-abc489",
    "source": "AtCoder",
    "cat": "algo",
@@ -1328,6 +1296,56 @@
    ],
    "summary": "",
    "tag": "AI"
+  },
+  {
+   "id": "ck-202612090031",
+   "source": "콘테스트코리아",
+   "cat": "contest",
+   "title": "[한국원자력협력재단] 2027 원자력 AI 부트캠프 참가자 모집(~'26.12.20)",
+   "host": "한국원자력협력재단",
+   "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612090031",
+   "kind": "접수 마감",
+   "date": "2026-12-20T14:59:59Z",
+   "start": null,
+   "end": "2026-12-20T14:59:59Z",
+   "allDay": true,
+   "meta": [
+    {
+     "label": "참가 대상",
+     "value": "대학생, 대학원생"
+    },
+    {
+     "label": "참가비",
+     "value": "원문 확인"
+    },
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    },
+    {
+     "label": "팀 구성",
+     "value": "원문 확인"
+    }
+   ],
+   "summary": "",
+   "tag": null,
+   "timeline": [
+    {
+     "label": "접수",
+     "start": "2026-11-25T15:00:00Z",
+     "end": "2026-12-20T14:59:59Z"
+    },
+    {
+     "label": "심사",
+     "start": "2026-12-20T15:00:00Z",
+     "end": "2026-12-31T14:59:59Z"
+    },
+    {
+     "label": "발표",
+     "start": "2026-12-30T15:00:00Z",
+     "end": "2026-12-31T14:59:59Z"
+    }
+   ]
   },
   {
    "id": "lk-368649",
@@ -1592,7 +1610,7 @@
     },
     {
      "label": "상금",
-     "value": "CASH PRIZE POOL TBA 1st place - 5x .xyz domains 2nd place - 4x .xyz domains 3rd…"
+     "value": "MORE PRIZE POOL TBA CONFIRMED PRIZE POOL: NEARLY $6,000 IN RETAIL VALUE! 1st Pl…"
     }
    ],
    "summary": "After coming together with an amazing run in 2026, the team at idktheflag is excited to announce our first, end of year CTF! Categories will include Crypto, Pwn, Rev, Forensics, OSINT and NOT Web (maybe)! We've taken a lot of care to ensure each challenge we put out is original and not slopped with AI. Likewise, we will take a stance against fully autonomou…",
