@@ -7,13 +7,15 @@ X-WR-TIMEZONE:Asia/Seoul
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:lk-369260@contest-radar
-DTSTAMP:20261213T085921Z
+UID:ck-202612110012@contest-radar
+DTSTAMP:20261214T004227Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:[접수 마감] ZENprep Global AI Marketing Challenge
-URL:https://linkareer.com/activity/369260
-DESCRIPTION:Zentryx\nhttps://linkareer.com/activity/369260
+URL:https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=0314100
+ 01&str_no=202612110012
+DESCRIPTION:ZENprep\nhttps://www.contestkorea.com/sub/view.php?int_gbn=1&
+ Txt_bcode=031410001&str_no=202612110012
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D

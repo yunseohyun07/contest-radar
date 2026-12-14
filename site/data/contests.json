@@ -1,314 +1,50 @@
 {
- "updatedAt": "2026-12-13T08:59:21Z",
+ "updatedAt": "2026-12-14T00:42:27Z",
  "sources": {
   "Codeforces": {
    "ok": true,
-   "count": 2,
-   "checkedAt": "2026-12-13T08:59:21Z",
-   "lastSuccess": "2026-12-13T08:59:21Z"
+   "count": 3,
+   "checkedAt": "2026-12-14T00:42:27Z",
+   "lastSuccess": "2026-12-14T00:42:27Z"
   },
   "AtCoder": {
    "ok": true,
-   "count": 9,
-   "checkedAt": "2026-12-13T08:59:21Z",
-   "lastSuccess": "2026-12-13T08:59:21Z"
+   "count": 8,
+   "checkedAt": "2026-12-14T00:42:27Z",
+   "lastSuccess": "2026-12-14T00:42:27Z"
   },
   "LeetCode": {
    "ok": true,
    "count": 2,
-   "checkedAt": "2026-12-13T08:59:21Z",
-   "lastSuccess": "2026-12-13T08:59:21Z"
+   "checkedAt": "2026-12-14T00:42:27Z",
+   "lastSuccess": "2026-12-14T00:42:27Z"
   },
   "CTFtime": {
    "ok": true,
    "count": 17,
-   "checkedAt": "2026-12-13T08:59:21Z",
-   "lastSuccess": "2026-12-13T08:59:21Z"
+   "checkedAt": "2026-12-14T00:42:27Z",
+   "lastSuccess": "2026-12-14T00:42:27Z"
   },
   "링커리어": {
    "ok": true,
-   "count": 52,
-   "checkedAt": "2026-12-13T08:59:21Z",
-   "lastSuccess": "2026-12-13T08:59:21Z"
+   "count": 44,
+   "checkedAt": "2026-12-14T00:42:27Z",
+   "lastSuccess": "2026-12-14T00:42:27Z"
   },
   "콘테스트코리아": {
    "ok": true,
-   "count": 10,
-   "checkedAt": "2026-12-13T08:59:21Z",
-   "lastSuccess": "2026-12-13T08:59:21Z"
+   "count": 11,
+   "checkedAt": "2026-12-14T00:42:27Z",
+   "lastSuccess": "2026-12-14T00:42:27Z"
   },
   "연례 대회": {
    "ok": true,
    "count": 9,
-   "checkedAt": "2026-12-13T08:59:21Z",
-   "lastSuccess": "2026-12-13T08:59:21Z"
+   "checkedAt": "2026-12-14T00:42:27Z",
+   "lastSuccess": "2026-12-14T00:42:27Z"
   }
  },
  "contests": [
-  {
-   "id": "atc-agc080",
-   "source": "AtCoder",
-   "cat": "algo",
-   "title": "AtCoder Grand Contest 080",
-   "host": "AtCoder",
-   "url": "https://atcoder.jp/contests/agc080",
-   "kind": "대회일",
-   "date": "2026-12-13T12:00:00Z",
-   "start": "2026-12-13T12:00:00Z",
-   "end": "2026-12-13T15:00:00Z",
-   "allDay": false,
-   "meta": [
-    {
-     "label": "진행 시간",
-     "value": "3시간"
-    },
-    {
-     "label": "진행 방식",
-     "value": "온라인"
-    },
-    {
-     "label": "레이팅 범위",
-     "value": "2400 -"
-    },
-    {
-     "label": "팀 구성",
-     "value": "개인"
-    }
-   ],
-   "summary": ""
-  },
-  {
-   "id": "lk-369259",
-   "source": "링커리어",
-   "cat": "contest",
-   "title": "2026 사회연대경제 AI뮤직비디오(영상) 공모전",
-   "host": "경상북도",
-   "url": "https://linkareer.com/activity/369259",
-   "kind": "접수 마감",
-   "date": "2026-12-13T14:59:59Z",
-   "start": null,
-   "end": "2026-12-13T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null
-  },
-  {
-   "id": "lk-363775",
-   "source": "링커리어",
-   "cat": "ai",
-   "title": "2026년 제3회 AMT AI 작곡대회 – KILLING DANCE 챌린지",
-   "host": "주식회사 프롬프트뱅크",
-   "url": "https://linkareer.com/activity/363775",
-   "kind": "접수 마감",
-   "date": "2026-12-13T14:59:59Z",
-   "start": null,
-   "end": "2026-12-13T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": "AI"
-  },
-  {
-   "id": "lk-362992",
-   "source": "링커리어",
-   "cat": "ai",
-   "title": "2026년 제3회 AMT AI 작곡대회 – KILLING DANCE 챌린지",
-   "host": "프롬프트뱅크",
-   "url": "https://linkareer.com/activity/362992",
-   "kind": "접수 마감",
-   "date": "2026-12-13T14:59:59Z",
-   "start": null,
-   "end": "2026-12-13T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": "AI"
-  },
-  {
-   "id": "lk-368792",
-   "source": "링커리어",
-   "cat": "contest",
-   "title": "AI게임·아트페스타 대학생디지털아트 공모전 with NACI",
-   "host": "AI게임·아트페스타 조직위원회",
-   "url": "https://linkareer.com/activity/368792",
-   "kind": "접수 마감",
-   "date": "2026-12-13T14:59:59Z",
-   "start": null,
-   "end": "2026-12-13T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null
-  },
-  {
-   "id": "lk-368498",
-   "source": "링커리어",
-   "cat": "contest",
-   "title": "AI게임·아트페스타 대학생디지털아트 공모전 with NACI",
-   "host": "AI게임·아트페스타 조직위원회",
-   "url": "https://linkareer.com/activity/368498",
-   "kind": "접수 마감",
-   "date": "2026-12-13T14:59:59Z",
-   "start": null,
-   "end": "2026-12-13T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null
-  },
-  {
-   "id": "lk-360253",
-   "source": "링커리어",
-   "cat": "contest",
-   "title": "VIVID RE: PLAY - 총상금 2천만원 AI 영상 창작 공모전",
-   "host": "ARKAIN",
-   "url": "https://linkareer.com/activity/360253",
-   "kind": "접수 마감",
-   "date": "2026-12-13T14:59:59Z",
-   "start": null,
-   "end": "2026-12-13T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null
-  },
-  {
-   "id": "lk-367844",
-   "source": "링커리어",
-   "cat": "hack",
-   "title": "[짓다 해커톤] NEXT GEUMSAN 중부대 AI 해커톤 12/15~16",
-   "host": "팀모노리스",
-   "url": "https://linkareer.com/activity/367844",
-   "kind": "접수 마감",
-   "date": "2026-12-13T14:59:59Z",
-   "start": null,
-   "end": "2026-12-13T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null
-  },
-  {
-   "id": "lk-359442",
-   "source": "링커리어",
-   "cat": "contest",
-   "title": "[총상금 2천만원] 비비드 RE: PLAY 6개 IP로 만드는 AI 영상 공모전",
-   "host": "ARKaiN(아캐인)",
-   "url": "https://linkareer.com/activity/359442",
-   "kind": "접수 마감",
-   "date": "2026-12-13T14:59:59Z",
-   "start": null,
-   "end": "2026-12-13T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null
-  },
   {
    "id": "cf-2293",
    "source": "Codeforces",
@@ -640,7 +376,7 @@
    "id": "cf-2297",
    "source": "Codeforces",
    "cat": "algo",
-   "title": "Codeforces Round (Div. 2)",
+   "title": "Codeforces Round 1141 (Div. 2)",
    "host": "Codeforces",
    "url": "https://codeforces.com/contests/2297",
    "kind": "대회일",
@@ -996,14 +732,14 @@
     },
     {
      "label": "상금",
-     "value": "The prize pool for BackdoorCTF 2026 will be announced soon. Stay tuned for the…"
+     "value": "Open (LLM-Assisted) Division: • 1st: $625 Cash + 1× IDA Pro Expert-4 License +…"
     },
     {
      "label": "CTFtime 가중치",
      "value": "77.38"
     }
    ],
-   "summary": "BackdoorCTF is the flagship event of InfoSecIITR. Categories will include Pwn, Rev, Web, Crypto, Forensics, Misc Discord invite for the competition is https://discord.gg/chHtsSTQ2 Supported by our Sponsors: <b>Diamond Sponsor: - Exabite</b> (https://exabite.ai/) Platinum Sponsors: - Hex-Rays (https://hex-rays.com/) - Dataflow Security (https://dfsec.com/) -…",
+   "summary": "BackdoorCTF is the flagship event of InfoSecIITR. Categories will include Pwn, Rev, Web, Crypto, Forensics, Misc Discord invite for the competition is https://discord.gg/TFJRFCuE83 Supported by our Sponsors: <b>Diamond Sponsor: - Exabite</b> (https://exabite.ai/) Platinum Sponsors: - Hex-Rays (https://hex-rays.com/) - Dataflow Security (https://dfsec.com/)…",
    "tag": "CTF"
   },
   {
@@ -1435,6 +1171,38 @@
    "tag": null
   },
   {
+   "id": "cf-2298",
+   "source": "Codeforces",
+   "cat": "algo",
+   "title": "Codeforces Round 1142 (Div. 3)",
+   "host": "Codeforces",
+   "url": "https://codeforces.com/contests/2298",
+   "kind": "대회일",
+   "date": "2026-12-22T14:35:00Z",
+   "start": "2026-12-22T14:35:00Z",
+   "end": "2026-12-22T16:50:00Z",
+   "allDay": false,
+   "meta": [
+    {
+     "label": "진행 시간",
+     "value": "2시간 15분"
+    },
+    {
+     "label": "진행 방식",
+     "value": "온라인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "누구나 (Div. 3)"
+    },
+    {
+     "label": "팀 구성",
+     "value": "개인"
+    }
+   ],
+   "summary": ""
+  },
+  {
    "id": "lk-365596",
    "source": "링커리어",
    "cat": "contest",
@@ -1610,7 +1378,7 @@
     },
     {
      "label": "상금",
-     "value": "MORE PRIZE POOL TBA CONFIRMED PRIZE POOL: NEARLY $6,000 IN RETAIL VALUE! 1st Pl…"
+     "value": "MORE PRIZE POOL TBA CONFIRMED PRIZE POOL: 45 PRIZES AND COUNTING! 1st Place • 5…"
     }
    ],
    "summary": "After coming together with an amazing run in 2026, the team at idktheflag is excited to announce our first, end of year CTF! Categories will include Crypto, Pwn, Rev, Forensics, OSINT and NOT Web (maybe)! We've taken a lot of care to ensure each challenge we put out is original and not slopped with AI. Likewise, we will take a stance against fully autonomou…",
@@ -2109,12 +1877,12 @@
    ]
   },
   {
-   "id": "lk-369260",
-   "source": "링커리어",
+   "id": "ck-202612110012",
+   "source": "콘테스트코리아",
    "cat": "contest",
    "title": "ZENprep Global AI Marketing Challenge",
-   "host": "Zentryx",
-   "url": "https://linkareer.com/activity/369260",
+   "host": "ZENprep",
+   "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202612110012",
    "kind": "접수 마감",
    "date": "2027-01-02T14:59:59Z",
    "start": null,
@@ -2122,11 +1890,15 @@
    "allDay": true,
    "meta": [
     {
-     "label": "상금",
+     "label": "참가 대상",
+     "value": "중학생, 고등학생, 대학생"
+    },
+    {
+     "label": "참가비",
      "value": "원문 확인"
     },
     {
-     "label": "참가 자격",
+     "label": "상금",
      "value": "원문 확인"
     },
     {
@@ -2135,7 +1907,24 @@
     }
    ],
    "summary": "",
-   "tag": null
+   "tag": null,
+   "timeline": [
+    {
+     "label": "접수",
+     "start": "2026-12-01T15:00:00Z",
+     "end": "2027-01-02T14:59:59Z"
+    },
+    {
+     "label": "심사",
+     "start": "2027-01-08T15:00:00Z",
+     "end": "2027-01-30T14:59:59Z"
+    },
+    {
+     "label": "발표",
+     "start": "2027-01-31T15:00:00Z",
+     "end": "2027-02-01T14:59:59Z"
+    }
+   ]
   },
   {
    "id": "ctf-3492",
