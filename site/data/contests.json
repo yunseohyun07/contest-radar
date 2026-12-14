@@ -1,47 +1,47 @@
 {
- "updatedAt": "2026-12-14T00:42:27Z",
+ "updatedAt": "2026-12-14T09:22:39Z",
  "sources": {
   "Codeforces": {
    "ok": true,
    "count": 3,
-   "checkedAt": "2026-12-14T00:42:27Z",
-   "lastSuccess": "2026-12-14T00:42:27Z"
+   "checkedAt": "2026-12-14T09:22:39Z",
+   "lastSuccess": "2026-12-14T09:22:39Z"
   },
   "AtCoder": {
    "ok": true,
-   "count": 8,
-   "checkedAt": "2026-12-14T00:42:27Z",
-   "lastSuccess": "2026-12-14T00:42:27Z"
+   "count": 9,
+   "checkedAt": "2026-12-14T09:22:39Z",
+   "lastSuccess": "2026-12-14T09:22:39Z"
   },
   "LeetCode": {
    "ok": true,
    "count": 2,
-   "checkedAt": "2026-12-14T00:42:27Z",
-   "lastSuccess": "2026-12-14T00:42:27Z"
+   "checkedAt": "2026-12-14T09:22:39Z",
+   "lastSuccess": "2026-12-14T09:22:39Z"
   },
   "CTFtime": {
    "ok": true,
    "count": 17,
-   "checkedAt": "2026-12-14T00:42:27Z",
-   "lastSuccess": "2026-12-14T00:42:27Z"
+   "checkedAt": "2026-12-14T09:22:39Z",
+   "lastSuccess": "2026-12-14T09:22:39Z"
   },
   "링커리어": {
    "ok": true,
-   "count": 44,
-   "checkedAt": "2026-12-14T00:42:27Z",
-   "lastSuccess": "2026-12-14T00:42:27Z"
+   "count": 49,
+   "checkedAt": "2026-12-14T09:22:39Z",
+   "lastSuccess": "2026-12-14T09:22:39Z"
   },
   "콘테스트코리아": {
    "ok": true,
-   "count": 11,
-   "checkedAt": "2026-12-14T00:42:27Z",
-   "lastSuccess": "2026-12-14T00:42:27Z"
+   "count": 12,
+   "checkedAt": "2026-12-14T09:22:39Z",
+   "lastSuccess": "2026-12-14T09:22:39Z"
   },
   "연례 대회": {
    "ok": true,
    "count": 9,
-   "checkedAt": "2026-12-14T00:42:27Z",
-   "lastSuccess": "2026-12-14T00:42:27Z"
+   "checkedAt": "2026-12-14T09:22:39Z",
+   "lastSuccess": "2026-12-14T09:22:39Z"
   }
  },
  "contests": [
@@ -531,6 +531,35 @@
    "date": "2026-12-16T14:59:59Z",
    "start": null,
    "end": "2026-12-16T14:59:59Z",
+   "allDay": true,
+   "meta": [
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "원문 확인"
+    },
+    {
+     "label": "팀 구성",
+     "value": "원문 확인"
+    }
+   ],
+   "summary": "",
+   "tag": null
+  },
+  {
+   "id": "lk-370903",
+   "source": "링커리어",
+   "cat": "hack",
+   "title": "ax해커톤 1기",
+   "host": "나무서원(홈그라운드247)",
+   "url": "https://linkareer.com/activity/370903",
+   "kind": "접수 마감",
+   "date": "2026-12-17T14:59:59Z",
+   "start": null,
+   "end": "2026-12-17T14:59:59Z",
    "allDay": true,
    "meta": [
     {
@@ -1716,6 +1745,35 @@
    "tag": null
   },
   {
+   "id": "lk-371007",
+   "source": "링커리어",
+   "cat": "ai",
+   "title": "[교육부] AI 온이음 DREAM 챌린지 - AI 경진대회",
+   "host": "교육부",
+   "url": "https://linkareer.com/activity/371007",
+   "kind": "접수 마감",
+   "date": "2026-12-31T14:59:59Z",
+   "start": null,
+   "end": "2026-12-31T14:59:59Z",
+   "allDay": true,
+   "meta": [
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "원문 확인"
+    },
+    {
+     "label": "팀 구성",
+     "value": "원문 확인"
+    }
+   ],
+   "summary": "",
+   "tag": "AI"
+  },
+  {
    "id": "ck-202608270057",
    "source": "콘테스트코리아",
    "cat": "contest",
@@ -2057,6 +2115,35 @@
    "date": "2027-01-05T14:59:59Z",
    "start": null,
    "end": "2027-01-05T14:59:59Z",
+   "allDay": true,
+   "meta": [
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "원문 확인"
+    },
+    {
+     "label": "팀 구성",
+     "value": "원문 확인"
+    }
+   ],
+   "summary": "",
+   "tag": null
+  },
+  {
+   "id": "lk-370965",
+   "source": "링커리어",
+   "cat": "contest",
+   "title": "「AI Co-Scientist Challenge Korea 2027」 대회",
+   "host": "과학기술정보통신부",
+   "url": "https://linkareer.com/activity/370965",
+   "kind": "접수 마감",
+   "date": "2027-01-07T14:59:59Z",
+   "start": null,
+   "end": "2027-01-07T14:59:59Z",
    "allDay": true,
    "meta": [
     {
@@ -2423,6 +2510,35 @@
    ]
   },
   {
+   "id": "lk-370781",
+   "source": "링커리어",
+   "cat": "contest",
+   "title": "무신사 스튜디오 대학생 AI 브랜드 필름 공모전",
+   "host": "무신사",
+   "url": "https://linkareer.com/activity/370781",
+   "kind": "접수 마감",
+   "date": "2027-01-15T14:59:59Z",
+   "start": null,
+   "end": "2027-01-15T14:59:59Z",
+   "allDay": true,
+   "meta": [
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "원문 확인"
+    },
+    {
+     "label": "팀 구성",
+     "value": "원문 확인"
+    }
+   ],
+   "summary": "",
+   "tag": null
+  },
+  {
    "id": "atc-agc082",
    "source": "AtCoder",
    "cat": "algo",
@@ -2619,6 +2735,51 @@
    "tag": null
   },
   {
+   "id": "ck-202612120001",
+   "source": "콘테스트코리아",
+   "cat": "contest",
+   "title": "첫선 — 제1회 AI 창작·메이커 등단전",
+   "host": "첫선 by 실속플러스",
+   "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612120001",
+   "kind": "접수 마감",
+   "date": "2027-01-31T14:59:59Z",
+   "start": null,
+   "end": "2027-01-31T14:59:59Z",
+   "allDay": true,
+   "meta": [
+    {
+     "label": "참가 대상",
+     "value": "대학생, 일반인"
+    },
+    {
+     "label": "참가비",
+     "value": "원문 확인"
+    },
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    },
+    {
+     "label": "팀 구성",
+     "value": "원문 확인"
+    }
+   ],
+   "summary": "",
+   "tag": null,
+   "timeline": [
+    {
+     "label": "접수",
+     "start": "2026-12-11T15:00:00Z",
+     "end": "2027-01-31T14:59:59Z"
+    },
+    {
+     "label": "심사",
+     "start": "2027-01-31T15:00:00Z",
+     "end": "2027-02-04T14:59:59Z"
+    }
+   ]
+  },
+  {
    "id": "ctf-3533",
    "source": "CTFtime",
    "cat": "ai",
@@ -2781,6 +2942,71 @@
    ],
    "summary": "EHAX CTF 2027 is a 36 hour long jeopardy style capture the flag competition. Team size: no limit The challenges cover various topics such as: Cryptography, Web Security, Reverse Engineering, Binary Exploitation, Forensics, AI/ML security and IOT security. There is a flag associated to each level, players have to solve the challenges and submit the flags to…",
    "tag": "CTF"
+  },
+  {
+   "id": "atc-masters2027-qual",
+   "source": "AtCoder",
+   "cat": "algo",
+   "title": "The 4th Masters Championship-qual-",
+   "host": "AtCoder",
+   "url": "https://atcoder.jp/contests/masters2027-qual",
+   "kind": "대회일",
+   "date": "2027-02-28T04:00:00Z",
+   "start": "2027-02-28T04:00:00Z",
+   "end": "2027-02-28T10:00:00Z",
+   "allDay": false,
+   "meta": [
+    {
+     "label": "진행 시간",
+     "value": "6시간"
+    },
+    {
+     "label": "진행 방식",
+     "value": "온라인"
+    },
+    {
+     "label": "레이팅 범위",
+     "value": "Unrated"
+    },
+    {
+     "label": "팀 구성",
+     "value": "개인"
+    },
+    {
+     "label": "종류",
+     "value": "휴리스틱(최적화)"
+    }
+   ],
+   "summary": ""
+  },
+  {
+   "id": "lk-371009",
+   "source": "링커리어",
+   "cat": "contest",
+   "title": "[진도군] 2027년 제47회 진도신비의바닷길축제 AI 창작 노래 영상 공모전",
+   "host": "진도군",
+   "url": "https://linkareer.com/activity/371009",
+   "kind": "접수 마감",
+   "date": "2027-02-28T14:59:59Z",
+   "start": null,
+   "end": "2027-02-28T14:59:59Z",
+   "allDay": true,
+   "meta": [
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "원문 확인"
+    },
+    {
+     "label": "팀 구성",
+     "value": "원문 확인"
+    }
+   ],
+   "summary": "",
+   "tag": null
   }
  ],
  "annual": [
