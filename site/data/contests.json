@@ -1,377 +1,50 @@
 {
- "updatedAt": "2026-12-14T09:22:39Z",
+ "updatedAt": "2026-12-15T06:25:43Z",
  "sources": {
   "Codeforces": {
    "ok": true,
    "count": 3,
-   "checkedAt": "2026-12-14T09:22:39Z",
-   "lastSuccess": "2026-12-14T09:22:39Z"
+   "checkedAt": "2026-12-15T06:25:43Z",
+   "lastSuccess": "2026-12-15T06:25:43Z"
   },
   "AtCoder": {
    "ok": true,
-   "count": 9,
-   "checkedAt": "2026-12-14T09:22:39Z",
-   "lastSuccess": "2026-12-14T09:22:39Z"
+   "count": 10,
+   "checkedAt": "2026-12-15T06:25:43Z",
+   "lastSuccess": "2026-12-15T06:25:43Z"
   },
   "LeetCode": {
    "ok": true,
    "count": 2,
-   "checkedAt": "2026-12-14T09:22:39Z",
-   "lastSuccess": "2026-12-14T09:22:39Z"
+   "checkedAt": "2026-12-15T06:25:43Z",
+   "lastSuccess": "2026-12-15T06:25:43Z"
   },
   "CTFtime": {
    "ok": true,
-   "count": 17,
-   "checkedAt": "2026-12-14T09:22:39Z",
-   "lastSuccess": "2026-12-14T09:22:39Z"
+   "count": 21,
+   "checkedAt": "2026-12-15T06:25:43Z",
+   "lastSuccess": "2026-12-15T06:25:43Z"
   },
   "링커리어": {
    "ok": true,
-   "count": 49,
-   "checkedAt": "2026-12-14T09:22:39Z",
-   "lastSuccess": "2026-12-14T09:22:39Z"
+   "count": 45,
+   "checkedAt": "2026-12-15T06:25:43Z",
+   "lastSuccess": "2026-12-15T06:25:43Z"
   },
   "콘테스트코리아": {
    "ok": true,
-   "count": 12,
-   "checkedAt": "2026-12-14T09:22:39Z",
-   "lastSuccess": "2026-12-14T09:22:39Z"
+   "count": 9,
+   "checkedAt": "2026-12-15T06:25:43Z",
+   "lastSuccess": "2026-12-15T06:25:43Z"
   },
   "연례 대회": {
    "ok": true,
    "count": 9,
-   "checkedAt": "2026-12-14T09:22:39Z",
-   "lastSuccess": "2026-12-14T09:22:39Z"
+   "checkedAt": "2026-12-15T06:25:43Z",
+   "lastSuccess": "2026-12-15T06:25:43Z"
   }
  },
  "contests": [
-  {
-   "id": "cf-2293",
-   "source": "Codeforces",
-   "cat": "algo",
-   "title": "Educational Codeforces Round 197 (Rated for Div. 2)",
-   "host": "Codeforces",
-   "url": "https://codeforces.com/contests/2293",
-   "kind": "대회일",
-   "date": "2026-12-14T14:35:00Z",
-   "start": "2026-12-14T14:35:00Z",
-   "end": "2026-12-14T16:35:00Z",
-   "allDay": false,
-   "meta": [
-    {
-     "label": "진행 시간",
-     "value": "2시간"
-    },
-    {
-     "label": "진행 방식",
-     "value": "온라인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "누구나 (Div. 2)"
-    },
-    {
-     "label": "팀 구성",
-     "value": "개인"
-    }
-   ],
-   "summary": ""
-  },
-  {
-   "id": "ck-202611160020",
-   "source": "콘테스트코리아",
-   "cat": "contest",
-   "title": "2026 국가시범도시 AI 아이디어 · 기술 공모전",
-   "host": "국토교통부",
-   "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202611160020",
-   "kind": "접수 마감",
-   "date": "2026-12-14T14:59:59Z",
-   "start": null,
-   "end": "2026-12-14T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "참가 대상",
-     "value": "누구나, 유치원, 초등학생, 중학생, 고등학생, 대학생, 대학원생, 일반인, 외국인"
-    },
-    {
-     "label": "참가비",
-     "value": "원문 확인"
-    },
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null,
-   "timeline": [
-    {
-     "label": "접수",
-     "start": "2026-11-15T15:00:00Z",
-     "end": "2026-12-14T14:59:59Z"
-    },
-    {
-     "label": "심사",
-     "start": "2026-12-14T15:00:00Z",
-     "end": "2026-12-31T14:59:59Z"
-    },
-    {
-     "label": "발표",
-     "start": "2026-12-30T15:00:00Z",
-     "end": "2026-12-31T14:59:59Z"
-    }
-   ]
-  },
-  {
-   "id": "ck-202612010027",
-   "source": "콘테스트코리아",
-   "cat": "contest",
-   "title": "2026 서울대 소형 자율드론 챌린지",
-   "host": "서울대학교 ANCHOR 사업단",
-   "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612010027",
-   "kind": "접수 마감",
-   "date": "2026-12-14T14:59:59Z",
-   "start": null,
-   "end": "2026-12-14T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "참가 대상",
-     "value": "대학생, 대학원생"
-    },
-    {
-     "label": "참가비",
-     "value": "원문 확인"
-    },
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null,
-   "timeline": [
-    {
-     "label": "접수",
-     "start": "2026-11-29T15:00:00Z",
-     "end": "2026-12-14T14:59:59Z"
-    },
-    {
-     "label": "심사",
-     "start": "2026-12-14T15:00:00Z",
-     "end": "2027-01-29T14:59:59Z"
-    },
-    {
-     "label": "발표",
-     "start": "2027-01-28T15:00:00Z",
-     "end": "2027-01-29T14:59:59Z"
-    }
-   ]
-  },
-  {
-   "id": "lk-369648",
-   "source": "링커리어",
-   "cat": "contest",
-   "title": "2027 서울대 ANCHOR 소형 자율드론 미션 챌린지 참가팀 모집 공고",
-   "host": "서울대학교 ANCHOR 사업단",
-   "url": "https://linkareer.com/activity/369648",
-   "kind": "접수 마감",
-   "date": "2026-12-14T14:59:59Z",
-   "start": null,
-   "end": "2026-12-14T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null
-  },
-  {
-   "id": "lk-368053",
-   "source": "링커리어",
-   "cat": "contest",
-   "title": "[서울대학교] 소형 자율드론 미션 챌린지 참가팀 모집 공고",
-   "host": "서울대학교 ANCHOR 사업단",
-   "url": "https://linkareer.com/activity/368053",
-   "kind": "접수 마감",
-   "date": "2026-12-14T14:59:59Z",
-   "start": null,
-   "end": "2026-12-14T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null
-  },
-  {
-   "id": "lk-368351",
-   "source": "링커리어",
-   "cat": "hack",
-   "title": "[충주] FLIP 48 충주: 48시간 지역 문제해결 해커톤 참가자 모집 (대상 200만원, ~12/14)",
-   "host": "뉴키즈인베스트먼트",
-   "url": "https://linkareer.com/activity/368351",
-   "kind": "접수 마감",
-   "date": "2026-12-14T14:59:59Z",
-   "start": null,
-   "end": "2026-12-14T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null
-  },
-  {
-   "id": "lk-368742",
-   "source": "링커리어",
-   "cat": "contest",
-   "title": "경남관광 AI콘텐츠 사진·영상 공모전",
-   "host": "디지틀조선",
-   "url": "https://linkareer.com/activity/368742",
-   "kind": "접수 마감",
-   "date": "2026-12-14T14:59:59Z",
-   "start": null,
-   "end": "2026-12-14T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null
-  },
-  {
-   "id": "ck-202612010009",
-   "source": "콘테스트코리아",
-   "cat": "contest",
-   "title": "제1회 선봄 AI 박람회",
-   "host": "선봄(SEONBOM)",
-   "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612010009",
-   "kind": "접수 마감",
-   "date": "2026-12-14T14:59:59Z",
-   "start": null,
-   "end": "2026-12-14T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "참가 대상",
-     "value": "누구나, 유치원, 초등학생, 중학생, 고등학생, 대학생, 대학원생, 일반인, 외국인"
-    },
-    {
-     "label": "참가비",
-     "value": "원문 확인"
-    },
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null,
-   "timeline": [
-    {
-     "label": "접수",
-     "start": "2026-11-30T15:00:00Z",
-     "end": "2026-12-14T14:59:59Z"
-    },
-    {
-     "label": "심사",
-     "start": "2026-12-14T15:00:00Z",
-     "end": "2026-12-21T14:59:59Z"
-    },
-    {
-     "label": "발표",
-     "start": "2026-12-21T15:00:00Z",
-     "end": "2026-12-22T14:59:59Z"
-    }
-   ]
-  },
-  {
-   "id": "lk-368357",
-   "source": "링커리어",
-   "cat": "contest",
-   "title": "제1회 선봄 AI 박람회 - AI로 만든 서비스 부업 상품 공모전",
-   "host": "선봄(SEONBOM)",
-   "url": "https://linkareer.com/activity/368357",
-   "kind": "접수 마감",
-   "date": "2026-12-14T14:59:59Z",
-   "start": null,
-   "end": "2026-12-14T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null
-  },
   {
    "id": "cf-2297",
    "source": "Codeforces",
@@ -609,7 +282,7 @@
     },
     {
      "label": "상금",
-     "value": "Prizes will be announced soon."
+     "value": "Prizes (exclusive for onsite players) 1st place : 5x physical prizes 3x pro lab…"
     },
     {
      "label": "CTFtime 가중치",
@@ -804,6 +477,43 @@
    "summary": ""
   },
   {
+   "id": "ctf-3537",
+   "source": "CTFtime",
+   "cat": "ai",
+   "title": "Synchrony Infosec University Hackathon 2026",
+   "host": "Synchrony Infosec University Hackathon",
+   "url": "https://ctftime.org/event/3537/",
+   "kind": "대회일",
+   "date": "2026-12-20T00:00:00Z",
+   "start": "2026-12-20T00:00:00Z",
+   "end": "2027-01-03T00:00:00Z",
+   "allDay": false,
+   "meta": [
+    {
+     "label": "형식",
+     "value": "Jeopardy"
+    },
+    {
+     "label": "진행 방식",
+     "value": "온라인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "개인 참가"
+    },
+    {
+     "label": "진행 시간",
+     "value": "14일"
+    },
+    {
+     "label": "상금",
+     "value": "5+ Lakhs INR Top 3 Winner : 1st - 1.5 Lakhs INR 2nd - 1 Lakh INR 3rd - 75000 IN…"
+    }
+   ],
+   "summary": "We are excited to announce the return of the Infosec University Hackathon 2026, hosted by Synchrony. At Synchrony, we are dedicated to empowering the next generation of cybersecurity professionals and this hackathon is your gateway to step into that future & compete with the best, and win 5+ Lakhs. You could also get an opportunity to intern with Synchrony,…",
+   "tag": "CTF"
+  },
+  {
    "id": "lc-weekly-contest-533",
    "source": "LeetCode",
    "cat": "algo",
@@ -819,6 +529,38 @@
     {
      "label": "진행 시간",
      "value": "1시간 30분"
+    },
+    {
+     "label": "진행 방식",
+     "value": "온라인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "누구나"
+    },
+    {
+     "label": "팀 구성",
+     "value": "개인"
+    }
+   ],
+   "summary": ""
+  },
+  {
+   "id": "cf-2299",
+   "source": "Codeforces",
+   "cat": "algo",
+   "title": "2026-2027 ICPC, SWERC (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
+   "host": "Codeforces",
+   "url": "https://codeforces.com/contests/2299",
+   "kind": "대회일",
+   "date": "2026-12-20T09:05:00Z",
+   "start": "2026-12-20T09:05:00Z",
+   "end": "2026-12-20T14:05:00Z",
+   "allDay": false,
+   "meta": [
+    {
+     "label": "진행 시간",
+     "value": "5시간"
     },
     {
      "label": "진행 방식",
@@ -1407,7 +1149,7 @@
     },
     {
      "label": "상금",
-     "value": "MORE PRIZE POOL TBA CONFIRMED PRIZE POOL: 45 PRIZES AND COUNTING! 1st Place • 5…"
+     "value": "MORE PRIZE POOL TBA CONFIRMED PRIZE POOL: OVER $7,400 IN ESTIMATED RETAIL VALUE…"
     }
    ],
    "summary": "After coming together with an amazing run in 2026, the team at idktheflag is excited to announce our first, end of year CTF! Categories will include Crypto, Pwn, Rev, Forensics, OSINT and NOT Web (maybe)! We've taken a lot of care to ensure each challenge we put out is original and not slopped with AI. Likewise, we will take a stance against fully autonomou…",
@@ -1856,7 +1598,7 @@
    "id": "atc-abc491",
    "source": "AtCoder",
    "cat": "algo",
-   "title": "AtCoder Beginner Contest 491",
+   "title": "AtCoder Beginner Contest 491 (Promotion of Engineer Guild Fes)",
    "host": "AtCoder",
    "url": "https://atcoder.jp/contests/abc491",
    "kind": "대회일",
@@ -2134,6 +1876,43 @@
    "tag": null
   },
   {
+   "id": "ctf-3542",
+   "source": "CTFtime",
+   "cat": "ai",
+   "title": "BearcatCTF 2027",
+   "host": "Cyber@UC",
+   "url": "https://ctftime.org/event/3542/",
+   "kind": "대회일",
+   "date": "2027-01-06T17:00:00Z",
+   "start": "2027-01-06T17:00:00Z",
+   "end": "2027-01-07T17:00:00Z",
+   "allDay": false,
+   "meta": [
+    {
+     "label": "형식",
+     "value": "Jeopardy"
+    },
+    {
+     "label": "진행 방식",
+     "value": "온라인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "누구나"
+    },
+    {
+     "label": "진행 시간",
+     "value": "24시간"
+    },
+    {
+     "label": "상금",
+     "value": "Prizes are only available to in person participants, see the website for more i…"
+    }
+   ],
+   "summary": "This is Cyber@UC's fourth year running this cybersecurity CTF competition and we are excited for what is planned this year. We have a range of challenges suitable for all skill levels. We encourage beginners as well as hardcore competitors to participate. The event is held online, but you can choose to participate in-person as well, there will be prizes onl…",
+   "tag": "CTF"
+  },
+  {
    "id": "lk-370965",
    "source": "링커리어",
    "cat": "contest",
@@ -2231,6 +2010,38 @@
    ],
    "summary": "UofTCTF 2027 is the annual capture-the-flag competition organized by the UofTCTF team. This year’s event will take place online from January 8, 2027, at 7:00 PM EST to January 10, 2027, at 7:00 PM EST. It will be a jeopardy-style CTF with classic categories like web, pwn, crypto, rev, forensics, and misc. Join the event discord server: https://discord.gg/4m…",
    "tag": "CTF"
+  },
+  {
+   "id": "atc-abc492",
+   "source": "AtCoder",
+   "cat": "algo",
+   "title": "AtCoder Beginner Contest 492 (Promotion of Engineer Guild Fes)",
+   "host": "AtCoder",
+   "url": "https://atcoder.jp/contests/abc492",
+   "kind": "대회일",
+   "date": "2027-01-09T12:00:00Z",
+   "start": "2027-01-09T12:00:00Z",
+   "end": "2027-01-09T13:40:00Z",
+   "allDay": false,
+   "meta": [
+    {
+     "label": "진행 시간",
+     "value": "1시간 40분"
+    },
+    {
+     "label": "진행 방식",
+     "value": "온라인"
+    },
+    {
+     "label": "레이팅 범위",
+     "value": "- 1999"
+    },
+    {
+     "label": "팀 구성",
+     "value": "개인"
+    }
+   ],
+   "summary": ""
   },
   {
    "id": "atc-arc235",
@@ -2458,6 +2269,72 @@
    ],
    "summary": "",
    "tag": null
+  },
+  {
+   "id": "lk-371109",
+   "source": "링커리어",
+   "cat": "contest",
+   "title": "[왕건카레] 전국 AI 숏폼 공모전",
+   "host": "수라메이커즈",
+   "url": "https://linkareer.com/activity/371109",
+   "kind": "접수 마감",
+   "date": "2027-01-11T14:59:59Z",
+   "start": null,
+   "end": "2027-01-11T14:59:59Z",
+   "allDay": true,
+   "meta": [
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "원문 확인"
+    },
+    {
+     "label": "팀 구성",
+     "value": "원문 확인"
+    }
+   ],
+   "summary": "",
+   "tag": null
+  },
+  {
+   "id": "ctf-3514",
+   "source": "CTFtime",
+   "cat": "ai",
+   "title": "JordanSec CTF 2027",
+   "host": "JordanSec",
+   "url": "https://ctftime.org/event/3514/",
+   "kind": "대회일",
+   "date": "2027-01-15T12:00:00Z",
+   "start": "2027-01-15T12:00:00Z",
+   "end": "2027-01-16T12:00:00Z",
+   "allDay": false,
+   "meta": [
+    {
+     "label": "형식",
+     "value": "Jeopardy"
+    },
+    {
+     "label": "진행 방식",
+     "value": "온라인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "누구나"
+    },
+    {
+     "label": "진행 시간",
+     "value": "24시간"
+    },
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    }
+   ],
+   "summary": "JordanSec CTF 2027 | Online Qualifiers Get ready for JordanSec CTF, an international cybersecurity competition organized by JordanSec, Jordan's #1 cybersecurity team. Experience challenging real-world scenarios, realistic attack simulations, and advanced challenges designed to push your skills to the limit. Compete against teams worldwide for massive cash p…",
+   "tag": "CTF"
   },
   {
    "id": "ck-202611020040",
@@ -3007,6 +2884,47 @@
    ],
    "summary": "",
    "tag": null
+  },
+  {
+   "id": "ctf-3458",
+   "source": "CTFtime",
+   "cat": "ai",
+   "title": "JerseyCTF VII",
+   "host": "Highlander Hackers",
+   "url": "https://ctftime.org/event/3458/",
+   "kind": "대회일",
+   "date": "2027-03-13T17:00:00Z",
+   "start": "2027-03-13T17:00:00Z",
+   "end": "2027-03-14T16:00:00Z",
+   "allDay": false,
+   "meta": [
+    {
+     "label": "형식",
+     "value": "Jeopardy"
+    },
+    {
+     "label": "진행 방식",
+     "value": "온라인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "누구나"
+    },
+    {
+     "label": "진행 시간",
+     "value": "23시간"
+    },
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    },
+    {
+     "label": "CTFtime 가중치",
+     "value": "47.14"
+    }
+   ],
+   "summary": "Locations: - Online if unable to attend in-person - In-Person @ NJIT Campus Center Ballroom, Newark, New Jersey JerseyCTF is a beginner-friendly Capture the Flag competition that aims to inspire interest in cybersecurity. This competition is hosted by the NJIT Information & Cybersecurity Club, the NJIT Chapter of ACM, and the NJIT SCI program. It is geared…",
+   "tag": "CTF"
   }
  ],
  "annual": [

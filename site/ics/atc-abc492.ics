@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//contest-radar//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:AtCoder Beginner Contest 492 (Promotion of Engineer Guild Fe
+ s)
+X-WR-TIMEZONE:Asia/Seoul
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:atc-abc492@contest-radar
+DTSTAMP:20261215T062543Z
+DTSTART:20270109T120000Z
+DTEND:20270109T134000Z
+SUMMARY:AtCoder Beginner Contest 492 (Promotion of Engineer Guild Fes)
+URL:https://atcoder.jp/contests/abc492
+DESCRIPTION:AtCoder\nhttps://atcoder.jp/contests/abc492
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3일 전: AtCoder Beginner Contest 492 (Promotion of Engineer
+  Guild Fes)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:하루 전: AtCoder Beginner Contest 492 (Promotion of Engine
+ er Guild Fes)
+END:VALARM
+END:VEVENT
+END:VCALENDAR
