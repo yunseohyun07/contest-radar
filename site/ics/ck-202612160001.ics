@@ -8,15 +8,16 @@ X-WR-TIMEZONE:Asia/Seoul
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:lk-371415@contest-radar
-DTSTAMP:20261216T041342Z
+UID:ck-202612160001@contest-radar
+DTSTAMP:20261216T092629Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:[접수 마감] AI Co-Scientist Challenge Korea 2027 (AI 연구
  동료 경진대회)
-URL:https://linkareer.com/activity/371415
-DESCRIPTION:(주)인공지능팩토리\nhttps://linkareer.com/activity/37
- 1415
+URL:https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=0303100
+ 01&str_no=202612160001
+DESCRIPTION:과학기술정보통신부\nhttps://www.contestkorea.com/sub
+ /view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612160001
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
