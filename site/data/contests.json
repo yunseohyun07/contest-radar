@@ -1,47 +1,47 @@
 {
- "updatedAt": "2026-12-15T15:16:28Z",
+ "updatedAt": "2026-12-16T04:13:42Z",
  "sources": {
   "Codeforces": {
    "ok": true,
-   "count": 2,
-   "checkedAt": "2026-12-15T15:16:28Z",
-   "lastSuccess": "2026-12-15T15:16:28Z"
+   "count": 7,
+   "checkedAt": "2026-12-16T04:13:42Z",
+   "lastSuccess": "2026-12-16T04:13:42Z"
   },
   "AtCoder": {
    "ok": true,
    "count": 10,
-   "checkedAt": "2026-12-15T15:16:28Z",
-   "lastSuccess": "2026-12-15T15:16:28Z"
+   "checkedAt": "2026-12-16T04:13:42Z",
+   "lastSuccess": "2026-12-16T04:13:42Z"
   },
   "LeetCode": {
    "ok": true,
    "count": 2,
-   "checkedAt": "2026-12-15T15:16:28Z",
-   "lastSuccess": "2026-12-15T15:16:28Z"
+   "checkedAt": "2026-12-16T04:13:42Z",
+   "lastSuccess": "2026-12-16T04:13:42Z"
   },
   "CTFtime": {
    "ok": true,
    "count": 21,
-   "checkedAt": "2026-12-15T15:16:28Z",
-   "lastSuccess": "2026-12-15T15:16:28Z"
+   "checkedAt": "2026-12-16T04:13:42Z",
+   "lastSuccess": "2026-12-16T04:13:42Z"
   },
   "링커리어": {
    "ok": true,
    "count": 42,
-   "checkedAt": "2026-12-15T15:16:28Z",
-   "lastSuccess": "2026-12-15T15:16:28Z"
+   "checkedAt": "2026-12-16T04:13:42Z",
+   "lastSuccess": "2026-12-16T04:13:42Z"
   },
   "콘테스트코리아": {
    "ok": true,
    "count": 9,
-   "checkedAt": "2026-12-15T15:16:28Z",
-   "lastSuccess": "2026-12-15T15:16:28Z"
+   "checkedAt": "2026-12-16T04:13:42Z",
+   "lastSuccess": "2026-12-16T04:13:42Z"
   },
   "연례 대회": {
    "ok": true,
    "count": 9,
-   "checkedAt": "2026-12-15T15:16:28Z",
-   "lastSuccess": "2026-12-15T15:16:28Z"
+   "checkedAt": "2026-12-16T04:13:42Z",
+   "lastSuccess": "2026-12-16T04:13:42Z"
   }
  },
  "contests": [
@@ -794,21 +794,85 @@
    "tag": null
   },
   {
-   "id": "cf-2298",
+   "id": "cf-2302",
    "source": "Codeforces",
    "cat": "algo",
-   "title": "Codeforces Round 1142 (Div. 3)",
+   "title": "Codeforces Round (Div. 1)",
    "host": "Codeforces",
-   "url": "https://codeforces.com/contests/2298",
+   "url": "https://codeforces.com/contests/2302",
    "kind": "대회일",
    "date": "2026-12-22T14:35:00Z",
    "start": "2026-12-22T14:35:00Z",
-   "end": "2026-12-22T16:50:00Z",
+   "end": "2026-12-22T17:35:00Z",
    "allDay": false,
    "meta": [
     {
      "label": "진행 시간",
-     "value": "2시간 15분"
+     "value": "3시간"
+    },
+    {
+     "label": "진행 방식",
+     "value": "온라인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "누구나 (Div. 1)"
+    },
+    {
+     "label": "팀 구성",
+     "value": "개인"
+    }
+   ],
+   "summary": ""
+  },
+  {
+   "id": "cf-2303",
+   "source": "Codeforces",
+   "cat": "algo",
+   "title": "Codeforces Round (Div. 2)",
+   "host": "Codeforces",
+   "url": "https://codeforces.com/contests/2303",
+   "kind": "대회일",
+   "date": "2026-12-22T14:35:00Z",
+   "start": "2026-12-22T14:35:00Z",
+   "end": "2026-12-22T17:35:00Z",
+   "allDay": false,
+   "meta": [
+    {
+     "label": "진행 시간",
+     "value": "3시간"
+    },
+    {
+     "label": "진행 방식",
+     "value": "온라인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "누구나 (Div. 2)"
+    },
+    {
+     "label": "팀 구성",
+     "value": "개인"
+    }
+   ],
+   "summary": ""
+  },
+  {
+   "id": "cf-2304",
+   "source": "Codeforces",
+   "cat": "algo",
+   "title": "Codeforces Round (Div. 3)",
+   "host": "Codeforces",
+   "url": "https://codeforces.com/contests/2304",
+   "kind": "대회일",
+   "date": "2026-12-22T14:35:00Z",
+   "start": "2026-12-22T14:35:00Z",
+   "end": "2026-12-22T17:35:00Z",
+   "allDay": false,
+   "meta": [
+    {
+     "label": "진행 시간",
+     "value": "3시간"
     },
     {
      "label": "진행 방식",
@@ -942,6 +1006,38 @@
    "tag": null
   },
   {
+   "id": "cf-2305",
+   "source": "Codeforces",
+   "cat": "algo",
+   "title": "Codeforces Round (Div. 3)",
+   "host": "Codeforces",
+   "url": "https://codeforces.com/contests/2305",
+   "kind": "대회일",
+   "date": "2026-12-24T14:35:00Z",
+   "start": "2026-12-24T14:35:00Z",
+   "end": "2026-12-24T17:05:00Z",
+   "allDay": false,
+   "meta": [
+    {
+     "label": "진행 시간",
+     "value": "2시간 30분"
+    },
+    {
+     "label": "진행 방식",
+     "value": "온라인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "누구나 (Div. 3)"
+    },
+    {
+     "label": "팀 구성",
+     "value": "개인"
+    }
+   ],
+   "summary": ""
+  },
+  {
    "id": "lk-370823",
    "source": "링커리어",
    "cat": "contest",
@@ -1001,7 +1097,7 @@
     },
     {
      "label": "상금",
-     "value": "MORE PRIZE POOL TBA CONFIRMED PRIZE POOL: OVER $7,400 IN ESTIMATED RETAIL VALUE…"
+     "value": "# MORE PRIZES TBA ## CONFIRMED PRIZE POOL: OVER $12,200 IN ESTIMATED RETAIL VAL…"
     }
    ],
    "summary": "After coming together with an amazing run in 2026, the team at idktheflag is excited to announce our first, end of year CTF! Categories will include Crypto, Pwn, Rev, Forensics, OSINT and NOT Web (maybe)! We've taken a lot of care to ensure each challenge we put out is original and not slopped with AI. Likewise, we will take a stance against fully autonomou…",
@@ -1067,6 +1163,38 @@
     {
      "label": "레이팅 범위",
      "value": "- 1999"
+    },
+    {
+     "label": "팀 구성",
+     "value": "개인"
+    }
+   ],
+   "summary": ""
+  },
+  {
+   "id": "cf-2300",
+   "source": "Codeforces",
+   "cat": "algo",
+   "title": "Codeforces Round (Div. 2)",
+   "host": "Codeforces",
+   "url": "https://codeforces.com/contests/2300",
+   "kind": "대회일",
+   "date": "2026-12-26T14:35:00Z",
+   "start": "2026-12-26T14:35:00Z",
+   "end": "2026-12-26T16:35:00Z",
+   "allDay": false,
+   "meta": [
+    {
+     "label": "진행 시간",
+     "value": "2시간"
+    },
+    {
+     "label": "진행 방식",
+     "value": "온라인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "누구나 (Div. 2)"
     },
     {
      "label": "팀 구성",
@@ -1221,6 +1349,38 @@
    ],
    "summary": "THE FINAL EXPLOIT CTF 2026 ━━━━━━━━━━━━━━━━━━━━━━━━ $5,000,000+ IN VOUCHERS & REWARDS Aiming to deliver the largest voucher pool in the history of CTF competitions, cybersecurity conferences, and hackathons worldwide. ━━━━━━━━━━━━━━━━━━━━━━━━ • $5 MILLION+ in exclusive rewards. • 100+ global sponsors and industry leaders. • 48 hours of real-world cybersecur…",
    "tag": "CTF"
+  },
+  {
+   "id": "cf-2301",
+   "source": "Codeforces",
+   "cat": "algo",
+   "title": "Good Bye 2026",
+   "host": "Codeforces",
+   "url": "https://codeforces.com/contests/2301",
+   "kind": "대회일",
+   "date": "2026-12-29T14:35:00Z",
+   "start": "2026-12-29T14:35:00Z",
+   "end": "2026-12-29T17:35:00Z",
+   "allDay": false,
+   "meta": [
+    {
+     "label": "진행 시간",
+     "value": "3시간"
+    },
+    {
+     "label": "진행 방식",
+     "value": "온라인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "누구나"
+    },
+    {
+     "label": "팀 구성",
+     "value": "개인"
+    }
+   ],
+   "summary": ""
   },
   {
    "id": "lk-368502",
