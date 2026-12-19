@@ -1,47 +1,47 @@
 {
- "updatedAt": "2026-12-19T14:55:31Z",
+ "updatedAt": "2026-12-19T23:44:13Z",
  "sources": {
   "Codeforces": {
    "ok": true,
    "count": 9,
-   "checkedAt": "2026-12-19T14:55:31Z",
-   "lastSuccess": "2026-12-19T14:55:31Z"
+   "checkedAt": "2026-12-19T23:44:13Z",
+   "lastSuccess": "2026-12-19T23:44:13Z"
   },
   "AtCoder": {
    "ok": true,
    "count": 10,
-   "checkedAt": "2026-12-19T14:55:31Z",
-   "lastSuccess": "2026-12-19T14:55:31Z"
+   "checkedAt": "2026-12-19T23:44:13Z",
+   "lastSuccess": "2026-12-19T23:44:13Z"
   },
   "LeetCode": {
    "ok": true,
    "count": 1,
-   "checkedAt": "2026-12-19T14:55:31Z",
-   "lastSuccess": "2026-12-19T14:55:31Z"
+   "checkedAt": "2026-12-19T23:44:13Z",
+   "lastSuccess": "2026-12-19T23:44:13Z"
   },
   "CTFtime": {
    "ok": true,
-   "count": 19,
-   "checkedAt": "2026-12-19T14:55:31Z",
-   "lastSuccess": "2026-12-19T14:55:31Z"
+   "count": 26,
+   "checkedAt": "2026-12-19T23:44:13Z",
+   "lastSuccess": "2026-12-19T23:44:13Z"
   },
   "링커리어": {
    "ok": true,
    "count": 53,
-   "checkedAt": "2026-12-19T14:55:31Z",
-   "lastSuccess": "2026-12-19T14:55:31Z"
+   "checkedAt": "2026-12-19T23:44:13Z",
+   "lastSuccess": "2026-12-19T23:44:13Z"
   },
   "콘테스트코리아": {
    "ok": true,
    "count": 10,
-   "checkedAt": "2026-12-19T14:55:31Z",
-   "lastSuccess": "2026-12-19T14:55:31Z"
+   "checkedAt": "2026-12-19T23:44:13Z",
+   "lastSuccess": "2026-12-19T23:44:13Z"
   },
   "연례 대회": {
    "ok": true,
    "count": 9,
-   "checkedAt": "2026-12-19T14:55:31Z",
-   "lastSuccess": "2026-12-19T14:55:31Z"
+   "checkedAt": "2026-12-19T23:44:13Z",
+   "lastSuccess": "2026-12-19T23:44:13Z"
   }
  },
  "contests": [
@@ -858,6 +858,43 @@
    "tag": "CTF"
   },
   {
+   "id": "ctf-3548",
+   "source": "CTFtime",
+   "cat": "ai",
+   "title": "BYPASS CTF 2026–27 Qualifiers",
+   "host": "ISDF AIT",
+   "url": "https://ctftime.org/event/3548/",
+   "kind": "대회일",
+   "date": "2026-12-26T05:00:00Z",
+   "start": "2026-12-26T05:00:00Z",
+   "end": "2026-12-27T17:00:00Z",
+   "allDay": false,
+   "meta": [
+    {
+     "label": "형식",
+     "value": "Jeopardy"
+    },
+    {
+     "label": "진행 방식",
+     "value": "온라인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "누구나"
+    },
+    {
+     "label": "진행 시간",
+     "value": "36시간"
+    },
+    {
+     "label": "상금",
+     "value": "Total prizes worth INR 250,000 (event-wide). Grand finale: 1st INR 40,000; 2nd…"
+    }
+   ],
+   "summary": "BYPASS CTF 2026–27 is a cybersecurity Capture the Flag competition hosted by Army Institute of Technology (AIT), Pune, India. Round 1: Online qualifier — 36 hours, 26–27 December 2026. Worldwide online participation for solo competitors or teams of up to two. Jeopardy-style categories include web security, cryptography, digital forensics, steganography, rev…",
+   "tag": "CTF"
+  },
+  {
    "id": "atc-ahc076",
    "source": "AtCoder",
    "cat": "algo",
@@ -1094,6 +1131,43 @@
     }
    ],
    "summary": "TODO --- Infra sponsored by goo.gle/ctfsponsorship",
+   "tag": "CTF"
+  },
+  {
+   "id": "ctf-3547",
+   "source": "CTFtime",
+   "cat": "ai",
+   "title": "AutoReply CTF 2026",
+   "host": "Auto Reply",
+   "url": "https://ctftime.org/event/3547/",
+   "kind": "대회일",
+   "date": "2026-12-28T09:00:00Z",
+   "start": "2026-12-28T09:00:00Z",
+   "end": "2026-12-29T09:00:00Z",
+   "allDay": false,
+   "meta": [
+    {
+     "label": "형식",
+     "value": "Jeopardy"
+    },
+    {
+     "label": "진행 방식",
+     "value": "온라인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "개인 참가"
+    },
+    {
+     "label": "진행 시간",
+     "value": "24시간"
+    },
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    }
+   ],
+   "summary": "# AutoReply CTF 2026 AutoReply CTF is a 24 - hour Jeopardy-style cybersecurity competition designed to challenge participants' technical skills, creativity, and problem-solving abilities through a variety of engaging challenges. **Challenge Categories:** - Web Exploitation - Digital Forensics (DFIR) - Reverse Engineering - Binary Exploitation (Pwn) - Crypto…",
    "tag": "CTF"
   },
   {
@@ -2037,6 +2111,47 @@
    "tag": "CTF"
   },
   {
+   "id": "ctf-3549",
+   "source": "CTFtime",
+   "cat": "ai",
+   "title": "New Year CTF 2027",
+   "host": "Beavers0",
+   "url": "https://ctftime.org/event/3549/",
+   "kind": "대회일",
+   "date": "2027-01-09T09:00:00Z",
+   "start": "2027-01-09T09:00:00Z",
+   "end": "2027-01-10T09:00:00Z",
+   "allDay": false,
+   "meta": [
+    {
+     "label": "형식",
+     "value": "Jeopardy"
+    },
+    {
+     "label": "진행 방식",
+     "value": "온라인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "누구나"
+    },
+    {
+     "label": "진행 시간",
+     "value": "24시간"
+    },
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    },
+    {
+     "label": "CTFtime 가중치",
+     "value": "29.68"
+    }
+   ],
+   "summary": "The New Year's CTF 2027, organized by the Beavers0 team from Grodno State University in Belarus, is a competition that has already become a tradition for many. This year, for the first time, the competition will consist of two stages: the Jeopardy CTF (qualifying stage) and an offline incident response competition (final stage). The qualifying stage will in…",
+   "tag": "CTF"
+  },
+  {
    "id": "atc-abc492",
    "source": "AtCoder",
    "cat": "algo",
@@ -2594,6 +2709,43 @@
    "tag": "CTF"
   },
   {
+   "id": "ctf-3546",
+   "source": "CTFtime",
+   "cat": "ai",
+   "title": "Black Owl 2027 - Parcours initié",
+   "host": "PolyBreach",
+   "url": "https://ctftime.org/event/3546/",
+   "kind": "대회일",
+   "date": "2027-01-16T12:30:00Z",
+   "start": "2027-01-16T12:30:00Z",
+   "end": "2027-01-16T16:30:00Z",
+   "allDay": false,
+   "meta": [
+    {
+     "label": "형식",
+     "value": "Jeopardy"
+    },
+    {
+     "label": "진행 방식",
+     "value": "오프라인 · France, Dijon"
+    },
+    {
+     "label": "참가 자격",
+     "value": "누구나"
+    },
+    {
+     "label": "진행 시간",
+     "value": "4시간"
+    },
+    {
+     "label": "상금",
+     "value": "Prizes worth up to €10,000 will be awarded depending on the number of participa…"
+    }
+   ],
+   "summary": "Black Owl is a 4-hour onsite Jeopardy CTF organized by Polybreach, the cybersecurity student association of Polytech Dijon (France). The 2027 edition is the third one and welcomes 250 players in teams of 4. Two tracks are available: Beginner and Advanced. Challenges cover web, crypto, forensics, reverse engineering, pwn and, new this year, a dedicated hardw…",
+   "tag": "CTF"
+  },
+  {
    "id": "atc-agc082",
    "source": "AtCoder",
    "cat": "algo",
@@ -2856,6 +3008,43 @@
    "tag": "CTF"
   },
   {
+   "id": "ctf-3538",
+   "source": "CTFtime",
+   "cat": "ai",
+   "title": "HackDay 2027 - Qualifications",
+   "host": "HackDayCTF",
+   "url": "https://ctftime.org/event/3538/",
+   "kind": "대회일",
+   "date": "2027-01-29T19:00:00Z",
+   "start": "2027-01-29T19:00:00Z",
+   "end": "2027-01-31T19:00:00Z",
+   "allDay": false,
+   "meta": [
+    {
+     "label": "형식",
+     "value": "Jeopardy"
+    },
+    {
+     "label": "진행 방식",
+     "value": "온라인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "학생"
+    },
+    {
+     "label": "진행 시간",
+     "value": "2일"
+    },
+    {
+     "label": "상금",
+     "value": "Prizes worth €7,000 for the finalists, including cash prizes and professional c…"
+    }
+   ],
+   "summary": "Heads up: the CTF starts at 20:00 Paris time (19:00 UTC). Join our Discord: https://discord.gg/Wq6qsWnFfA HackDay is a French cybersecurity CTF for students, organised for the 6th year by ESIEESPACE, the student association of ESIEE Paris. Online qualifications: from Friday 29 January 2027, 20:00, to Sunday 31 January 2027, 20:00 (Paris time). Registration…",
+   "tag": "CTF"
+  },
+  {
    "id": "lk-361280",
    "source": "링커리어",
    "cat": "contest",
@@ -3041,6 +3230,43 @@
    "tag": "CTF"
   },
   {
+   "id": "ctf-3550",
+   "source": "CTFtime",
+   "cat": "ai",
+   "title": "GCC CTF 2027",
+   "host": "Galette Cidre CTF",
+   "url": "https://ctftime.org/event/3550/",
+   "kind": "대회일",
+   "date": "2027-02-20T20:00:00Z",
+   "start": "2027-02-20T20:00:00Z",
+   "end": "2027-02-21T06:00:00Z",
+   "allDay": false,
+   "meta": [
+    {
+     "label": "형식",
+     "value": "Jeopardy"
+    },
+    {
+     "label": "진행 방식",
+     "value": "오프라인 · ENSIBS, Vannes"
+    },
+    {
+     "label": "참가 자격",
+     "value": "누구나"
+    },
+    {
+     "label": "진행 시간",
+     "value": "10시간"
+    },
+    {
+     "label": "상금",
+     "value": "Les prix récompensent les équipes du podium du scoreboard général. Chaque joueu…"
+    }
+   ],
+   "summary": "Le GCC CTF est de retour en 2027 dans un format en présentiel où l'IA est interdite. Par équipe de 5, résolvez des challenges dans les catégories suivantes : Crypto, Forensic, Misc, OSINT, Reverse, Pentest (AD & Linux), Pwn, Web.",
+   "tag": "CTF"
+  },
+  {
    "id": "lk-372077",
    "source": "링커리어",
    "cat": "contest",
@@ -3215,6 +3441,43 @@
    ],
    "summary": "",
    "tag": null
+  },
+  {
+   "id": "ctf-3539",
+   "source": "CTFtime",
+   "cat": "ai",
+   "title": "HackDay 2027 - Finale",
+   "host": "HackDayCTF",
+   "url": "https://ctftime.org/event/3539/",
+   "kind": "대회일",
+   "date": "2027-03-12T19:00:00Z",
+   "start": "2027-03-12T19:00:00Z",
+   "end": "2027-03-13T19:00:00Z",
+   "allDay": false,
+   "meta": [
+    {
+     "label": "형식",
+     "value": "Jeopardy"
+    },
+    {
+     "label": "진행 방식",
+     "value": "오프라인 · Noisy-le-Grand, France"
+    },
+    {
+     "label": "참가 자격",
+     "value": "예선 통과팀"
+    },
+    {
+     "label": "진행 시간",
+     "value": "24시간"
+    },
+    {
+     "label": "상금",
+     "value": "Prizes worth €7,000 for the finalists, including cash prizes and professional c…"
+    }
+   ],
+   "summary": "On-site final of HackDay 2027, for the 25 best teams of the online qualifications (29-31 January 2027). Venue: ESIEE Paris, 2 boulevard Blaise Pascal, 93160 Noisy-le-Grand, France. Dates: from Friday 12 March 2027, 20:00, to Saturday 13 March 2027, 20:00 (Paris time). Talks by our partners, job and internship meetings, and prizes worth €7,000 for the finali…",
+   "tag": "CTF"
   },
   {
    "id": "ctf-3458",
