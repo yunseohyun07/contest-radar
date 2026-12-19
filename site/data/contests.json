@@ -1,197 +1,50 @@
 {
- "updatedAt": "2026-12-19T00:07:36Z",
+ "updatedAt": "2026-12-19T14:55:31Z",
  "sources": {
   "Codeforces": {
    "ok": true,
    "count": 9,
-   "checkedAt": "2026-12-19T00:07:36Z",
-   "lastSuccess": "2026-12-19T00:07:36Z"
+   "checkedAt": "2026-12-19T14:55:31Z",
+   "lastSuccess": "2026-12-19T14:55:31Z"
   },
   "AtCoder": {
    "ok": true,
    "count": 10,
-   "checkedAt": "2026-12-19T00:07:36Z",
-   "lastSuccess": "2026-12-19T00:07:36Z"
+   "checkedAt": "2026-12-19T14:55:31Z",
+   "lastSuccess": "2026-12-19T14:55:31Z"
   },
   "LeetCode": {
    "ok": true,
-   "count": 2,
-   "checkedAt": "2026-12-19T00:07:36Z",
-   "lastSuccess": "2026-12-19T00:07:36Z"
+   "count": 1,
+   "checkedAt": "2026-12-19T14:55:31Z",
+   "lastSuccess": "2026-12-19T14:55:31Z"
   },
   "CTFtime": {
    "ok": true,
-   "count": 22,
-   "checkedAt": "2026-12-19T00:07:36Z",
-   "lastSuccess": "2026-12-19T00:07:36Z"
+   "count": 19,
+   "checkedAt": "2026-12-19T14:55:31Z",
+   "lastSuccess": "2026-12-19T14:55:31Z"
   },
   "링커리어": {
    "ok": true,
    "count": 53,
-   "checkedAt": "2026-12-19T00:07:36Z",
-   "lastSuccess": "2026-12-19T00:07:36Z"
+   "checkedAt": "2026-12-19T14:55:31Z",
+   "lastSuccess": "2026-12-19T14:55:31Z"
   },
   "콘테스트코리아": {
    "ok": true,
    "count": 10,
-   "checkedAt": "2026-12-19T00:07:36Z",
-   "lastSuccess": "2026-12-19T00:07:36Z"
+   "checkedAt": "2026-12-19T14:55:31Z",
+   "lastSuccess": "2026-12-19T14:55:31Z"
   },
   "연례 대회": {
    "ok": true,
    "count": 9,
-   "checkedAt": "2026-12-19T00:07:36Z",
-   "lastSuccess": "2026-12-19T00:07:36Z"
+   "checkedAt": "2026-12-19T14:55:31Z",
+   "lastSuccess": "2026-12-19T14:55:31Z"
   }
  },
  "contests": [
-  {
-   "id": "ctf-3520",
-   "source": "CTFtime",
-   "cat": "ai",
-   "title": "Securinets CTF Finals 2026",
-   "host": "Securinets",
-   "url": "https://ctftime.org/event/3520/",
-   "kind": "대회일",
-   "date": "2026-12-19T08:00:00Z",
-   "start": "2026-12-19T08:00:00Z",
-   "end": "2026-12-20T19:00:00Z",
-   "allDay": false,
-   "meta": [
-    {
-     "label": "형식",
-     "value": "Jeopardy"
-    },
-    {
-     "label": "진행 방식",
-     "value": "오프라인 · INSAT University, Tunis, Tunisia"
-    },
-    {
-     "label": "참가 자격",
-     "value": "예선 통과팀"
-    },
-    {
-     "label": "진행 시간",
-     "value": "35시간"
-    },
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "Securinets CTF Finals 2026 is the on-site final of Securinets CTF, organized by Securinets INSAT, Tunisia's first cybersecurity association (founded in 2003). It takes place at INSAT, Tunis, on December 19–20, 2026. 20 teams of 4 players qualified from Securinets CTF Quals 2026: the top 10 of the MENA bracket and the top 10 of the international bracket. The…",
-   "tag": "CTF"
-  },
-  {
-   "id": "ctf-3490",
-   "source": "CTFtime",
-   "cat": "ai",
-   "title": "Cyber Ninja CTF 2026 - BLACKOUT",
-   "host": "OteriHack",
-   "url": "https://ctftime.org/event/3490/",
-   "kind": "대회일",
-   "date": "2026-12-19T09:00:00Z",
-   "start": "2026-12-19T09:00:00Z",
-   "end": "2026-12-20T09:00:00Z",
-   "allDay": false,
-   "meta": [
-    {
-     "label": "형식",
-     "value": "Jeopardy"
-    },
-    {
-     "label": "진행 방식",
-     "value": "온라인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "개인 참가"
-    },
-    {
-     "label": "진행 시간",
-     "value": "24시간"
-    },
-    {
-     "label": "상금",
-     "value": "Plus de 1 500 € de lots à remporter pour les 5 meilleurs participants ! 1re pla…"
-    }
-   ],
-   "summary": "RÉSERVÉ UNIQUEMENT AUX LYCÉENS # Cyber Ninja CTF 2026 – BLACKOUT Gardez Paris allumé ! Le Cyber Ninja CTF revient pour sa 3e édition avec BLACKOUT, une compétition nationale de cybersécurité organisée par OTERIA Cyber School et destinée aux lycéens de toute la France. Cette année, un mystérieux hacker surnommé « Lights-Out » menace les infrastructures criti…",
-   "tag": "CTF"
-  },
-  {
-   "id": "ctf-3472",
-   "source": "CTFtime",
-   "cat": "ai",
-   "title": "BackdoorCTF 2026",
-   "host": "InfoSecIITR",
-   "url": "https://ctftime.org/event/3472/",
-   "kind": "대회일",
-   "date": "2026-12-19T12:00:00Z",
-   "start": "2026-12-19T12:00:00Z",
-   "end": "2026-12-20T12:00:00Z",
-   "allDay": false,
-   "meta": [
-    {
-     "label": "형식",
-     "value": "Jeopardy"
-    },
-    {
-     "label": "진행 방식",
-     "value": "온라인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "누구나"
-    },
-    {
-     "label": "진행 시간",
-     "value": "24시간"
-    },
-    {
-     "label": "상금",
-     "value": "Open (LLM-Assisted) Division: • 1st: $750 Cash + 1× IDA Pro Expert-4 License +…"
-    },
-    {
-     "label": "CTFtime 가중치",
-     "value": "77.38"
-    }
-   ],
-   "summary": "BackdoorCTF is the flagship event of InfoSecIITR. Categories will include Pwn, Rev, Web, Crypto, Forensics, Misc Discord invite for the competition is https://discord.gg/TFJRFCuE83 Supported by our Sponsors: <b>Diamond Sponsor: - Exabite</b> (https://exabite.ai/) Platinum Sponsors: - Hex-Rays (https://hex-rays.com/) - Dataflow Security (https://dfsec.com/)…",
-   "tag": "CTF"
-  },
-  {
-   "id": "lc-biweekly-contest-198",
-   "source": "LeetCode",
-   "cat": "algo",
-   "title": "LeetCode Biweekly Contest 198",
-   "host": "LeetCode",
-   "url": "https://leetcode.com/contest/biweekly-contest-198",
-   "kind": "대회일",
-   "date": "2026-12-19T14:30:00Z",
-   "start": "2026-12-19T14:30:00Z",
-   "end": "2026-12-19T16:00:00Z",
-   "allDay": false,
-   "meta": [
-    {
-     "label": "진행 시간",
-     "value": "1시간 30분"
-    },
-    {
-     "label": "진행 방식",
-     "value": "온라인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "누구나"
-    },
-    {
-     "label": "팀 구성",
-     "value": "개인"
-    }
-   ],
-   "summary": ""
-  },
   {
    "id": "lc-weekly-contest-533",
    "source": "LeetCode",
