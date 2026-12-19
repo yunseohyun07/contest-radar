@@ -1,47 +1,47 @@
 {
- "updatedAt": "2026-12-18T15:40:41Z",
+ "updatedAt": "2026-12-19T00:07:36Z",
  "sources": {
   "Codeforces": {
    "ok": true,
    "count": 9,
-   "checkedAt": "2026-12-18T15:40:41Z",
-   "lastSuccess": "2026-12-18T15:40:41Z"
+   "checkedAt": "2026-12-19T00:07:36Z",
+   "lastSuccess": "2026-12-19T00:07:36Z"
   },
   "AtCoder": {
    "ok": true,
    "count": 10,
-   "checkedAt": "2026-12-18T15:40:41Z",
-   "lastSuccess": "2026-12-18T15:40:41Z"
+   "checkedAt": "2026-12-19T00:07:36Z",
+   "lastSuccess": "2026-12-19T00:07:36Z"
   },
   "LeetCode": {
    "ok": true,
    "count": 2,
-   "checkedAt": "2026-12-18T15:40:41Z",
-   "lastSuccess": "2026-12-18T15:40:41Z"
+   "checkedAt": "2026-12-19T00:07:36Z",
+   "lastSuccess": "2026-12-19T00:07:36Z"
   },
   "CTFtime": {
    "ok": true,
-   "count": 21,
-   "checkedAt": "2026-12-18T15:40:41Z",
-   "lastSuccess": "2026-12-18T15:40:41Z"
+   "count": 22,
+   "checkedAt": "2026-12-19T00:07:36Z",
+   "lastSuccess": "2026-12-19T00:07:36Z"
   },
   "링커리어": {
    "ok": true,
    "count": 53,
-   "checkedAt": "2026-12-18T15:40:41Z",
-   "lastSuccess": "2026-12-18T15:40:41Z"
+   "checkedAt": "2026-12-19T00:07:36Z",
+   "lastSuccess": "2026-12-19T00:07:36Z"
   },
   "콘테스트코리아": {
    "ok": true,
    "count": 10,
-   "checkedAt": "2026-12-18T15:40:41Z",
-   "lastSuccess": "2026-12-18T15:40:41Z"
+   "checkedAt": "2026-12-19T00:07:36Z",
+   "lastSuccess": "2026-12-19T00:07:36Z"
   },
   "연례 대회": {
    "ok": true,
    "count": 9,
-   "checkedAt": "2026-12-18T15:40:41Z",
-   "lastSuccess": "2026-12-18T15:40:41Z"
+   "checkedAt": "2026-12-19T00:07:36Z",
+   "lastSuccess": "2026-12-19T00:07:36Z"
   }
  },
  "contests": [
@@ -150,7 +150,7 @@
     },
     {
      "label": "상금",
-     "value": "Open (LLM-Assisted) Division: • 1st: $625 Cash + 1× IDA Pro Expert-4 License +…"
+     "value": "Open (LLM-Assisted) Division: • 1st: $750 Cash + 1× IDA Pro Expert-4 License +…"
     },
     {
      "label": "CTFtime 가중치",
@@ -900,6 +900,43 @@
     }
    ],
    "summary": ""
+  },
+  {
+   "id": "ctf-3540",
+   "source": "CTFtime",
+   "cat": "ai",
+   "title": "Operacion Carbon 2026",
+   "host": "elhackereticoAI",
+   "url": "https://ctftime.org/event/3540/",
+   "kind": "대회일",
+   "date": "2026-12-25T08:00:00Z",
+   "start": "2026-12-25T08:00:00Z",
+   "end": "2026-12-27T22:59:00Z",
+   "allDay": false,
+   "meta": [
+    {
+     "label": "형식",
+     "value": "Jeopardy"
+    },
+    {
+     "label": "진행 방식",
+     "value": "온라인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "개인 참가"
+    },
+    {
+     "label": "진행 시간",
+     "value": "62시간 59분"
+    },
+    {
+     "label": "상금",
+     "value": "1st AI LABS PRO 12 meses + libro de 0Xword 2nd AI LABS PRO 6 meses + libro de 0…"
+    }
+   ],
+   "summary": "60-hour online CTF where all twelve challenges are AI security: LLMs, agents and AI applications as part of the vulnerability chain. Open to players from Spain. Platform in English and Spanish.",
+   "tag": "CTF"
   },
   {
    "id": "lk-370823",
