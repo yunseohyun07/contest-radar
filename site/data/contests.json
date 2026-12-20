@@ -1,457 +1,50 @@
 {
- "updatedAt": "2026-12-19T23:44:13Z",
+ "updatedAt": "2026-12-20T15:10:14Z",
  "sources": {
   "Codeforces": {
    "ok": true,
-   "count": 9,
-   "checkedAt": "2026-12-19T23:44:13Z",
-   "lastSuccess": "2026-12-19T23:44:13Z"
+   "count": 8,
+   "checkedAt": "2026-12-20T15:10:14Z",
+   "lastSuccess": "2026-12-20T15:10:14Z"
   },
   "AtCoder": {
    "ok": true,
-   "count": 10,
-   "checkedAt": "2026-12-19T23:44:13Z",
-   "lastSuccess": "2026-12-19T23:44:13Z"
+   "count": 9,
+   "checkedAt": "2026-12-20T15:10:14Z",
+   "lastSuccess": "2026-12-20T15:10:14Z"
   },
   "LeetCode": {
    "ok": true,
    "count": 1,
-   "checkedAt": "2026-12-19T23:44:13Z",
-   "lastSuccess": "2026-12-19T23:44:13Z"
+   "checkedAt": "2026-12-20T15:10:14Z",
+   "lastSuccess": "2026-12-20T15:10:14Z"
   },
   "CTFtime": {
    "ok": true,
-   "count": 26,
-   "checkedAt": "2026-12-19T23:44:13Z",
-   "lastSuccess": "2026-12-19T23:44:13Z"
+   "count": 25,
+   "checkedAt": "2026-12-20T15:10:14Z",
+   "lastSuccess": "2026-12-20T15:10:14Z"
   },
   "링커리어": {
    "ok": true,
-   "count": 53,
-   "checkedAt": "2026-12-19T23:44:13Z",
-   "lastSuccess": "2026-12-19T23:44:13Z"
+   "count": 46,
+   "checkedAt": "2026-12-20T15:10:14Z",
+   "lastSuccess": "2026-12-20T15:10:14Z"
   },
   "콘테스트코리아": {
    "ok": true,
-   "count": 10,
-   "checkedAt": "2026-12-19T23:44:13Z",
-   "lastSuccess": "2026-12-19T23:44:13Z"
+   "count": 8,
+   "checkedAt": "2026-12-20T15:10:14Z",
+   "lastSuccess": "2026-12-20T15:10:14Z"
   },
   "연례 대회": {
    "ok": true,
    "count": 9,
-   "checkedAt": "2026-12-19T23:44:13Z",
-   "lastSuccess": "2026-12-19T23:44:13Z"
+   "checkedAt": "2026-12-20T15:10:14Z",
+   "lastSuccess": "2026-12-20T15:10:14Z"
   }
  },
  "contests": [
-  {
-   "id": "lc-weekly-contest-533",
-   "source": "LeetCode",
-   "cat": "algo",
-   "title": "LeetCode Weekly Contest 533",
-   "host": "LeetCode",
-   "url": "https://leetcode.com/contest/weekly-contest-533",
-   "kind": "대회일",
-   "date": "2026-12-20T02:30:00Z",
-   "start": "2026-12-20T02:30:00Z",
-   "end": "2026-12-20T04:00:00Z",
-   "allDay": false,
-   "meta": [
-    {
-     "label": "진행 시간",
-     "value": "1시간 30분"
-    },
-    {
-     "label": "진행 방식",
-     "value": "온라인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "누구나"
-    },
-    {
-     "label": "팀 구성",
-     "value": "개인"
-    }
-   ],
-   "summary": ""
-  },
-  {
-   "id": "ctf-3543",
-   "source": "CTFtime",
-   "cat": "ai",
-   "title": "Sherlock'd CTF 2026 Qualifiers",
-   "host": "GDG RVCE",
-   "url": "https://ctftime.org/event/3543/",
-   "kind": "대회일",
-   "date": "2026-12-20T04:30:00Z",
-   "start": "2026-12-20T04:30:00Z",
-   "end": "2026-12-20T16:30:00Z",
-   "allDay": false,
-   "meta": [
-    {
-     "label": "형식",
-     "value": "Jeopardy"
-    },
-    {
-     "label": "진행 방식",
-     "value": "온라인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "누구나"
-    },
-    {
-     "label": "진행 시간",
-     "value": "12시간"
-    },
-    {
-     "label": "상금",
-     "value": "₹15,000 prize pool, with more rewards up for grabs!"
-    }
-   ],
-   "summary": "Google Developer Groups On Campus RVCE presents Sherlock'd, a mystery themed Capture The Flag (CTF) challenge where every flag is a piece of evidence and every challenge is a lead waiting to be followed. Team size: 1-3 members Discord server: https://discord.gg/yUwBZqG75X Sherlock'd will be conducted in two rounds: Round 1: Online Qualifier: Date: 20 Decemb…",
-   "tag": "CTF"
-  },
-  {
-   "id": "cf-2299",
-   "source": "Codeforces",
-   "cat": "algo",
-   "title": "2026-2027 ICPC, SWERC (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
-   "host": "Codeforces",
-   "url": "https://codeforces.com/contests/2299",
-   "kind": "대회일",
-   "date": "2026-12-20T09:05:00Z",
-   "start": "2026-12-20T09:05:00Z",
-   "end": "2026-12-20T14:05:00Z",
-   "allDay": false,
-   "meta": [
-    {
-     "label": "진행 시간",
-     "value": "5시간"
-    },
-    {
-     "label": "진행 방식",
-     "value": "온라인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "누구나"
-    },
-    {
-     "label": "팀 구성",
-     "value": "개인"
-    }
-   ],
-   "summary": ""
-  },
-  {
-   "id": "atc-abc489",
-   "source": "AtCoder",
-   "cat": "algo",
-   "title": "UNIQUE VISION Programming Contest 2026 (ChristmasAtCoder Beginner Contest 489)",
-   "host": "AtCoder",
-   "url": "https://atcoder.jp/contests/abc489",
-   "kind": "대회일",
-   "date": "2026-12-20T12:00:00Z",
-   "start": "2026-12-20T12:00:00Z",
-   "end": "2026-12-20T13:40:00Z",
-   "allDay": false,
-   "meta": [
-    {
-     "label": "진행 시간",
-     "value": "1시간 40분"
-    },
-    {
-     "label": "진행 방식",
-     "value": "온라인"
-    },
-    {
-     "label": "레이팅 범위",
-     "value": "- 1999"
-    },
-    {
-     "label": "팀 구성",
-     "value": "개인"
-    }
-   ],
-   "summary": ""
-  },
-  {
-   "id": "lk-367363",
-   "source": "링커리어",
-   "cat": "contest",
-   "title": "[YBM] 수능 영어 부스터 AI영상 공모전",
-   "host": "주식회사 와이비엠",
-   "url": "https://linkareer.com/activity/367363",
-   "kind": "접수 마감",
-   "date": "2026-12-20T14:59:59Z",
-   "start": null,
-   "end": "2026-12-20T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null
-  },
-  {
-   "id": "lk-358536",
-   "source": "링커리어",
-   "cat": "contest",
-   "title": "[saaskr] 2026 saaskr 게임 어워드 — AI로 만든 웹게임 연말 시상",
-   "host": "엠제이커넥트",
-   "url": "https://linkareer.com/activity/358536",
-   "kind": "접수 마감",
-   "date": "2026-12-20T14:59:59Z",
-   "start": null,
-   "end": "2026-12-20T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null
-  },
-  {
-   "id": "ck-202612010019",
-   "source": "콘테스트코리아",
-   "cat": "ai",
-   "title": "[매일경제] 매경 AladdinX AI 창업경진대회",
-   "host": "매일경제",
-   "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202612010019",
-   "kind": "접수 마감",
-   "date": "2026-12-20T14:59:59Z",
-   "start": null,
-   "end": "2026-12-20T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "참가 대상",
-     "value": "유치원, 초등학생, 중학생, 대학생, 대학원생, 일반인, 외국인"
-    },
-    {
-     "label": "참가비",
-     "value": "원문 확인"
-    },
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": "AI",
-   "timeline": [
-    {
-     "label": "접수",
-     "start": "2026-11-30T15:00:00Z",
-     "end": "2026-12-20T14:59:59Z"
-    },
-    {
-     "label": "심사",
-     "start": "2027-01-03T15:00:00Z",
-     "end": "2027-03-12T14:59:59Z"
-    },
-    {
-     "label": "발표",
-     "start": "2027-03-11T15:00:00Z",
-     "end": "2027-03-12T14:59:59Z"
-    }
-   ]
-  },
-  {
-   "id": "lk-363343",
-   "source": "링커리어",
-   "cat": "contest",
-   "title": "[세종사이버대학교] 2026 전국민 AI 공모전 AI 불씨",
-   "host": "세종사이버대학교",
-   "url": "https://linkareer.com/activity/363343",
-   "kind": "접수 마감",
-   "date": "2026-12-20T14:59:59Z",
-   "start": null,
-   "end": "2026-12-20T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null
-  },
-  {
-   "id": "lk-365707",
-   "source": "링커리어",
-   "cat": "ai",
-   "title": "[월드 AI 사운드 마스터즈 협회] 제1회 제주어 AI 음악 경진대회",
-   "host": "월드 AI 사운드 마스터즈 협회",
-   "url": "https://linkareer.com/activity/365707",
-   "kind": "접수 마감",
-   "date": "2026-12-20T14:59:59Z",
-   "start": null,
-   "end": "2026-12-20T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": "AI"
-  },
-  {
-   "id": "ck-202612090031",
-   "source": "콘테스트코리아",
-   "cat": "contest",
-   "title": "[한국원자력협력재단] 2027 원자력 AI 부트캠프 참가자 모집(~'26.12.20)",
-   "host": "한국원자력협력재단",
-   "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612090031",
-   "kind": "접수 마감",
-   "date": "2026-12-20T14:59:59Z",
-   "start": null,
-   "end": "2026-12-20T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "참가 대상",
-     "value": "대학생, 대학원생"
-    },
-    {
-     "label": "참가비",
-     "value": "원문 확인"
-    },
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null,
-   "timeline": [
-    {
-     "label": "접수",
-     "start": "2026-11-25T15:00:00Z",
-     "end": "2026-12-20T14:59:59Z"
-    },
-    {
-     "label": "심사",
-     "start": "2026-12-20T15:00:00Z",
-     "end": "2026-12-31T14:59:59Z"
-    },
-    {
-     "label": "발표",
-     "start": "2026-12-30T15:00:00Z",
-     "end": "2026-12-31T14:59:59Z"
-    }
-   ]
-  },
-  {
-   "id": "lk-368649",
-   "source": "링커리어",
-   "cat": "contest",
-   "title": "더마드라이 AI디어 영상 광고 공모전",
-   "host": "(주)트루석세스헬스앤메디컬",
-   "url": "https://linkareer.com/activity/368649",
-   "kind": "접수 마감",
-   "date": "2026-12-20T14:59:59Z",
-   "start": null,
-   "end": "2026-12-20T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null
-  },
-  {
-   "id": "lk-368456",
-   "source": "링커리어",
-   "cat": "contest",
-   "title": "더마드라이 AI디어 영상 광고 공모전",
-   "host": "(주)트루석세스헬스앤메디컬",
-   "url": "https://linkareer.com/activity/368456",
-   "kind": "접수 마감",
-   "date": "2026-12-20T14:59:59Z",
-   "start": null,
-   "end": "2026-12-20T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null
-  },
   {
    "id": "lk-369171",
    "source": "링커리어",
@@ -986,6 +579,38 @@
     {
      "label": "참가 자격",
      "value": "누구나 (Div. 2)"
+    },
+    {
+     "label": "팀 구성",
+     "value": "개인"
+    }
+   ],
+   "summary": ""
+  },
+  {
+   "id": "lc-weekly-contest-534",
+   "source": "LeetCode",
+   "cat": "algo",
+   "title": "LeetCode Weekly Contest 534",
+   "host": "LeetCode",
+   "url": "https://leetcode.com/contest/weekly-contest-534",
+   "kind": "대회일",
+   "date": "2026-12-27T02:30:00Z",
+   "start": "2026-12-27T02:30:00Z",
+   "end": "2026-12-27T04:00:00Z",
+   "allDay": false,
+   "meta": [
+    {
+     "label": "진행 시간",
+     "value": "1시간 30분"
+    },
+    {
+     "label": "진행 방식",
+     "value": "온라인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "누구나"
     },
     {
      "label": "팀 구성",
