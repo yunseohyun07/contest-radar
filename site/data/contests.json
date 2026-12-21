@@ -1,47 +1,47 @@
 {
- "updatedAt": "2026-12-20T15:10:14Z",
+ "updatedAt": "2026-12-21T00:13:08Z",
  "sources": {
   "Codeforces": {
    "ok": true,
    "count": 8,
-   "checkedAt": "2026-12-20T15:10:14Z",
-   "lastSuccess": "2026-12-20T15:10:14Z"
+   "checkedAt": "2026-12-21T00:13:08Z",
+   "lastSuccess": "2026-12-21T00:13:08Z"
   },
   "AtCoder": {
    "ok": true,
    "count": 9,
-   "checkedAt": "2026-12-20T15:10:14Z",
-   "lastSuccess": "2026-12-20T15:10:14Z"
+   "checkedAt": "2026-12-21T00:13:08Z",
+   "lastSuccess": "2026-12-21T00:13:08Z"
   },
   "LeetCode": {
    "ok": true,
    "count": 1,
-   "checkedAt": "2026-12-20T15:10:14Z",
-   "lastSuccess": "2026-12-20T15:10:14Z"
+   "checkedAt": "2026-12-21T00:13:08Z",
+   "lastSuccess": "2026-12-21T00:13:08Z"
   },
   "CTFtime": {
    "ok": true,
-   "count": 25,
-   "checkedAt": "2026-12-20T15:10:14Z",
-   "lastSuccess": "2026-12-20T15:10:14Z"
+   "count": 26,
+   "checkedAt": "2026-12-21T00:13:08Z",
+   "lastSuccess": "2026-12-21T00:13:08Z"
   },
   "링커리어": {
    "ok": true,
    "count": 46,
-   "checkedAt": "2026-12-20T15:10:14Z",
-   "lastSuccess": "2026-12-20T15:10:14Z"
+   "checkedAt": "2026-12-21T00:13:08Z",
+   "lastSuccess": "2026-12-21T00:13:08Z"
   },
   "콘테스트코리아": {
    "ok": true,
    "count": 8,
-   "checkedAt": "2026-12-20T15:10:14Z",
-   "lastSuccess": "2026-12-20T15:10:14Z"
+   "checkedAt": "2026-12-21T00:13:08Z",
+   "lastSuccess": "2026-12-21T00:13:08Z"
   },
   "연례 대회": {
    "ok": true,
    "count": 9,
-   "checkedAt": "2026-12-20T15:10:14Z",
-   "lastSuccess": "2026-12-20T15:10:14Z"
+   "checkedAt": "2026-12-21T00:13:08Z",
+   "lastSuccess": "2026-12-21T00:13:08Z"
   }
  },
  "contests": [
@@ -3143,6 +3143,47 @@
     }
    ],
    "summary": "Locations: - Online if unable to attend in-person - In-Person @ NJIT Campus Center Ballroom, Newark, New Jersey JerseyCTF is a beginner-friendly Capture the Flag competition that aims to inspire interest in cybersecurity. This competition is hosted by the NJIT Information & Cybersecurity Club, the NJIT Chapter of ACM, and the NJIT SCI program. It is geared…",
+   "tag": "CTF"
+  },
+  {
+   "id": "ctf-3481",
+   "source": "CTFtime",
+   "cat": "ai",
+   "title": "Undutmaning 2027",
+   "host": "Undutmaning",
+   "url": "https://ctftime.org/event/3481/",
+   "kind": "대회일",
+   "date": "2027-03-20T11:00:00Z",
+   "start": "2027-03-20T11:00:00Z",
+   "end": "2027-03-20T19:00:00Z",
+   "allDay": false,
+   "meta": [
+    {
+     "label": "형식",
+     "value": "Jeopardy"
+    },
+    {
+     "label": "진행 방식",
+     "value": "온라인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "누구나"
+    },
+    {
+     "label": "진행 시간",
+     "value": "8시간"
+    },
+    {
+     "label": "상금",
+     "value": "The top teams will be invited to a workshop/seminar, where there will be food,…"
+    },
+    {
+     "label": "CTFtime 가중치",
+     "value": "44.75"
+    }
+   ],
+   "summary": "A CTF created as a joint effort between Sweden's intelligence organizations: * Swedish Military Intelligence and Security Service (MUST) * Swedish Security Services (SÄPO) * National Defence Radio Establishment (FRA) The CTF will consist of 24 challenges and will be open for 8 hours, between 12:00 and 20:00 local time. The CTF is not a first-blood competiti…",
    "tag": "CTF"
   }
  ],
