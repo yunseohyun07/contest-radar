@@ -1,108 +1,50 @@
 {
- "updatedAt": "2026-12-21T00:13:08Z",
+ "updatedAt": "2026-12-21T18:46:55Z",
  "sources": {
   "Codeforces": {
    "ok": true,
    "count": 8,
-   "checkedAt": "2026-12-21T00:13:08Z",
-   "lastSuccess": "2026-12-21T00:13:08Z"
+   "checkedAt": "2026-12-21T18:46:55Z",
+   "lastSuccess": "2026-12-21T18:46:55Z"
   },
   "AtCoder": {
    "ok": true,
    "count": 9,
-   "checkedAt": "2026-12-21T00:13:08Z",
-   "lastSuccess": "2026-12-21T00:13:08Z"
+   "checkedAt": "2026-12-21T18:46:55Z",
+   "lastSuccess": "2026-12-21T18:46:55Z"
   },
   "LeetCode": {
    "ok": true,
    "count": 1,
-   "checkedAt": "2026-12-21T00:13:08Z",
-   "lastSuccess": "2026-12-21T00:13:08Z"
+   "checkedAt": "2026-12-21T18:46:55Z",
+   "lastSuccess": "2026-12-21T18:46:55Z"
   },
   "CTFtime": {
    "ok": true,
-   "count": 26,
-   "checkedAt": "2026-12-21T00:13:08Z",
-   "lastSuccess": "2026-12-21T00:13:08Z"
+   "count": 25,
+   "checkedAt": "2026-12-21T18:46:55Z",
+   "lastSuccess": "2026-12-21T18:46:55Z"
   },
   "링커리어": {
    "ok": true,
-   "count": 46,
-   "checkedAt": "2026-12-21T00:13:08Z",
-   "lastSuccess": "2026-12-21T00:13:08Z"
+   "count": 47,
+   "checkedAt": "2026-12-21T18:46:55Z",
+   "lastSuccess": "2026-12-21T18:46:55Z"
   },
   "콘테스트코리아": {
    "ok": true,
    "count": 8,
-   "checkedAt": "2026-12-21T00:13:08Z",
-   "lastSuccess": "2026-12-21T00:13:08Z"
+   "checkedAt": "2026-12-21T18:46:55Z",
+   "lastSuccess": "2026-12-21T18:46:55Z"
   },
   "연례 대회": {
    "ok": true,
    "count": 9,
-   "checkedAt": "2026-12-21T00:13:08Z",
-   "lastSuccess": "2026-12-21T00:13:08Z"
+   "checkedAt": "2026-12-21T18:46:55Z",
+   "lastSuccess": "2026-12-21T18:46:55Z"
   }
  },
  "contests": [
-  {
-   "id": "lk-369171",
-   "source": "링커리어",
-   "cat": "hack",
-   "title": "2026 LangChain Personal Agent Hackathon",
-   "host": "(주)인공지능팩토리",
-   "url": "https://linkareer.com/activity/369171",
-   "kind": "접수 마감",
-   "date": "2026-12-21T14:59:59Z",
-   "start": null,
-   "end": "2026-12-21T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null
-  },
-  {
-   "id": "lk-371971",
-   "source": "링커리어",
-   "cat": "contest",
-   "title": "세종사이버대학교 유튜버학과 AI숏폼 공모전",
-   "host": "세종사이버대 유튜버학과",
-   "url": "https://linkareer.com/activity/371971",
-   "kind": "접수 마감",
-   "date": "2026-12-21T14:59:59Z",
-   "start": null,
-   "end": "2026-12-21T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null
-  },
   {
    "id": "cf-2302",
    "source": "Codeforces",
@@ -652,47 +594,6 @@
    "summary": ""
   },
   {
-   "id": "ctf-3062",
-   "source": "CTFtime",
-   "cat": "ai",
-   "title": "ASIS CTF Finals 2026",
-   "host": "ASIS",
-   "url": "https://ctftime.org/event/3062/",
-   "kind": "대회일",
-   "date": "2026-12-27T14:00:00Z",
-   "start": "2026-12-27T14:00:00Z",
-   "end": "2026-12-28T14:00:00Z",
-   "allDay": false,
-   "meta": [
-    {
-     "label": "형식",
-     "value": "Jeopardy"
-    },
-    {
-     "label": "진행 방식",
-     "value": "온라인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "누구나"
-    },
-    {
-     "label": "진행 시간",
-     "value": "24시간"
-    },
-    {
-     "label": "상금",
-     "value": ".:: TBA ::."
-    },
-    {
-     "label": "CTFtime 가중치",
-     "value": "99.38"
-    }
-   ],
-   "summary": "ASIS CTF Finals 2026",
-   "tag": "CTF"
-  },
-  {
    "id": "lk-370690",
    "source": "링커리어",
    "cat": "hack",
@@ -789,7 +690,7 @@
     },
     {
      "label": "상금",
-     "value": "원문 확인"
+     "value": "**? 1st Place** - Vulners Professional License — 12 Months - HackerDNA.com Pro…"
     }
    ],
    "summary": "# AutoReply CTF 2026 AutoReply CTF is a 24 - hour Jeopardy-style cybersecurity competition designed to challenge participants' technical skills, creativity, and problem-solving abilities through a variety of engaging challenges. **Challenge Categories:** - Web Exploitation - Digital Forensics (DFIR) - Reverse Engineering - Binary Exploitation (Pwn) - Crypto…",
@@ -2094,6 +1995,35 @@
    "tag": null
   },
   {
+   "id": "lk-372238",
+   "source": "링커리어",
+   "cat": "contest",
+   "title": "[VIVID] AI 영상 창작 공모전 RE:PLAY 2.5 (총상금 800만원)",
+   "host": "ARKaiN(아캐인)",
+   "url": "https://linkareer.com/activity/372238",
+   "kind": "접수 마감",
+   "date": "2027-01-11T14:59:59Z",
+   "start": null,
+   "end": "2027-01-11T14:59:59Z",
+   "allDay": true,
+   "meta": [
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "원문 확인"
+    },
+    {
+     "label": "팀 구성",
+     "value": "원문 확인"
+    }
+   ],
+   "summary": "",
+   "tag": null
+  },
+  {
    "id": "lk-371109",
    "source": "링커리어",
    "cat": "contest",
@@ -2187,6 +2117,35 @@
    ],
    "summary": "JordanSec CTF 2027 | Online Qualifiers Get ready for JordanSec CTF, an international cybersecurity competition organized by JordanSec, Jordan's #1 cybersecurity team. Experience challenging real-world scenarios, realistic attack simulations, and advanced challenges designed to push your skills to the limit. Compete against teams worldwide for massive cash p…",
    "tag": "CTF"
+  },
+  {
+   "id": "lk-372551",
+   "source": "링커리어",
+   "cat": "contest",
+   "title": "2026 부산형 앵커 대학생 AI 홍보 콘텐츠 공모전",
+   "host": "부산앵커센터",
+   "url": "https://linkareer.com/activity/372551",
+   "kind": "접수 마감",
+   "date": "2027-01-15T14:59:59Z",
+   "start": null,
+   "end": "2027-01-15T14:59:59Z",
+   "allDay": true,
+   "meta": [
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "원문 확인"
+    },
+    {
+     "label": "팀 구성",
+     "value": "원문 확인"
+    }
+   ],
+   "summary": "",
+   "tag": null
   },
   {
    "id": "lk-372184",
@@ -2409,6 +2368,35 @@
    "title": "2026-2027년 강원국제개발협력센터 SDGs 사진 공모전「물의 증언」",
    "host": "강원국제개발협력센터",
    "url": "https://linkareer.com/activity/371896",
+   "kind": "접수 마감",
+   "date": "2027-01-17T14:59:59Z",
+   "start": null,
+   "end": "2027-01-17T14:59:59Z",
+   "allDay": true,
+   "meta": [
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "원문 확인"
+    },
+    {
+     "label": "팀 구성",
+     "value": "원문 확인"
+    }
+   ],
+   "summary": "",
+   "tag": null
+  },
+  {
+   "id": "lk-372611",
+   "source": "링커리어",
+   "cat": "contest",
+   "title": "대성 AI영상광고 공모전",
+   "host": "대성히트에너시스",
+   "url": "https://linkareer.com/activity/372611",
    "kind": "접수 마감",
    "date": "2027-01-17T14:59:59Z",
    "start": null,
@@ -2892,12 +2880,12 @@
    "tag": "CTF"
   },
   {
-   "id": "lk-372077",
+   "id": "lk-369913",
    "source": "링커리어",
    "cat": "contest",
-   "title": "제3회 컴투스 글로벌 게임개발 공모전 '컴:온'",
+   "title": "제3회 컴투스 글로벌 게임개발 공모전 ‘컴:온’",
    "host": "컴투스",
-   "url": "https://linkareer.com/activity/372077",
+   "url": "https://linkareer.com/activity/369913",
    "kind": "접수 마감",
    "date": "2027-02-25T14:59:59Z",
    "start": null,
