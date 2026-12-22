@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//contest-radar//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:[충북국제개발협력센터 ODA 공모전] 충청북도 
+ 지역자원을 활용한 '국제개발협력 아이디어 공모전'
+X-WR-TIMEZONE:Asia/Seoul
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:lk-372885@contest-radar
+DTSTAMP:20261222T163518Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:[접수 마감] [충북국제개발협력센터 ODA 공모전] 
+ 충청북도 지역자원을 활용한 '국제개발협력 아이디어 
+ 공모전'
+URL:https://linkareer.com/activity/372885
+DESCRIPTION:청주대학교 산학협력단 충북국제개발협력센
+ 터\nhttps://linkareer.com/activity/372885
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3일 전: [충북국제개발협력센터 ODA 공모전] 충
+ 청북도 지역자원을 활용한 '국제개발협력 아이디어 공
+ 모전'
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:하루 전: [충북국제개발협력센터 ODA 공모전] 
+ 충청북도 지역자원을 활용한 '국제개발협력 아이디어 
+ 공모전'
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,204 +1,50 @@
 {
- "updatedAt": "2026-12-22T02:33:54Z",
+ "updatedAt": "2026-12-22T16:35:18Z",
  "sources": {
   "Codeforces": {
    "ok": true,
-   "count": 8,
-   "checkedAt": "2026-12-22T02:33:54Z",
-   "lastSuccess": "2026-12-22T02:33:54Z"
+   "count": 5,
+   "checkedAt": "2026-12-22T16:35:18Z",
+   "lastSuccess": "2026-12-22T16:35:18Z"
   },
   "AtCoder": {
    "ok": true,
    "count": 9,
-   "checkedAt": "2026-12-22T02:33:54Z",
-   "lastSuccess": "2026-12-22T02:33:54Z"
+   "checkedAt": "2026-12-22T16:35:18Z",
+   "lastSuccess": "2026-12-22T16:35:18Z"
   },
   "LeetCode": {
    "ok": true,
    "count": 1,
-   "checkedAt": "2026-12-22T02:33:54Z",
-   "lastSuccess": "2026-12-22T02:33:54Z"
+   "checkedAt": "2026-12-22T16:35:18Z",
+   "lastSuccess": "2026-12-22T16:35:18Z"
   },
   "CTFtime": {
    "ok": true,
    "count": 25,
-   "checkedAt": "2026-12-22T02:33:54Z",
-   "lastSuccess": "2026-12-22T02:33:54Z"
+   "checkedAt": "2026-12-22T16:35:18Z",
+   "lastSuccess": "2026-12-22T16:35:18Z"
   },
   "링커리어": {
    "ok": true,
    "count": 47,
-   "checkedAt": "2026-12-22T02:33:54Z",
-   "lastSuccess": "2026-12-22T02:33:54Z"
+   "checkedAt": "2026-12-22T16:35:18Z",
+   "lastSuccess": "2026-12-22T16:35:18Z"
   },
   "콘테스트코리아": {
    "ok": true,
    "count": 8,
-   "checkedAt": "2026-12-22T02:33:54Z",
-   "lastSuccess": "2026-12-22T02:33:54Z"
+   "checkedAt": "2026-12-22T16:35:18Z",
+   "lastSuccess": "2026-12-22T16:35:18Z"
   },
   "연례 대회": {
    "ok": true,
    "count": 9,
-   "checkedAt": "2026-12-22T02:33:54Z",
-   "lastSuccess": "2026-12-22T02:33:54Z"
+   "checkedAt": "2026-12-22T16:35:18Z",
+   "lastSuccess": "2026-12-22T16:35:18Z"
   }
  },
  "contests": [
-  {
-   "id": "cf-2302",
-   "source": "Codeforces",
-   "cat": "algo",
-   "title": "Codeforces Round 1142 (Div. 1)",
-   "host": "Codeforces",
-   "url": "https://codeforces.com/contests/2302",
-   "kind": "대회일",
-   "date": "2026-12-22T14:35:00Z",
-   "start": "2026-12-22T14:35:00Z",
-   "end": "2026-12-22T17:35:00Z",
-   "allDay": false,
-   "meta": [
-    {
-     "label": "진행 시간",
-     "value": "3시간"
-    },
-    {
-     "label": "진행 방식",
-     "value": "온라인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "누구나 (Div. 1)"
-    },
-    {
-     "label": "팀 구성",
-     "value": "개인"
-    }
-   ],
-   "summary": ""
-  },
-  {
-   "id": "cf-2303",
-   "source": "Codeforces",
-   "cat": "algo",
-   "title": "Codeforces Round 1142 (Div. 2)",
-   "host": "Codeforces",
-   "url": "https://codeforces.com/contests/2303",
-   "kind": "대회일",
-   "date": "2026-12-22T14:35:00Z",
-   "start": "2026-12-22T14:35:00Z",
-   "end": "2026-12-22T17:35:00Z",
-   "allDay": false,
-   "meta": [
-    {
-     "label": "진행 시간",
-     "value": "3시간"
-    },
-    {
-     "label": "진행 방식",
-     "value": "온라인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "누구나 (Div. 2)"
-    },
-    {
-     "label": "팀 구성",
-     "value": "개인"
-    }
-   ],
-   "summary": ""
-  },
-  {
-   "id": "cf-2304",
-   "source": "Codeforces",
-   "cat": "algo",
-   "title": "Codeforces Round 1142 (Div. 3)",
-   "host": "Codeforces",
-   "url": "https://codeforces.com/contests/2304",
-   "kind": "대회일",
-   "date": "2026-12-22T14:35:00Z",
-   "start": "2026-12-22T14:35:00Z",
-   "end": "2026-12-22T17:35:00Z",
-   "allDay": false,
-   "meta": [
-    {
-     "label": "진행 시간",
-     "value": "3시간"
-    },
-    {
-     "label": "진행 방식",
-     "value": "온라인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "누구나 (Div. 3)"
-    },
-    {
-     "label": "팀 구성",
-     "value": "개인"
-    }
-   ],
-   "summary": ""
-  },
-  {
-   "id": "lk-365596",
-   "source": "링커리어",
-   "cat": "contest",
-   "title": "[그린대로] AI 서비스 오픈 기념 이벤트",
-   "host": "크리스피드",
-   "url": "https://linkareer.com/activity/365596",
-   "kind": "접수 마감",
-   "date": "2026-12-22T14:59:59Z",
-   "start": null,
-   "end": "2026-12-22T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null
-  },
-  {
-   "id": "lk-369682",
-   "source": "링커리어",
-   "cat": "contest",
-   "title": "커뮤니버시티 AI 공모전 (우리 삶 속의 열린 대학, AI로 보고 듣고 디자인 하다)",
-   "host": "전남대학교 앵커사업단",
-   "url": "https://linkareer.com/activity/369682",
-   "kind": "접수 마감",
-   "date": "2026-12-22T14:59:59Z",
-   "start": null,
-   "end": "2026-12-22T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null
-  },
   {
    "id": "lk-362093",
    "source": "링커리어",
@@ -1219,6 +1065,35 @@
    ],
    "summary": "GaianSpace CTF, hosted by GaianSpace! Challenges to secure ground and space systems through Web, Pwn, Forensics, Reverse, Network, Crypto and more. Varied difficulties ensure fun for all skill levels. Hack the cosmos with us! Location: Online Event format: Jeopardy Event start datetime: 2027.01.02 6:00pm (UTC) Event finish datetime: 2027.01.03 6:00pm (UTC)…",
    "tag": "CTF"
+  },
+  {
+   "id": "lk-372944",
+   "source": "링커리어",
+   "cat": "hack",
+   "title": "[참가자 모집] CAU AI 창업 해커톤",
+   "host": "(주)스타트런",
+   "url": "https://linkareer.com/activity/372944",
+   "kind": "접수 마감",
+   "date": "2027-01-03T14:59:59Z",
+   "start": null,
+   "end": "2027-01-03T14:59:59Z",
+   "allDay": true,
+   "meta": [
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "원문 확인"
+    },
+    {
+     "label": "팀 구성",
+     "value": "원문 확인"
+    }
+   ],
+   "summary": "",
+   "tag": null
   },
   {
    "id": "ck-202612020036",
@@ -2800,6 +2675,35 @@
    ],
    "summary": "BITSCTF {2027} is our annual CTF competition organized by BITSkrieg from BITS Goa, India. This flagship event of our annual tech festival, Quark, caters to all skill levels. The event will be fully online without needing to participate offline in any way or form. Challenge authors and core members of BITSkrieg would be forbidden to participate. Details: - D…",
    "tag": "CTF"
+  },
+  {
+   "id": "lk-372885",
+   "source": "링커리어",
+   "cat": "contest",
+   "title": "[충북국제개발협력센터 ODA 공모전] 충청북도 지역자원을 활용한 '국제개발협력 아이디어 공모전'",
+   "host": "청주대학교 산학협력단 충북국제개발협력센터",
+   "url": "https://linkareer.com/activity/372885",
+   "kind": "접수 마감",
+   "date": "2027-02-07T14:59:59Z",
+   "start": null,
+   "end": "2027-02-07T14:59:59Z",
+   "allDay": true,
+   "meta": [
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "원문 확인"
+    },
+    {
+     "label": "팀 구성",
+     "value": "원문 확인"
+    }
+   ],
+   "summary": "",
+   "tag": null
   },
   {
    "id": "ctf-3515",
