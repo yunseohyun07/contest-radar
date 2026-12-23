@@ -1,47 +1,47 @@
 {
- "updatedAt": "2026-12-22T16:35:18Z",
+ "updatedAt": "2026-12-23T01:04:21Z",
  "sources": {
   "Codeforces": {
    "ok": true,
    "count": 5,
-   "checkedAt": "2026-12-22T16:35:18Z",
-   "lastSuccess": "2026-12-22T16:35:18Z"
+   "checkedAt": "2026-12-23T01:04:21Z",
+   "lastSuccess": "2026-12-23T01:04:21Z"
   },
   "AtCoder": {
    "ok": true,
    "count": 9,
-   "checkedAt": "2026-12-22T16:35:18Z",
-   "lastSuccess": "2026-12-22T16:35:18Z"
+   "checkedAt": "2026-12-23T01:04:21Z",
+   "lastSuccess": "2026-12-23T01:04:21Z"
   },
   "LeetCode": {
    "ok": true,
    "count": 1,
-   "checkedAt": "2026-12-22T16:35:18Z",
-   "lastSuccess": "2026-12-22T16:35:18Z"
+   "checkedAt": "2026-12-23T01:04:21Z",
+   "lastSuccess": "2026-12-23T01:04:21Z"
   },
   "CTFtime": {
    "ok": true,
-   "count": 25,
-   "checkedAt": "2026-12-22T16:35:18Z",
-   "lastSuccess": "2026-12-22T16:35:18Z"
+   "count": 27,
+   "checkedAt": "2026-12-23T01:04:21Z",
+   "lastSuccess": "2026-12-23T01:04:21Z"
   },
   "링커리어": {
    "ok": true,
    "count": 47,
-   "checkedAt": "2026-12-22T16:35:18Z",
-   "lastSuccess": "2026-12-22T16:35:18Z"
+   "checkedAt": "2026-12-23T01:04:21Z",
+   "lastSuccess": "2026-12-23T01:04:21Z"
   },
   "콘테스트코리아": {
    "ok": true,
    "count": 8,
-   "checkedAt": "2026-12-22T16:35:18Z",
-   "lastSuccess": "2026-12-22T16:35:18Z"
+   "checkedAt": "2026-12-23T01:04:21Z",
+   "lastSuccess": "2026-12-23T01:04:21Z"
   },
   "연례 대회": {
    "ok": true,
    "count": 9,
-   "checkedAt": "2026-12-22T16:35:18Z",
-   "lastSuccess": "2026-12-22T16:35:18Z"
+   "checkedAt": "2026-12-23T01:04:21Z",
+   "lastSuccess": "2026-12-23T01:04:21Z"
   }
  },
  "contests": [
@@ -2677,6 +2677,43 @@
    "tag": "CTF"
   },
   {
+   "id": "ctf-3560",
+   "source": "CTFtime",
+   "cat": "ai",
+   "title": "B3alth Cyber Warfare 2027",
+   "host": "B3alth S3ciety",
+   "url": "https://ctftime.org/event/3560/",
+   "kind": "대회일",
+   "date": "2027-02-05T19:00:00Z",
+   "start": "2027-02-05T19:00:00Z",
+   "end": "2027-02-06T07:00:00Z",
+   "allDay": false,
+   "meta": [
+    {
+     "label": "형식",
+     "value": "Attack-Defense"
+    },
+    {
+     "label": "진행 방식",
+     "value": "온라인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "누구나"
+    },
+    {
+     "label": "진행 시간",
+     "value": "12시간"
+    },
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    }
+   ],
+   "summary": "B3alth Cyber Warfare 2027 is a 12-hour international Attack-Defense CTF organised by B3alth S3ciety in partnership with Cyber Chief Circle, hosted on G24Sec. Every team runs three vulnerable services and attacks the same services on every other team. Flags rotate every round. Your score combines attack points, defence points and service availability, so pat…",
+   "tag": "CTF"
+  },
+  {
    "id": "lk-372885",
    "source": "링커리어",
    "cat": "contest",
@@ -2811,6 +2848,43 @@
    ],
    "summary": "",
    "tag": null
+  },
+  {
+   "id": "ctf-3561",
+   "source": "CTFtime",
+   "cat": "ai",
+   "title": "FluffyOtterCTF",
+   "host": "fluffyotters",
+   "url": "https://ctftime.org/event/3561/",
+   "kind": "대회일",
+   "date": "2027-02-26T04:00:00Z",
+   "start": "2027-02-26T04:00:00Z",
+   "end": "2027-02-28T16:00:00Z",
+   "allDay": false,
+   "meta": [
+    {
+     "label": "형식",
+     "value": "Jeopardy"
+    },
+    {
+     "label": "진행 방식",
+     "value": "온라인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "누구나"
+    },
+    {
+     "label": "진행 시간",
+     "value": "2일 12시간"
+    },
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    }
+   ],
+   "summary": "FluffyOtterCTF will be hosting its inaugural season in 2027! The FluffyOtter team, along with its otter overlords, is delighted to welcome you to a weekend of hack-ing, rev-ing and pwn-ing! The organising team was brought together by shared goals of improving opportunities and accessibility for the world’s youth in cybersecurity and tech-related industries.…",
+   "tag": "CTF"
   },
   {
    "id": "ctf-3528",
