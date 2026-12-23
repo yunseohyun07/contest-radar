@@ -1,108 +1,50 @@
 {
- "updatedAt": "2026-12-23T01:04:21Z",
+ "updatedAt": "2026-12-23T16:26:04Z",
  "sources": {
   "Codeforces": {
    "ok": true,
    "count": 5,
-   "checkedAt": "2026-12-23T01:04:21Z",
-   "lastSuccess": "2026-12-23T01:04:21Z"
+   "checkedAt": "2026-12-23T16:26:04Z",
+   "lastSuccess": "2026-12-23T16:26:04Z"
   },
   "AtCoder": {
    "ok": true,
-   "count": 9,
-   "checkedAt": "2026-12-23T01:04:21Z",
-   "lastSuccess": "2026-12-23T01:04:21Z"
+   "count": 10,
+   "checkedAt": "2026-12-23T16:26:04Z",
+   "lastSuccess": "2026-12-23T16:26:04Z"
   },
   "LeetCode": {
    "ok": true,
    "count": 1,
-   "checkedAt": "2026-12-23T01:04:21Z",
-   "lastSuccess": "2026-12-23T01:04:21Z"
+   "checkedAt": "2026-12-23T16:26:04Z",
+   "lastSuccess": "2026-12-23T16:26:04Z"
   },
   "CTFtime": {
    "ok": true,
    "count": 27,
-   "checkedAt": "2026-12-23T01:04:21Z",
-   "lastSuccess": "2026-12-23T01:04:21Z"
+   "checkedAt": "2026-12-23T16:26:04Z",
+   "lastSuccess": "2026-12-23T16:26:04Z"
   },
   "링커리어": {
    "ok": true,
    "count": 47,
-   "checkedAt": "2026-12-23T01:04:21Z",
-   "lastSuccess": "2026-12-23T01:04:21Z"
+   "checkedAt": "2026-12-23T16:26:04Z",
+   "lastSuccess": "2026-12-23T16:26:04Z"
   },
   "콘테스트코리아": {
    "ok": true,
-   "count": 8,
-   "checkedAt": "2026-12-23T01:04:21Z",
-   "lastSuccess": "2026-12-23T01:04:21Z"
+   "count": 7,
+   "checkedAt": "2026-12-23T16:26:04Z",
+   "lastSuccess": "2026-12-23T16:26:04Z"
   },
   "연례 대회": {
    "ok": true,
    "count": 9,
-   "checkedAt": "2026-12-23T01:04:21Z",
-   "lastSuccess": "2026-12-23T01:04:21Z"
+   "checkedAt": "2026-12-23T16:26:04Z",
+   "lastSuccess": "2026-12-23T16:26:04Z"
   }
  },
  "contests": [
-  {
-   "id": "lk-362093",
-   "source": "링커리어",
-   "cat": "contest",
-   "title": "[부산과학기술대학교·KNN] 2026 부산 미래 직업·평생교육 AI 영상 공모전(~12.23)",
-   "host": "위더스콘텐츠",
-   "url": "https://linkareer.com/activity/362093",
-   "kind": "접수 마감",
-   "date": "2026-12-23T14:59:59Z",
-   "start": null,
-   "end": "2026-12-23T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null
-  },
-  {
-   "id": "lk-350248",
-   "source": "링커리어",
-   "cat": "contest",
-   "title": "제6회 플라이하이 AI 패션 디자인 고교 콘테스트",
-   "host": "(주)라사라패션교육개발",
-   "url": "https://linkareer.com/activity/350248",
-   "kind": "접수 마감",
-   "date": "2026-12-23T14:59:59Z",
-   "start": null,
-   "end": "2026-12-23T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null
-  },
   {
    "id": "cf-2305",
    "source": "Codeforces",
@@ -134,6 +76,35 @@
     }
    ],
    "summary": ""
+  },
+  {
+   "id": "lk-365130",
+   "source": "링커리어",
+   "cat": "hack",
+   "title": "2027 제 2회 Superb AI X BDAI Vision AI 해커톤",
+   "host": "비디에이아이(BDAI)",
+   "url": "https://linkareer.com/activity/365130",
+   "kind": "접수 마감",
+   "date": "2026-12-24T14:59:59Z",
+   "start": null,
+   "end": "2026-12-24T14:59:59Z",
+   "allDay": true,
+   "meta": [
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "원문 확인"
+    },
+    {
+     "label": "팀 구성",
+     "value": "원문 확인"
+    }
+   ],
+   "summary": "",
+   "tag": null
   },
   {
    "id": "ctf-3540",
@@ -446,6 +417,35 @@
    "title": "BAGELJAM : CAMPUS — 서울대학교 AI 게임잼",
    "host": "베이글코드",
    "url": "https://linkareer.com/activity/370690",
+   "kind": "접수 마감",
+   "date": "2026-12-27T14:59:59Z",
+   "start": null,
+   "end": "2026-12-27T14:59:59Z",
+   "allDay": true,
+   "meta": [
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "원문 확인"
+    },
+    {
+     "label": "팀 구성",
+     "value": "원문 확인"
+    }
+   ],
+   "summary": "",
+   "tag": null
+  },
+  {
+   "id": "lk-373223",
+   "source": "링커리어",
+   "cat": "contest",
+   "title": "[또봉이통닭] AI 굿즈 인스타그램 공모전",
+   "host": "(주)애드플래닛커뮤니케이션",
+   "url": "https://linkareer.com/activity/373223",
    "kind": "접수 마감",
    "date": "2026-12-27T14:59:59Z",
    "start": null,
@@ -813,6 +813,35 @@
    ],
    "summary": "",
    "tag": "AI"
+  },
+  {
+   "id": "lk-373174",
+   "source": "링커리어",
+   "cat": "contest",
+   "title": "[남서울대학교] AI로 그리는 ODA 홍보 포스터 공모전",
+   "host": "남서울대학교 교양대학",
+   "url": "https://linkareer.com/activity/373174",
+   "kind": "접수 마감",
+   "date": "2026-12-31T14:59:59Z",
+   "start": null,
+   "end": "2026-12-31T14:59:59Z",
+   "allDay": true,
+   "meta": [
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "원문 확인"
+    },
+    {
+     "label": "팀 구성",
+     "value": "원문 확인"
+    }
+   ],
+   "summary": "",
+   "tag": null
   },
   {
    "id": "ck-202608270057",
@@ -1646,56 +1675,6 @@
    "tag": null
   },
   {
-   "id": "ck-202611170034",
-   "source": "콘테스트코리아",
-   "cat": "hack",
-   "title": "2027 제 2회 Superb AI X BDAI Vision AI 해커톤",
-   "host": "Superb AI × BDAI",
-   "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202611170034",
-   "kind": "접수 마감",
-   "date": "2027-01-10T14:59:59Z",
-   "start": null,
-   "end": "2027-01-10T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "참가 대상",
-     "value": "대학생, 대학원생"
-    },
-    {
-     "label": "참가비",
-     "value": "원문 확인"
-    },
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null,
-   "timeline": [
-    {
-     "label": "접수",
-     "start": "2026-11-15T15:00:00Z",
-     "end": "2027-01-10T14:59:59Z"
-    },
-    {
-     "label": "심사",
-     "start": "2027-02-13T15:00:00Z",
-     "end": "2027-02-26T14:59:59Z"
-    },
-    {
-     "label": "발표",
-     "start": "2027-02-26T15:00:00Z",
-     "end": "2027-02-27T14:59:59Z"
-    }
-   ]
-  },
-  {
    "id": "lk-365114",
    "source": "링커리어",
    "cat": "contest",
@@ -1839,6 +1818,38 @@
    ],
    "summary": "",
    "tag": null
+  },
+  {
+   "id": "atc-aalc002",
+   "source": "AtCoder",
+   "cat": "algo",
+   "title": "AAL Contest 002: Interactive 24",
+   "host": "AtCoder",
+   "url": "https://atcoder.jp/contests/aalc002",
+   "kind": "대회일",
+   "date": "2027-01-11T04:00:00Z",
+   "start": "2027-01-11T04:00:00Z",
+   "end": "2027-01-11T10:00:00Z",
+   "allDay": false,
+   "meta": [
+    {
+     "label": "진행 시간",
+     "value": "6시간"
+    },
+    {
+     "label": "진행 방식",
+     "value": "온라인"
+    },
+    {
+     "label": "레이팅 범위",
+     "value": "Unrated"
+    },
+    {
+     "label": "팀 구성",
+     "value": "개인"
+    }
+   ],
+   "summary": ""
   },
   {
    "id": "lk-372069",
