@@ -1,47 +1,47 @@
 {
- "updatedAt": "2026-12-23T16:26:04Z",
+ "updatedAt": "2026-12-24T01:11:45Z",
  "sources": {
   "Codeforces": {
    "ok": true,
    "count": 5,
-   "checkedAt": "2026-12-23T16:26:04Z",
-   "lastSuccess": "2026-12-23T16:26:04Z"
+   "checkedAt": "2026-12-24T01:11:45Z",
+   "lastSuccess": "2026-12-24T01:11:45Z"
   },
   "AtCoder": {
    "ok": true,
    "count": 10,
-   "checkedAt": "2026-12-23T16:26:04Z",
-   "lastSuccess": "2026-12-23T16:26:04Z"
+   "checkedAt": "2026-12-24T01:11:45Z",
+   "lastSuccess": "2026-12-24T01:11:45Z"
   },
   "LeetCode": {
    "ok": true,
    "count": 1,
-   "checkedAt": "2026-12-23T16:26:04Z",
-   "lastSuccess": "2026-12-23T16:26:04Z"
+   "checkedAt": "2026-12-24T01:11:45Z",
+   "lastSuccess": "2026-12-24T01:11:45Z"
   },
   "CTFtime": {
    "ok": true,
-   "count": 27,
-   "checkedAt": "2026-12-23T16:26:04Z",
-   "lastSuccess": "2026-12-23T16:26:04Z"
+   "count": 26,
+   "checkedAt": "2026-12-24T01:11:45Z",
+   "lastSuccess": "2026-12-24T01:11:45Z"
   },
   "링커리어": {
    "ok": true,
    "count": 47,
-   "checkedAt": "2026-12-23T16:26:04Z",
-   "lastSuccess": "2026-12-23T16:26:04Z"
+   "checkedAt": "2026-12-24T01:11:45Z",
+   "lastSuccess": "2026-12-24T01:11:45Z"
   },
   "콘테스트코리아": {
    "ok": true,
-   "count": 7,
-   "checkedAt": "2026-12-23T16:26:04Z",
-   "lastSuccess": "2026-12-23T16:26:04Z"
+   "count": 9,
+   "checkedAt": "2026-12-24T01:11:45Z",
+   "lastSuccess": "2026-12-24T01:11:45Z"
   },
   "연례 대회": {
    "ok": true,
    "count": 9,
-   "checkedAt": "2026-12-23T16:26:04Z",
-   "lastSuccess": "2026-12-23T16:26:04Z"
+   "checkedAt": "2026-12-24T01:11:45Z",
+   "lastSuccess": "2026-12-24T01:11:45Z"
   }
  },
  "contests": [
@@ -78,12 +78,12 @@
    "summary": ""
   },
   {
-   "id": "lk-365130",
-   "source": "링커리어",
+   "id": "ck-202611170034",
+   "source": "콘테스트코리아",
    "cat": "hack",
    "title": "2027 제 2회 Superb AI X BDAI Vision AI 해커톤",
-   "host": "비디에이아이(BDAI)",
-   "url": "https://linkareer.com/activity/365130",
+   "host": "Superb AI × BDAI",
+   "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202611170034",
    "kind": "접수 마감",
    "date": "2026-12-24T14:59:59Z",
    "start": null,
@@ -91,11 +91,15 @@
    "allDay": true,
    "meta": [
     {
-     "label": "상금",
+     "label": "참가 대상",
+     "value": "대학생, 대학원생"
+    },
+    {
+     "label": "참가비",
      "value": "원문 확인"
     },
     {
-     "label": "참가 자격",
+     "label": "상금",
      "value": "원문 확인"
     },
     {
@@ -104,7 +108,24 @@
     }
    ],
    "summary": "",
-   "tag": null
+   "tag": null,
+   "timeline": [
+    {
+     "label": "접수",
+     "start": "2026-11-15T15:00:00Z",
+     "end": "2026-12-24T14:59:59Z"
+    },
+    {
+     "label": "심사",
+     "start": "2027-02-13T15:00:00Z",
+     "end": "2027-02-26T14:59:59Z"
+    },
+    {
+     "label": "발표",
+     "start": "2027-02-26T15:00:00Z",
+     "end": "2027-02-27T14:59:59Z"
+    }
+   ]
   },
   {
    "id": "ctf-3540",
@@ -1096,12 +1117,12 @@
    "tag": "CTF"
   },
   {
-   "id": "lk-372944",
-   "source": "링커리어",
+   "id": "ck-202612220042",
+   "source": "콘테스트코리아",
    "cat": "hack",
-   "title": "[참가자 모집] CAU AI 창업 해커톤",
+   "title": "CAU AI 창업 해커톤",
    "host": "(주)스타트런",
-   "url": "https://linkareer.com/activity/372944",
+   "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202612220042",
    "kind": "접수 마감",
    "date": "2027-01-03T14:59:59Z",
    "start": null,
@@ -1109,11 +1130,15 @@
    "allDay": true,
    "meta": [
     {
-     "label": "상금",
+     "label": "참가 대상",
+     "value": "대학생, 대학원생"
+    },
+    {
+     "label": "참가비",
      "value": "원문 확인"
     },
     {
-     "label": "참가 자격",
+     "label": "상금",
      "value": "원문 확인"
     },
     {
@@ -1122,7 +1147,24 @@
     }
    ],
    "summary": "",
-   "tag": null
+   "tag": null,
+   "timeline": [
+    {
+     "label": "접수",
+     "start": "2026-12-21T15:00:00Z",
+     "end": "2027-01-03T14:59:59Z"
+    },
+    {
+     "label": "심사",
+     "start": "2027-01-08T15:00:00Z",
+     "end": "2027-01-10T14:59:59Z"
+    },
+    {
+     "label": "발표",
+     "start": "2027-01-09T15:00:00Z",
+     "end": "2027-01-10T14:59:59Z"
+    }
+   ]
   },
   {
    "id": "ck-202612020036",
@@ -1263,43 +1305,6 @@
    ],
    "summary": "",
    "tag": null
-  },
-  {
-   "id": "ctf-3542",
-   "source": "CTFtime",
-   "cat": "ai",
-   "title": "BearcatCTF 2027",
-   "host": "Cyber@UC",
-   "url": "https://ctftime.org/event/3542/",
-   "kind": "대회일",
-   "date": "2027-01-06T17:00:00Z",
-   "start": "2027-01-06T17:00:00Z",
-   "end": "2027-01-07T17:00:00Z",
-   "allDay": false,
-   "meta": [
-    {
-     "label": "형식",
-     "value": "Jeopardy"
-    },
-    {
-     "label": "진행 방식",
-     "value": "온라인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "누구나"
-    },
-    {
-     "label": "진행 시간",
-     "value": "24시간"
-    },
-    {
-     "label": "상금",
-     "value": "Prizes are only available to in person participants, see the website for more i…"
-    }
-   ],
-   "summary": "This is Cyber@UC's fourth year running this cybersecurity CTF competition and we are excited for what is planned this year. We have a range of challenges suitable for all skill levels. We encourage beginners as well as hardcore competitors to participate. The event is held online, but you can choose to participate in-person as well, there will be prizes onl…",
-   "tag": "CTF"
   },
   {
    "id": "cf-2307",

@@ -7,18 +7,19 @@ X-WR-TIMEZONE:Asia/Seoul
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:lk-365130@contest-radar
-DTSTAMP:20261223T162604Z
+UID:ck-202611170034@contest-radar
+DTSTAMP:20261224T011145Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:[접수 마감] 2027 제 2회 Superb AI X BDAI Vision AI 해커톤
-URL:https://linkareer.com/activity/365130
-DESCRIPTION:비디에이아이(BDAI)\nhttps://linkareer.com/activity/3651
- 30
+URL:https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=0303100
+ 01&str_no=202611170034
+DESCRIPTION:Superb AI × BDAI\nhttps://www.contestkorea.com/sub/view.php?
+ int_gbn=1&Txt_bcode=030310001&str_no=202611170034
 END:VEVENT
 BEGIN:VEVENT
 UID:lk-370690@contest-radar
-DTSTAMP:20261223T162604Z
+DTSTAMP:20261224T011145Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:[접수 마감] BAGELJAM : CAMPUS — 서울대학교 AI 게임잼
@@ -26,17 +27,19 @@ URL:https://linkareer.com/activity/370690
 DESCRIPTION:베이글코드\nhttps://linkareer.com/activity/370690
 END:VEVENT
 BEGIN:VEVENT
-UID:lk-372944@contest-radar
-DTSTAMP:20261223T162604Z
+UID:ck-202612220042@contest-radar
+DTSTAMP:20261224T011145Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-SUMMARY:[접수 마감] [참가자 모집] CAU AI 창업 해커톤
-URL:https://linkareer.com/activity/372944
-DESCRIPTION:(주)스타트런\nhttps://linkareer.com/activity/372944
+SUMMARY:[접수 마감] CAU AI 창업 해커톤
+URL:https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=0314100
+ 01&str_no=202612220042
+DESCRIPTION:(주)스타트런\nhttps://www.contestkorea.com/sub/view.php?
+ int_gbn=1&Txt_bcode=031410001&str_no=202612220042
 END:VEVENT
 BEGIN:VEVENT
 UID:ck-202612020036@contest-radar
-DTSTAMP:20261223T162604Z
+DTSTAMP:20261224T011145Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:[접수 마감] [데이콘] 월간 해커톤: HUMAN IN THE LOOP
@@ -47,7 +50,7 @@ DESCRIPTION:데이콘\nhttps://www.contestkorea.com/sub/view.php?int_gbn=
 END:VEVENT
 BEGIN:VEVENT
 UID:lk-371394@contest-radar
-DTSTAMP:20261223T162604Z
+DTSTAMP:20261224T011145Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:[접수 마감] [키움증권] 제 1회 AI 트레이딩 에이전
