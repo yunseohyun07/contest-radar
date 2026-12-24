@@ -1,132 +1,50 @@
 {
- "updatedAt": "2026-12-24T01:11:45Z",
+ "updatedAt": "2026-12-24T16:15:38Z",
  "sources": {
   "Codeforces": {
    "ok": true,
-   "count": 5,
-   "checkedAt": "2026-12-24T01:11:45Z",
-   "lastSuccess": "2026-12-24T01:11:45Z"
+   "count": 4,
+   "checkedAt": "2026-12-24T16:15:38Z",
+   "lastSuccess": "2026-12-24T16:15:38Z"
   },
   "AtCoder": {
    "ok": true,
    "count": 10,
-   "checkedAt": "2026-12-24T01:11:45Z",
-   "lastSuccess": "2026-12-24T01:11:45Z"
+   "checkedAt": "2026-12-24T16:15:38Z",
+   "lastSuccess": "2026-12-24T16:15:38Z"
   },
   "LeetCode": {
    "ok": true,
    "count": 1,
-   "checkedAt": "2026-12-24T01:11:45Z",
-   "lastSuccess": "2026-12-24T01:11:45Z"
+   "checkedAt": "2026-12-24T16:15:38Z",
+   "lastSuccess": "2026-12-24T16:15:38Z"
   },
   "CTFtime": {
    "ok": true,
-   "count": 26,
-   "checkedAt": "2026-12-24T01:11:45Z",
-   "lastSuccess": "2026-12-24T01:11:45Z"
+   "count": 29,
+   "checkedAt": "2026-12-24T16:15:38Z",
+   "lastSuccess": "2026-12-24T16:15:38Z"
   },
   "링커리어": {
    "ok": true,
    "count": 47,
-   "checkedAt": "2026-12-24T01:11:45Z",
-   "lastSuccess": "2026-12-24T01:11:45Z"
+   "checkedAt": "2026-12-24T16:15:38Z",
+   "lastSuccess": "2026-12-24T16:15:38Z"
   },
   "콘테스트코리아": {
    "ok": true,
-   "count": 9,
-   "checkedAt": "2026-12-24T01:11:45Z",
-   "lastSuccess": "2026-12-24T01:11:45Z"
+   "count": 8,
+   "checkedAt": "2026-12-24T16:15:38Z",
+   "lastSuccess": "2026-12-24T16:15:38Z"
   },
   "연례 대회": {
    "ok": true,
    "count": 9,
-   "checkedAt": "2026-12-24T01:11:45Z",
-   "lastSuccess": "2026-12-24T01:11:45Z"
+   "checkedAt": "2026-12-24T16:15:38Z",
+   "lastSuccess": "2026-12-24T16:15:38Z"
   }
  },
  "contests": [
-  {
-   "id": "cf-2305",
-   "source": "Codeforces",
-   "cat": "algo",
-   "title": "Codeforces Round 1143 (Div. 3)",
-   "host": "Codeforces",
-   "url": "https://codeforces.com/contests/2305",
-   "kind": "대회일",
-   "date": "2026-12-24T14:35:00Z",
-   "start": "2026-12-24T14:35:00Z",
-   "end": "2026-12-24T17:05:00Z",
-   "allDay": false,
-   "meta": [
-    {
-     "label": "진행 시간",
-     "value": "2시간 30분"
-    },
-    {
-     "label": "진행 방식",
-     "value": "온라인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "누구나 (Div. 3)"
-    },
-    {
-     "label": "팀 구성",
-     "value": "개인"
-    }
-   ],
-   "summary": ""
-  },
-  {
-   "id": "ck-202611170034",
-   "source": "콘테스트코리아",
-   "cat": "hack",
-   "title": "2027 제 2회 Superb AI X BDAI Vision AI 해커톤",
-   "host": "Superb AI × BDAI",
-   "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202611170034",
-   "kind": "접수 마감",
-   "date": "2026-12-24T14:59:59Z",
-   "start": null,
-   "end": "2026-12-24T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "참가 대상",
-     "value": "대학생, 대학원생"
-    },
-    {
-     "label": "참가비",
-     "value": "원문 확인"
-    },
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null,
-   "timeline": [
-    {
-     "label": "접수",
-     "start": "2026-11-15T15:00:00Z",
-     "end": "2026-12-24T14:59:59Z"
-    },
-    {
-     "label": "심사",
-     "start": "2027-02-13T15:00:00Z",
-     "end": "2027-02-26T14:59:59Z"
-    },
-    {
-     "label": "발표",
-     "start": "2027-02-26T15:00:00Z",
-     "end": "2027-02-27T14:59:59Z"
-    }
-   ]
-  },
   {
    "id": "ctf-3540",
    "source": "CTFtime",
@@ -162,6 +80,43 @@
     }
    ],
    "summary": "60-hour online CTF where all twelve challenges are AI security: LLMs, agents and AI applications as part of the vulnerability chain. Open to players from Spain. Platform in English and Spanish.",
+   "tag": "CTF"
+  },
+  {
+   "id": "ctf-3554",
+   "source": "CTFtime",
+   "cat": "ai",
+   "title": "RE:UN10N CTF - Expedition Version",
+   "host": "RE:UN10N",
+   "url": "https://ctftime.org/event/3554/",
+   "kind": "대회일",
+   "date": "2026-12-25T13:00:00Z",
+   "start": "2026-12-25T13:00:00Z",
+   "end": "2026-12-26T13:00:00Z",
+   "allDay": false,
+   "meta": [
+    {
+     "label": "형식",
+     "value": "Hack quest"
+    },
+    {
+     "label": "진행 방식",
+     "value": "온라인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "Casual"
+    },
+    {
+     "label": "진행 시간",
+     "value": "24시간"
+    },
+    {
+     "label": "상금",
+     "value": "Local only (Malaysia) - Top 3 teams - HTB Vouchers by HTB KL - 10 Villages Only…"
+    }
+   ],
+   "summary": "CTF Expedition is an online Jeopardy-style CTF with a twist, introducing resource management and strategic decision-making into traditional CTF gameplay. Teams must manage their limited energy to unlock challenges, explore different paths and progress throughout the competition. The CTF covers various technical categories, including Web, Pwn, Reverse Engine…",
    "tag": "CTF"
   },
   {
@@ -660,6 +615,43 @@
    ],
    "summary": "",
    "tag": null
+  },
+  {
+   "id": "ctf-3564",
+   "source": "CTFtime",
+   "cat": "ai",
+   "title": "RedRoom",
+   "host": "Securinets_ISITCom",
+   "url": "https://ctftime.org/event/3564/",
+   "kind": "대회일",
+   "date": "2026-12-30T13:00:00Z",
+   "start": "2026-12-30T13:00:00Z",
+   "end": "2026-12-31T13:00:00Z",
+   "allDay": false,
+   "meta": [
+    {
+     "label": "형식",
+     "value": "Attack-Defense"
+    },
+    {
+     "label": "진행 방식",
+     "value": "오프라인 · Tunisia, Sousse"
+    },
+    {
+     "label": "참가 자격",
+     "value": "Casual"
+    },
+    {
+     "label": "진행 시간",
+     "value": "24시간"
+    },
+    {
+     "label": "상금",
+     "value": "Cash prizes, cybersecurity certifications, and sponsor-provided rewards. Detail…"
+    }
+   ],
+   "summary": "REDROOM is a 21-hour, on-site, team-based cybersecurity competition held on 30–31 January 2027 at Annexe ISITCom, Hammam Sousse, Tunisia. Teams of three participants compete through offensive and defensive cybersecurity challenges. The competition features Attack & Defence, where teams protect their own server instances while attacking opponents' infrastruc…",
+   "tag": "CTF"
   },
   {
    "id": "lk-371712",
@@ -1542,7 +1534,7 @@
      "value": "50"
     }
    ],
-   "summary": "UofTCTF 2027 is the annual capture-the-flag competition organized by the UofTCTF team. This year’s event will take place online from January 8, 2027, at 7:00 PM EST to January 10, 2027, at 7:00 PM EST. It will be a jeopardy-style CTF with classic categories like web, pwn, crypto, rev, forensics, and misc. Join the event discord server: https://discord.gg/4m…",
+   "summary": "UofTCTF 2027 is the annual capture-the-flag competition organized by the UofTCTF team. This year’s event will take place online from January 8, 2027, at 7:00 PM EST to January 10, 2027, at 7:00 PM EST. It will be a jeopardy-style CTF with classic categories like web, pwn, crypto, rev, forensics, and misc. LLM assistance will not be allowed. Join the event d…",
    "tag": "CTF"
   },
   {
@@ -1686,6 +1678,35 @@
    "title": "AI 역사 콘텐츠 공모전",
    "host": "이오고대사연구소",
    "url": "https://linkareer.com/activity/365114",
+   "kind": "접수 마감",
+   "date": "2027-01-10T14:59:59Z",
+   "start": null,
+   "end": "2027-01-10T14:59:59Z",
+   "allDay": true,
+   "meta": [
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "원문 확인"
+    },
+    {
+     "label": "팀 구성",
+     "value": "원문 확인"
+    }
+   ],
+   "summary": "",
+   "tag": null
+  },
+  {
+   "id": "lk-373390",
+   "source": "링커리어",
+   "cat": "contest",
+   "title": "NEXT PRODUCT : 피지컬 AI 메이커톤",
+   "host": "makeitall",
+   "url": "https://linkareer.com/activity/373390",
    "kind": "접수 마감",
    "date": "2027-01-10T14:59:59Z",
    "start": null,
@@ -2309,6 +2330,47 @@
    ],
    "summary": "",
    "tag": null
+  },
+  {
+   "id": "ctf-3562",
+   "source": "CTFtime",
+   "cat": "ai",
+   "title": "KnightCTF 2027",
+   "host": "Knight Squad",
+   "url": "https://ctftime.org/event/3562/",
+   "kind": "대회일",
+   "date": "2027-01-20T15:00:00Z",
+   "start": "2027-01-20T15:00:00Z",
+   "end": "2027-01-21T15:00:00Z",
+   "allDay": false,
+   "meta": [
+    {
+     "label": "형식",
+     "value": "Jeopardy"
+    },
+    {
+     "label": "진행 방식",
+     "value": "온라인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "누구나"
+    },
+    {
+     "label": "진행 시간",
+     "value": "24시간"
+    },
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    },
+    {
+     "label": "CTFtime 가중치",
+     "value": "27.68"
+    }
+   ],
+   "summary": "KnightCTF 2027 is an international Jeopardy-style Capture The Flag (CTF) competition organized by Knight Squad from Bangladesh. The competition is designed for cybersecurity enthusiasts, students, professionals, and CTF players of all skill levels. Participants will face a variety of challenges across categories such as Web Exploitation, Cryptography, Rever…",
+   "tag": "CTF"
   },
   {
    "id": "lk-371394",
