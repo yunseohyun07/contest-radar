@@ -1,153 +1,50 @@
 {
- "updatedAt": "2026-12-25T01:05:59Z",
+ "updatedAt": "2026-12-25T16:24:06Z",
  "sources": {
   "Codeforces": {
    "ok": true,
    "count": 4,
-   "checkedAt": "2026-12-25T01:05:59Z",
-   "lastSuccess": "2026-12-25T01:05:59Z"
+   "checkedAt": "2026-12-25T16:24:06Z",
+   "lastSuccess": "2026-12-25T16:24:06Z"
   },
   "AtCoder": {
    "ok": true,
    "count": 10,
-   "checkedAt": "2026-12-25T01:05:59Z",
-   "lastSuccess": "2026-12-25T01:05:59Z"
+   "checkedAt": "2026-12-25T16:24:06Z",
+   "lastSuccess": "2026-12-25T16:24:06Z"
   },
   "LeetCode": {
    "ok": true,
    "count": 1,
-   "checkedAt": "2026-12-25T01:05:59Z",
-   "lastSuccess": "2026-12-25T01:05:59Z"
+   "checkedAt": "2026-12-25T16:24:06Z",
+   "lastSuccess": "2026-12-25T16:24:06Z"
   },
   "CTFtime": {
    "ok": true,
-   "count": 29,
-   "checkedAt": "2026-12-25T01:05:59Z",
-   "lastSuccess": "2026-12-25T01:05:59Z"
+   "count": 28,
+   "checkedAt": "2026-12-25T16:24:06Z",
+   "lastSuccess": "2026-12-25T16:24:06Z"
   },
   "링커리어": {
    "ok": true,
-   "count": 47,
-   "checkedAt": "2026-12-25T01:05:59Z",
-   "lastSuccess": "2026-12-25T01:05:59Z"
+   "count": 46,
+   "checkedAt": "2026-12-25T16:24:06Z",
+   "lastSuccess": "2026-12-25T16:24:06Z"
   },
   "콘테스트코리아": {
    "ok": true,
    "count": 8,
-   "checkedAt": "2026-12-25T01:05:59Z",
-   "lastSuccess": "2026-12-25T01:05:59Z"
+   "checkedAt": "2026-12-25T16:24:06Z",
+   "lastSuccess": "2026-12-25T16:24:06Z"
   },
   "연례 대회": {
    "ok": true,
    "count": 9,
-   "checkedAt": "2026-12-25T01:05:59Z",
-   "lastSuccess": "2026-12-25T01:05:59Z"
+   "checkedAt": "2026-12-25T16:24:06Z",
+   "lastSuccess": "2026-12-25T16:24:06Z"
   }
  },
  "contests": [
-  {
-   "id": "ctf-3540",
-   "source": "CTFtime",
-   "cat": "ai",
-   "title": "Operacion Carbon 2026",
-   "host": "elhackereticoAI",
-   "url": "https://ctftime.org/event/3540/",
-   "kind": "대회일",
-   "date": "2026-12-25T08:00:00Z",
-   "start": "2026-12-25T08:00:00Z",
-   "end": "2026-12-27T22:59:00Z",
-   "allDay": false,
-   "meta": [
-    {
-     "label": "형식",
-     "value": "Jeopardy"
-    },
-    {
-     "label": "진행 방식",
-     "value": "온라인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "개인 참가"
-    },
-    {
-     "label": "진행 시간",
-     "value": "62시간 59분"
-    },
-    {
-     "label": "상금",
-     "value": "1st AI LABS PRO 12 meses + libro de 0Xword 2nd AI LABS PRO 6 meses + libro de 0…"
-    }
-   ],
-   "summary": "60-hour online CTF where all twelve challenges are AI security: LLMs, agents and AI applications as part of the vulnerability chain. Open to players from Spain. Platform in English and Spanish.",
-   "tag": "CTF"
-  },
-  {
-   "id": "ctf-3554",
-   "source": "CTFtime",
-   "cat": "ai",
-   "title": "RE:UN10N CTF - Expedition Version",
-   "host": "RE:UN10N",
-   "url": "https://ctftime.org/event/3554/",
-   "kind": "대회일",
-   "date": "2026-12-25T13:00:00Z",
-   "start": "2026-12-25T13:00:00Z",
-   "end": "2026-12-26T13:00:00Z",
-   "allDay": false,
-   "meta": [
-    {
-     "label": "형식",
-     "value": "Hack quest"
-    },
-    {
-     "label": "진행 방식",
-     "value": "온라인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "Casual"
-    },
-    {
-     "label": "진행 시간",
-     "value": "24시간"
-    },
-    {
-     "label": "상금",
-     "value": "Local only (Malaysia) - Top 3 teams - HTB Vouchers by HTB KL - 10 Villages Only…"
-    }
-   ],
-   "summary": "CTF Expedition is an online Jeopardy-style CTF with a twist, introducing resource management and strategic decision-making into traditional CTF gameplay. Teams must manage their limited energy to unlock challenges, explore different paths and progress throughout the competition. The CTF covers various technical categories, including Web, Pwn, Reverse Engine…",
-   "tag": "CTF"
-  },
-  {
-   "id": "lk-370823",
-   "source": "링커리어",
-   "cat": "contest",
-   "title": "AiM 크리스마스 캐롤 '대놓고 AI' 작곡 공모전",
-   "host": "나인뮤직 아카데미",
-   "url": "https://linkareer.com/activity/370823",
-   "kind": "접수 마감",
-   "date": "2026-12-25T14:59:59Z",
-   "start": null,
-   "end": "2026-12-25T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null
-  },
   {
    "id": "ctf-3429",
    "source": "CTFtime",
@@ -2370,6 +2267,43 @@
     }
    ],
    "summary": "KnightCTF 2027 is an international Jeopardy-style Capture The Flag (CTF) competition organized by Knight Squad from Bangladesh. The competition is designed for cybersecurity enthusiasts, students, professionals, and CTF players of all skill levels. Participants will face a variety of challenges across categories such as Web Exploitation, Cryptography, Rever…",
+   "tag": "CTF"
+  },
+  {
+   "id": "ctf-3496",
+   "source": "CTFtime",
+   "cat": "ai",
+   "title": "LNMHACKS CTF 2027",
+   "host": "d$Und34d0g$",
+   "url": "https://ctftime.org/event/3496/",
+   "kind": "대회일",
+   "date": "2027-01-22T00:00:00Z",
+   "start": "2027-01-22T00:00:00Z",
+   "end": "2027-01-24T00:00:00Z",
+   "allDay": false,
+   "meta": [
+    {
+     "label": "형식",
+     "value": "Jeopardy"
+    },
+    {
+     "label": "진행 방식",
+     "value": "온라인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "누구나"
+    },
+    {
+     "label": "진행 시간",
+     "value": "2일"
+    },
+    {
+     "label": "상금",
+     "value": "CRTP / CAPT certifications"
+    }
+   ],
+   "summary": "LNMHacks CTF is a Capture The Flag cybersecurity competition organized as part of LNMHacks, bringing together cybersecurity enthusiasts, ethical hackers, and aspiring security researchers to test their skills through hands-on challenges. The competition will feature challenges across multiple domains, including Web Exploitation, Binary Exploitation (Pwn), R…",
    "tag": "CTF"
   },
   {
