@@ -1,47 +1,47 @@
 {
- "updatedAt": "2026-12-24T16:15:38Z",
+ "updatedAt": "2026-12-25T01:05:59Z",
  "sources": {
   "Codeforces": {
    "ok": true,
    "count": 4,
-   "checkedAt": "2026-12-24T16:15:38Z",
-   "lastSuccess": "2026-12-24T16:15:38Z"
+   "checkedAt": "2026-12-25T01:05:59Z",
+   "lastSuccess": "2026-12-25T01:05:59Z"
   },
   "AtCoder": {
    "ok": true,
    "count": 10,
-   "checkedAt": "2026-12-24T16:15:38Z",
-   "lastSuccess": "2026-12-24T16:15:38Z"
+   "checkedAt": "2026-12-25T01:05:59Z",
+   "lastSuccess": "2026-12-25T01:05:59Z"
   },
   "LeetCode": {
    "ok": true,
    "count": 1,
-   "checkedAt": "2026-12-24T16:15:38Z",
-   "lastSuccess": "2026-12-24T16:15:38Z"
+   "checkedAt": "2026-12-25T01:05:59Z",
+   "lastSuccess": "2026-12-25T01:05:59Z"
   },
   "CTFtime": {
    "ok": true,
    "count": 29,
-   "checkedAt": "2026-12-24T16:15:38Z",
-   "lastSuccess": "2026-12-24T16:15:38Z"
+   "checkedAt": "2026-12-25T01:05:59Z",
+   "lastSuccess": "2026-12-25T01:05:59Z"
   },
   "링커리어": {
    "ok": true,
    "count": 47,
-   "checkedAt": "2026-12-24T16:15:38Z",
-   "lastSuccess": "2026-12-24T16:15:38Z"
+   "checkedAt": "2026-12-25T01:05:59Z",
+   "lastSuccess": "2026-12-25T01:05:59Z"
   },
   "콘테스트코리아": {
    "ok": true,
    "count": 8,
-   "checkedAt": "2026-12-24T16:15:38Z",
-   "lastSuccess": "2026-12-24T16:15:38Z"
+   "checkedAt": "2026-12-25T01:05:59Z",
+   "lastSuccess": "2026-12-25T01:05:59Z"
   },
   "연례 대회": {
    "ok": true,
    "count": 9,
-   "checkedAt": "2026-12-24T16:15:38Z",
-   "lastSuccess": "2026-12-24T16:15:38Z"
+   "checkedAt": "2026-12-25T01:05:59Z",
+   "lastSuccess": "2026-12-25T01:05:59Z"
   }
  },
  "contests": [
@@ -152,7 +152,7 @@
    "id": "ctf-3429",
    "source": "CTFtime",
    "cat": "ai",
-   "title": "idktheCTF 2026",
+   "title": "idktheCTF 2026 [$40,000 in prizes!]",
    "host": "idktheflag",
    "url": "https://ctftime.org/event/3429/",
    "kind": "대회일",
@@ -522,7 +522,7 @@
    "id": "ctf-3511",
    "source": "CTFtime",
    "cat": "ai",
-   "title": "THE FINAL EXPLOIT CTF 2026- QUALIFIERS",
+   "title": "THE FINAL EXPLOIT CTF 2026- QUALIFIERS $5M in prizes",
    "host": "OxV01D",
    "url": "https://ctftime.org/event/3511/",
    "kind": "대회일",
