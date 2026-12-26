@@ -1,224 +1,50 @@
 {
- "updatedAt": "2026-12-26T00:56:07Z",
+ "updatedAt": "2026-12-26T15:36:33Z",
  "sources": {
   "Codeforces": {
    "ok": true,
-   "count": 4,
-   "checkedAt": "2026-12-26T00:56:07Z",
-   "lastSuccess": "2026-12-26T00:56:07Z"
+   "count": 3,
+   "checkedAt": "2026-12-26T15:36:33Z",
+   "lastSuccess": "2026-12-26T15:36:33Z"
   },
   "AtCoder": {
    "ok": true,
-   "count": 10,
-   "checkedAt": "2026-12-26T00:56:07Z",
-   "lastSuccess": "2026-12-26T00:56:07Z"
+   "count": 8,
+   "checkedAt": "2026-12-26T15:36:33Z",
+   "lastSuccess": "2026-12-26T15:36:33Z"
   },
   "LeetCode": {
    "ok": true,
-   "count": 1,
-   "checkedAt": "2026-12-26T00:56:07Z",
-   "lastSuccess": "2026-12-26T00:56:07Z"
+   "count": 2,
+   "checkedAt": "2026-12-26T15:36:33Z",
+   "lastSuccess": "2026-12-26T15:36:33Z"
   },
   "CTFtime": {
    "ok": true,
-   "count": 29,
-   "checkedAt": "2026-12-26T00:56:07Z",
-   "lastSuccess": "2026-12-26T00:56:07Z"
+   "count": 27,
+   "checkedAt": "2026-12-26T15:36:33Z",
+   "lastSuccess": "2026-12-26T15:36:33Z"
   },
   "링커리어": {
    "ok": true,
    "count": 46,
-   "checkedAt": "2026-12-26T00:56:07Z",
-   "lastSuccess": "2026-12-26T00:56:07Z"
+   "checkedAt": "2026-12-26T15:36:33Z",
+   "lastSuccess": "2026-12-26T15:36:33Z"
   },
   "콘테스트코리아": {
    "ok": true,
    "count": 8,
-   "checkedAt": "2026-12-26T00:56:07Z",
-   "lastSuccess": "2026-12-26T00:56:07Z"
+   "checkedAt": "2026-12-26T15:36:33Z",
+   "lastSuccess": "2026-12-26T15:36:33Z"
   },
   "연례 대회": {
    "ok": true,
    "count": 9,
-   "checkedAt": "2026-12-26T00:56:07Z",
-   "lastSuccess": "2026-12-26T00:56:07Z"
+   "checkedAt": "2026-12-26T15:36:33Z",
+   "lastSuccess": "2026-12-26T15:36:33Z"
   }
  },
  "contests": [
-  {
-   "id": "ctf-3429",
-   "source": "CTFtime",
-   "cat": "ai",
-   "title": "idktheCTF 2026 [$40,000 in prizes!]",
-   "host": "idktheflag",
-   "url": "https://ctftime.org/event/3429/",
-   "kind": "대회일",
-   "date": "2026-12-26T01:00:00Z",
-   "start": "2026-12-26T01:00:00Z",
-   "end": "2026-12-28T04:59:59Z",
-   "allDay": false,
-   "meta": [
-    {
-     "label": "형식",
-     "value": "Jeopardy"
-    },
-    {
-     "label": "진행 방식",
-     "value": "온라인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "누구나"
-    },
-    {
-     "label": "진행 시간",
-     "value": "51시간 59분"
-    },
-    {
-     "label": "상금",
-     "value": "OVER $39,800 IN ESTIMATED EQUIVALENT PRIZE VALUE! 1st Place: * 5× .xyz domains…"
-    }
-   ],
-   "summary": "Having had an EPIC run in 2026, idktheflag is proud to present our first CTF to wrap up the year! idktheCTF 2026 is an international, online Jeopardy-style cybersecurity competition open to participants of all skill levels, with no team size limit. OVER $39,800 IN ESTIMATED PRIZE VALUE! Compete across a variety of cybersecurity categories, including: * Bina…",
-   "tag": "CTF"
-  },
-  {
-   "id": "ctf-3548",
-   "source": "CTFtime",
-   "cat": "ai",
-   "title": "BYPASS CTF 2026–27 Qualifiers",
-   "host": "ISDF AIT",
-   "url": "https://ctftime.org/event/3548/",
-   "kind": "대회일",
-   "date": "2026-12-26T05:00:00Z",
-   "start": "2026-12-26T05:00:00Z",
-   "end": "2026-12-27T17:00:00Z",
-   "allDay": false,
-   "meta": [
-    {
-     "label": "형식",
-     "value": "Jeopardy"
-    },
-    {
-     "label": "진행 방식",
-     "value": "온라인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "누구나"
-    },
-    {
-     "label": "진행 시간",
-     "value": "36시간"
-    },
-    {
-     "label": "상금",
-     "value": "Total prizes worth INR 250,000 (event-wide). Grand finale: 1st INR 40,000; 2nd…"
-    }
-   ],
-   "summary": "BYPASS CTF 2026–27 is a cybersecurity Capture the Flag competition hosted by Army Institute of Technology (AIT), Pune, India. Round 1: Online qualifier — 36 hours, 26–27 December 2026. Worldwide online participation for solo competitors or teams of up to two. Jeopardy-style categories include web security, cryptography, digital forensics, steganography, rev…",
-   "tag": "CTF"
-  },
-  {
-   "id": "atc-ahc076",
-   "source": "AtCoder",
-   "cat": "algo",
-   "title": "AtCoder Heuristic Contest 076",
-   "host": "AtCoder",
-   "url": "https://atcoder.jp/contests/ahc076",
-   "kind": "대회일",
-   "date": "2026-12-26T06:00:00Z",
-   "start": "2026-12-26T06:00:00Z",
-   "end": "2026-12-26T10:00:00Z",
-   "allDay": false,
-   "meta": [
-    {
-     "label": "진행 시간",
-     "value": "4시간"
-    },
-    {
-     "label": "진행 방식",
-     "value": "온라인"
-    },
-    {
-     "label": "레이팅 범위",
-     "value": "All"
-    },
-    {
-     "label": "팀 구성",
-     "value": "개인"
-    },
-    {
-     "label": "종류",
-     "value": "휴리스틱(최적화)"
-    }
-   ],
-   "summary": ""
-  },
-  {
-   "id": "atc-abc490",
-   "source": "AtCoder",
-   "cat": "algo",
-   "title": "AtCoder Goods Programming Contest (AtCoder Beginner Contest 490)",
-   "host": "AtCoder",
-   "url": "https://atcoder.jp/contests/abc490",
-   "kind": "대회일",
-   "date": "2026-12-26T12:00:00Z",
-   "start": "2026-12-26T12:00:00Z",
-   "end": "2026-12-26T13:40:00Z",
-   "allDay": false,
-   "meta": [
-    {
-     "label": "진행 시간",
-     "value": "1시간 40분"
-    },
-    {
-     "label": "진행 방식",
-     "value": "온라인"
-    },
-    {
-     "label": "레이팅 범위",
-     "value": "- 1999"
-    },
-    {
-     "label": "팀 구성",
-     "value": "개인"
-    }
-   ],
-   "summary": ""
-  },
-  {
-   "id": "cf-2300",
-   "source": "Codeforces",
-   "cat": "algo",
-   "title": "Codeforces Round 1144 (Div. 2)",
-   "host": "Codeforces",
-   "url": "https://codeforces.com/contests/2300",
-   "kind": "대회일",
-   "date": "2026-12-26T14:35:00Z",
-   "start": "2026-12-26T14:35:00Z",
-   "end": "2026-12-26T16:35:00Z",
-   "allDay": false,
-   "meta": [
-    {
-     "label": "진행 시간",
-     "value": "2시간"
-    },
-    {
-     "label": "진행 방식",
-     "value": "온라인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "누구나 (Div. 2)"
-    },
-    {
-     "label": "팀 구성",
-     "value": "개인"
-    }
-   ],
-   "summary": ""
-  },
   {
    "id": "lc-weekly-contest-534",
    "source": "LeetCode",
@@ -856,6 +682,38 @@
     {
      "label": "레이팅 범위",
      "value": "- 1999"
+    },
+    {
+     "label": "팀 구성",
+     "value": "개인"
+    }
+   ],
+   "summary": ""
+  },
+  {
+   "id": "lc-biweekly-contest-199",
+   "source": "LeetCode",
+   "cat": "algo",
+   "title": "LeetCode Biweekly Contest 199",
+   "host": "LeetCode",
+   "url": "https://leetcode.com/contest/biweekly-contest-199",
+   "kind": "대회일",
+   "date": "2027-01-02T14:30:00Z",
+   "start": "2027-01-02T14:30:00Z",
+   "end": "2027-01-02T16:00:00Z",
+   "allDay": false,
+   "meta": [
+    {
+     "label": "진행 시간",
+     "value": "1시간 30분"
+    },
+    {
+     "label": "진행 방식",
+     "value": "온라인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "누구나"
     },
     {
      "label": "팀 구성",
