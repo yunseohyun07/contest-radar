@@ -1,47 +1,47 @@
 {
- "updatedAt": "2026-12-25T16:24:06Z",
+ "updatedAt": "2026-12-26T00:56:07Z",
  "sources": {
   "Codeforces": {
    "ok": true,
    "count": 4,
-   "checkedAt": "2026-12-25T16:24:06Z",
-   "lastSuccess": "2026-12-25T16:24:06Z"
+   "checkedAt": "2026-12-26T00:56:07Z",
+   "lastSuccess": "2026-12-26T00:56:07Z"
   },
   "AtCoder": {
    "ok": true,
    "count": 10,
-   "checkedAt": "2026-12-25T16:24:06Z",
-   "lastSuccess": "2026-12-25T16:24:06Z"
+   "checkedAt": "2026-12-26T00:56:07Z",
+   "lastSuccess": "2026-12-26T00:56:07Z"
   },
   "LeetCode": {
    "ok": true,
    "count": 1,
-   "checkedAt": "2026-12-25T16:24:06Z",
-   "lastSuccess": "2026-12-25T16:24:06Z"
+   "checkedAt": "2026-12-26T00:56:07Z",
+   "lastSuccess": "2026-12-26T00:56:07Z"
   },
   "CTFtime": {
    "ok": true,
-   "count": 28,
-   "checkedAt": "2026-12-25T16:24:06Z",
-   "lastSuccess": "2026-12-25T16:24:06Z"
+   "count": 29,
+   "checkedAt": "2026-12-26T00:56:07Z",
+   "lastSuccess": "2026-12-26T00:56:07Z"
   },
   "링커리어": {
    "ok": true,
    "count": 46,
-   "checkedAt": "2026-12-25T16:24:06Z",
-   "lastSuccess": "2026-12-25T16:24:06Z"
+   "checkedAt": "2026-12-26T00:56:07Z",
+   "lastSuccess": "2026-12-26T00:56:07Z"
   },
   "콘테스트코리아": {
    "ok": true,
    "count": 8,
-   "checkedAt": "2026-12-25T16:24:06Z",
-   "lastSuccess": "2026-12-25T16:24:06Z"
+   "checkedAt": "2026-12-26T00:56:07Z",
+   "lastSuccess": "2026-12-26T00:56:07Z"
   },
   "연례 대회": {
    "ok": true,
    "count": 9,
-   "checkedAt": "2026-12-25T16:24:06Z",
-   "lastSuccess": "2026-12-25T16:24:06Z"
+   "checkedAt": "2026-12-26T00:56:07Z",
+   "lastSuccess": "2026-12-26T00:56:07Z"
   }
  },
  "contests": [
@@ -2753,6 +2753,43 @@
    ],
    "summary": "",
    "tag": null
+  },
+  {
+   "id": "ctf-3563",
+   "source": "CTFtime",
+   "cat": "ai",
+   "title": "HackYCTF 2027",
+   "host": "hackyc",
+   "url": "https://ctftime.org/event/3563/",
+   "kind": "대회일",
+   "date": "2027-02-20T01:00:00Z",
+   "start": "2027-02-20T01:00:00Z",
+   "end": "2027-02-21T01:00:00Z",
+   "allDay": false,
+   "meta": [
+    {
+     "label": "형식",
+     "value": "Jeopardy"
+    },
+    {
+     "label": "진행 방식",
+     "value": "온라인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "개인 참가"
+    },
+    {
+     "label": "진행 시간",
+     "value": "24시간"
+    },
+    {
+     "label": "상금",
+     "value": "Due to this is our first year running the event, there will be no prizes. Certi…"
+    }
+   ],
+   "summary": "HackYCTF is not a beginner friendly CTF. It is designed for experienced & skilled players to enhance their skills. As so, AI/LLMs of any kind is banned with our own anti-cheat measures, and any decision (e.g. bans) from the organiser is final. There are a few easy challenges to get you started, but most of the board is medium, hard and insane challenges. Di…",
+   "tag": "CTF"
   },
   {
    "id": "ctf-3515",
