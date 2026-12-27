@@ -1,172 +1,50 @@
 {
- "updatedAt": "2026-12-27T00:23:49Z",
+ "updatedAt": "2026-12-27T15:58:40Z",
  "sources": {
   "Codeforces": {
    "ok": true,
    "count": 3,
-   "checkedAt": "2026-12-27T00:23:49Z",
-   "lastSuccess": "2026-12-27T00:23:49Z"
+   "checkedAt": "2026-12-27T15:58:40Z",
+   "lastSuccess": "2026-12-27T15:58:40Z"
   },
   "AtCoder": {
    "ok": true,
    "count": 8,
-   "checkedAt": "2026-12-27T00:23:49Z",
-   "lastSuccess": "2026-12-27T00:23:49Z"
+   "checkedAt": "2026-12-27T15:58:40Z",
+   "lastSuccess": "2026-12-27T15:58:40Z"
   },
   "LeetCode": {
    "ok": true,
    "count": 2,
-   "checkedAt": "2026-12-27T00:23:49Z",
-   "lastSuccess": "2026-12-27T00:23:49Z"
+   "checkedAt": "2026-12-27T15:58:40Z",
+   "lastSuccess": "2026-12-27T15:58:40Z"
   },
   "CTFtime": {
    "ok": true,
    "count": 27,
-   "checkedAt": "2026-12-27T00:23:49Z",
-   "lastSuccess": "2026-12-27T00:23:49Z"
+   "checkedAt": "2026-12-27T15:58:40Z",
+   "lastSuccess": "2026-12-27T15:58:40Z"
   },
   "링커리어": {
    "ok": true,
-   "count": 46,
-   "checkedAt": "2026-12-27T00:23:49Z",
-   "lastSuccess": "2026-12-27T00:23:49Z"
+   "count": 44,
+   "checkedAt": "2026-12-27T15:58:40Z",
+   "lastSuccess": "2026-12-27T15:58:40Z"
   },
   "콘테스트코리아": {
    "ok": true,
    "count": 8,
-   "checkedAt": "2026-12-27T00:23:49Z",
-   "lastSuccess": "2026-12-27T00:23:49Z"
+   "checkedAt": "2026-12-27T15:58:40Z",
+   "lastSuccess": "2026-12-27T15:58:40Z"
   },
   "연례 대회": {
    "ok": true,
    "count": 9,
-   "checkedAt": "2026-12-27T00:23:49Z",
-   "lastSuccess": "2026-12-27T00:23:49Z"
+   "checkedAt": "2026-12-27T15:58:40Z",
+   "lastSuccess": "2026-12-27T15:58:40Z"
   }
  },
  "contests": [
-  {
-   "id": "lc-weekly-contest-534",
-   "source": "LeetCode",
-   "cat": "algo",
-   "title": "LeetCode Weekly Contest 534",
-   "host": "LeetCode",
-   "url": "https://leetcode.com/contest/weekly-contest-534",
-   "kind": "대회일",
-   "date": "2026-12-27T02:30:00Z",
-   "start": "2026-12-27T02:30:00Z",
-   "end": "2026-12-27T04:00:00Z",
-   "allDay": false,
-   "meta": [
-    {
-     "label": "진행 시간",
-     "value": "1시간 30분"
-    },
-    {
-     "label": "진행 방식",
-     "value": "온라인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "누구나"
-    },
-    {
-     "label": "팀 구성",
-     "value": "개인"
-    }
-   ],
-   "summary": ""
-  },
-  {
-   "id": "atc-agc081",
-   "source": "AtCoder",
-   "cat": "algo",
-   "title": "AtCoder Grand Contest 081",
-   "host": "AtCoder",
-   "url": "https://atcoder.jp/contests/agc081",
-   "kind": "대회일",
-   "date": "2026-12-27T12:00:00Z",
-   "start": "2026-12-27T12:00:00Z",
-   "end": "2026-12-27T15:00:00Z",
-   "allDay": false,
-   "meta": [
-    {
-     "label": "진행 시간",
-     "value": "3시간"
-    },
-    {
-     "label": "진행 방식",
-     "value": "온라인"
-    },
-    {
-     "label": "레이팅 범위",
-     "value": "2400 -"
-    },
-    {
-     "label": "팀 구성",
-     "value": "개인"
-    }
-   ],
-   "summary": ""
-  },
-  {
-   "id": "lk-370690",
-   "source": "링커리어",
-   "cat": "hack",
-   "title": "BAGELJAM : CAMPUS — 서울대학교 AI 게임잼",
-   "host": "베이글코드",
-   "url": "https://linkareer.com/activity/370690",
-   "kind": "접수 마감",
-   "date": "2026-12-27T14:59:59Z",
-   "start": null,
-   "end": "2026-12-27T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null
-  },
-  {
-   "id": "lk-373223",
-   "source": "링커리어",
-   "cat": "contest",
-   "title": "[또봉이통닭] AI 굿즈 인스타그램 공모전",
-   "host": "(주)애드플래닛커뮤니케이션",
-   "url": "https://linkareer.com/activity/373223",
-   "kind": "접수 마감",
-   "date": "2026-12-27T14:59:59Z",
-   "start": null,
-   "end": "2026-12-27T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null
-  },
   {
    "id": "ctf-3516",
    "source": "CTFtime",
@@ -864,6 +742,38 @@
    "tag": "CTF"
   },
   {
+   "id": "lc-weekly-contest-535",
+   "source": "LeetCode",
+   "cat": "algo",
+   "title": "LeetCode Weekly Contest 535",
+   "host": "LeetCode",
+   "url": "https://leetcode.com/contest/weekly-contest-535",
+   "kind": "대회일",
+   "date": "2027-01-03T02:30:00Z",
+   "start": "2027-01-03T02:30:00Z",
+   "end": "2027-01-03T04:00:00Z",
+   "allDay": false,
+   "meta": [
+    {
+     "label": "진행 시간",
+     "value": "1시간 30분"
+    },
+    {
+     "label": "진행 방식",
+     "value": "온라인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "누구나"
+    },
+    {
+     "label": "팀 구성",
+     "value": "개인"
+    }
+   ],
+   "summary": ""
+  },
+  {
    "id": "ck-202612220042",
    "source": "콘테스트코리아",
    "cat": "hack",
@@ -1291,6 +1201,42 @@
    ],
    "summary": "UofTCTF 2027 is the annual capture-the-flag competition organized by the UofTCTF team. This year’s event will take place online from January 8, 2027, at 7:00 PM EST to January 10, 2027, at 7:00 PM EST. It will be a jeopardy-style CTF with classic categories like web, pwn, crypto, rev, forensics, and misc. LLM assistance will not be allowed. Join the event d…",
    "tag": "CTF"
+  },
+  {
+   "id": "atc-ahc077",
+   "source": "AtCoder",
+   "cat": "algo",
+   "title": "AtCoder Heuristic Contest 077",
+   "host": "AtCoder",
+   "url": "https://atcoder.jp/contests/ahc077",
+   "kind": "대회일",
+   "date": "2027-01-09T06:00:00Z",
+   "start": "2027-01-09T06:00:00Z",
+   "end": "2027-01-09T10:00:00Z",
+   "allDay": false,
+   "meta": [
+    {
+     "label": "진행 시간",
+     "value": "4시간"
+    },
+    {
+     "label": "진행 방식",
+     "value": "온라인"
+    },
+    {
+     "label": "레이팅 범위",
+     "value": "All"
+    },
+    {
+     "label": "팀 구성",
+     "value": "개인"
+    },
+    {
+     "label": "종류",
+     "value": "휴리스틱(최적화)"
+    }
+   ],
+   "summary": ""
   },
   {
    "id": "ctf-3549",
@@ -1956,7 +1902,7 @@
      "value": "1st Place - 1x $250 TrainSec course voucher - 1x CyberDefenders Pro subscriptio…"
     }
    ],
-   "summary": "Entropy CTF is a Jeopardy-style, team-based Capture The Flag competition organized by Rare Byte Hub. It features challenges in web exploitation, cryptography, reverse engineering, forensics, miscellaneous and more, with difficulty levels ranging from beginner-friendly to advanced, so players of every skill level can take part. CTF Sponsors: - CyberDefenders…",
+   "summary": "Entropy CTF is a Jeopardy-style, team-based Capture The Flag competition organized by Rare Byte Hub. It features challenges in web exploitation, cryptography, reverse engineering, forensics, miscellaneous and more, with difficulty levels ranging from beginner-friendly to advanced, so players of every skill level can take part. ━━━ CTF SPONSORS ━━━ » CyberDe…",
    "tag": "CTF"
   },
   {
