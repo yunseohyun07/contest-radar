@@ -1,47 +1,47 @@
 {
- "updatedAt": "2026-12-26T15:36:33Z",
+ "updatedAt": "2026-12-27T00:23:49Z",
  "sources": {
   "Codeforces": {
    "ok": true,
    "count": 3,
-   "checkedAt": "2026-12-26T15:36:33Z",
-   "lastSuccess": "2026-12-26T15:36:33Z"
+   "checkedAt": "2026-12-27T00:23:49Z",
+   "lastSuccess": "2026-12-27T00:23:49Z"
   },
   "AtCoder": {
    "ok": true,
    "count": 8,
-   "checkedAt": "2026-12-26T15:36:33Z",
-   "lastSuccess": "2026-12-26T15:36:33Z"
+   "checkedAt": "2026-12-27T00:23:49Z",
+   "lastSuccess": "2026-12-27T00:23:49Z"
   },
   "LeetCode": {
    "ok": true,
    "count": 2,
-   "checkedAt": "2026-12-26T15:36:33Z",
-   "lastSuccess": "2026-12-26T15:36:33Z"
+   "checkedAt": "2026-12-27T00:23:49Z",
+   "lastSuccess": "2026-12-27T00:23:49Z"
   },
   "CTFtime": {
    "ok": true,
    "count": 27,
-   "checkedAt": "2026-12-26T15:36:33Z",
-   "lastSuccess": "2026-12-26T15:36:33Z"
+   "checkedAt": "2026-12-27T00:23:49Z",
+   "lastSuccess": "2026-12-27T00:23:49Z"
   },
   "링커리어": {
    "ok": true,
    "count": 46,
-   "checkedAt": "2026-12-26T15:36:33Z",
-   "lastSuccess": "2026-12-26T15:36:33Z"
+   "checkedAt": "2026-12-27T00:23:49Z",
+   "lastSuccess": "2026-12-27T00:23:49Z"
   },
   "콘테스트코리아": {
    "ok": true,
    "count": 8,
-   "checkedAt": "2026-12-26T15:36:33Z",
-   "lastSuccess": "2026-12-26T15:36:33Z"
+   "checkedAt": "2026-12-27T00:23:49Z",
+   "lastSuccess": "2026-12-27T00:23:49Z"
   },
   "연례 대회": {
    "ok": true,
    "count": 9,
-   "checkedAt": "2026-12-26T15:36:33Z",
-   "lastSuccess": "2026-12-26T15:36:33Z"
+   "checkedAt": "2026-12-27T00:23:49Z",
+   "lastSuccess": "2026-12-27T00:23:49Z"
   }
  },
  "contests": [
@@ -1953,10 +1953,10 @@
     },
     {
      "label": "상금",
-     "value": "원문 확인"
+     "value": "1st Place - 1x $250 TrainSec course voucher - 1x CyberDefenders Pro subscriptio…"
     }
    ],
-   "summary": "Entropy CTF is a Jeopardy-style, team-based Capture The Flag competition organized by Rare Byte Hub. It features challenges in web exploitation, cryptography, reverse engineering, forensics, miscellaneous and more, with difficulty levels ranging from beginner-friendly to advanced, so players of every skill level can take part.",
+   "summary": "Entropy CTF is a Jeopardy-style, team-based Capture The Flag competition organized by Rare Byte Hub. It features challenges in web exploitation, cryptography, reverse engineering, forensics, miscellaneous and more, with difficulty levels ranging from beginner-friendly to advanced, so players of every skill level can take part. CTF Sponsors: - CyberDefenders…",
    "tag": "CTF"
   },
   {
