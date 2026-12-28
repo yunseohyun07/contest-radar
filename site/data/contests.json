@@ -1,87 +1,50 @@
 {
- "updatedAt": "2026-12-28T00:38:40Z",
+ "updatedAt": "2026-12-28T19:54:59Z",
  "sources": {
   "Codeforces": {
    "ok": true,
    "count": 3,
-   "checkedAt": "2026-12-28T00:38:40Z",
-   "lastSuccess": "2026-12-28T00:38:40Z"
+   "checkedAt": "2026-12-28T19:54:59Z",
+   "lastSuccess": "2026-12-28T19:54:59Z"
   },
   "AtCoder": {
    "ok": true,
    "count": 8,
-   "checkedAt": "2026-12-28T00:38:40Z",
-   "lastSuccess": "2026-12-28T00:38:40Z"
+   "checkedAt": "2026-12-28T19:54:59Z",
+   "lastSuccess": "2026-12-28T19:54:59Z"
   },
   "LeetCode": {
    "ok": true,
    "count": 2,
-   "checkedAt": "2026-12-28T00:38:40Z",
-   "lastSuccess": "2026-12-28T00:38:40Z"
+   "checkedAt": "2026-12-28T19:54:59Z",
+   "lastSuccess": "2026-12-28T19:54:59Z"
   },
   "CTFtime": {
    "ok": true,
    "count": 26,
-   "checkedAt": "2026-12-28T00:38:40Z",
-   "lastSuccess": "2026-12-28T00:38:40Z"
+   "checkedAt": "2026-12-28T19:54:59Z",
+   "lastSuccess": "2026-12-28T19:54:59Z"
   },
   "링커리어": {
    "ok": true,
-   "count": 44,
-   "checkedAt": "2026-12-28T00:38:40Z",
-   "lastSuccess": "2026-12-28T00:38:40Z"
+   "count": 53,
+   "checkedAt": "2026-12-28T19:54:59Z",
+   "lastSuccess": "2026-12-28T19:54:59Z"
   },
   "콘테스트코리아": {
    "ok": true,
    "count": 10,
-   "checkedAt": "2026-12-28T00:38:40Z",
-   "lastSuccess": "2026-12-28T00:38:40Z"
+   "checkedAt": "2026-12-28T19:54:59Z",
+   "lastSuccess": "2026-12-28T19:54:59Z"
   },
   "연례 대회": {
    "ok": true,
    "count": 9,
-   "checkedAt": "2026-12-28T00:38:40Z",
-   "lastSuccess": "2026-12-28T00:38:40Z"
+   "checkedAt": "2026-12-28T19:54:59Z",
+   "lastSuccess": "2026-12-28T19:54:59Z"
   }
  },
  "contests": [
-  {
-   "id": "ctf-3547",
-   "source": "CTFtime",
-   "cat": "ai",
-   "title": "AutoReply CTF 2026",
-   "host": "Auto Reply",
-   "url": "https://ctftime.org/event/3547/",
-   "kind": "대회일",
-   "date": "2026-12-28T09:00:00Z",
-   "start": "2026-12-28T09:00:00Z",
-   "end": "2026-12-29T09:00:00Z",
-   "allDay": false,
-   "meta": [
-    {
-     "label": "형식",
-     "value": "Jeopardy"
-    },
-    {
-     "label": "진행 방식",
-     "value": "온라인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "개인 참가"
-    },
-    {
-     "label": "진행 시간",
-     "value": "24시간"
-    },
-    {
-     "label": "상금",
-     "value": "**? 1st Place** - Vulners Professional License — 12 Months - HackerDNA.com Pro…"
-    }
-   ],
-   "summary": "# AutoReply CTF 2026 AutoReply CTF is a 24 - hour Jeopardy-style cybersecurity competition designed to challenge participants' technical skills, creativity, and problem-solving abilities through a variety of engaging challenges. **Challenge Categories:** - Web Exploitation - Digital Forensics (DFIR) - Reverse Engineering - Binary Exploitation (Pwn) - Crypto…",
-   "tag": "CTF"
-  },
   {
    "id": "ctf-3511",
    "source": "CTFtime",
@@ -334,6 +297,35 @@
    "tag": "AI"
   },
   {
+   "id": "lk-374092",
+   "source": "링커리어",
+   "cat": "contest",
+   "title": "AI로 여는 새로운 건축의 상상",
+   "host": "한국여성건축가협회",
+   "url": "https://linkareer.com/activity/374092",
+   "kind": "접수 마감",
+   "date": "2026-12-31T14:59:59Z",
+   "start": null,
+   "end": "2026-12-31T14:59:59Z",
+   "allDay": true,
+   "meta": [
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "원문 확인"
+    },
+    {
+     "label": "팀 구성",
+     "value": "원문 확인"
+    }
+   ],
+   "summary": "",
+   "tag": null
+  },
+  {
    "id": "lk-363354",
    "source": "링커리어",
    "cat": "contest",
@@ -390,6 +382,35 @@
    ],
    "summary": "",
    "tag": "AI"
+  },
+  {
+   "id": "lk-373896",
+   "source": "링커리어",
+   "cat": "contest",
+   "title": "[국립경국대학교] 2027 AI 활용 융합인문 연구캠프 참가자 모집",
+   "host": "국립경국대학교",
+   "url": "https://linkareer.com/activity/373896",
+   "kind": "접수 마감",
+   "date": "2026-12-31T14:59:59Z",
+   "start": null,
+   "end": "2026-12-31T14:59:59Z",
+   "allDay": true,
+   "meta": [
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "원문 확인"
+    },
+    {
+     "label": "팀 구성",
+     "value": "원문 확인"
+    }
+   ],
+   "summary": "",
+   "tag": null
   },
   {
    "id": "lk-373174",
@@ -835,6 +856,35 @@
      "end": "2027-01-29T14:59:59Z"
     }
    ]
+  },
+  {
+   "id": "lk-373954",
+   "source": "링커리어",
+   "cat": "ai",
+   "title": "[모집] 2026 AI X Solution 로컬창업 IR경진대회 참가팀 모집",
+   "host": "국립공주대학교 앵커사업단",
+   "url": "https://linkareer.com/activity/373954",
+   "kind": "접수 마감",
+   "date": "2027-01-04T14:59:59Z",
+   "start": null,
+   "end": "2027-01-04T14:59:59Z",
+   "allDay": true,
+   "meta": [
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "원문 확인"
+    },
+    {
+     "label": "팀 구성",
+     "value": "원문 확인"
+    }
+   ],
+   "summary": "",
+   "tag": "AI"
   },
   {
    "id": "cf-2306",
@@ -2259,6 +2309,64 @@
    "summary": ""
   },
   {
+   "id": "lk-373580",
+   "source": "링커리어",
+   "cat": "contest",
+   "title": "[감성사운드] AI 작곡 콘테스트 (1등 200만 원+음원 발매)",
+   "host": "감성사운드",
+   "url": "https://linkareer.com/activity/373580",
+   "kind": "접수 마감",
+   "date": "2027-01-24T14:59:59Z",
+   "start": null,
+   "end": "2027-01-24T14:59:59Z",
+   "allDay": true,
+   "meta": [
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "원문 확인"
+    },
+    {
+     "label": "팀 구성",
+     "value": "원문 확인"
+    }
+   ],
+   "summary": "",
+   "tag": null
+  },
+  {
+   "id": "lk-373868",
+   "source": "링커리어",
+   "cat": "contest",
+   "title": "감성사운드 AI 작곡 콘테스트 (1등 200만 원+음원 발매)",
+   "host": "감성사운드",
+   "url": "https://linkareer.com/activity/373868",
+   "kind": "접수 마감",
+   "date": "2027-01-24T14:59:59Z",
+   "start": null,
+   "end": "2027-01-24T14:59:59Z",
+   "allDay": true,
+   "meta": [
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "원문 확인"
+    },
+    {
+     "label": "팀 구성",
+     "value": "원문 확인"
+    }
+   ],
+   "summary": "",
+   "tag": null
+  },
+  {
    "id": "lk-369701",
    "source": "링커리어",
    "cat": "contest",
@@ -2323,6 +2431,35 @@
    ],
    "summary": "Rawstrix CTF 2027, Republic Day Edition. A free, international, 24-hour online Jeopardy CTF organised by Rawstrix (RAWSTRIX PRIVATE LIMITED), Ahmedabad, India. Solo or teams of up to 4, open to players from every country. Categories: web, pwn, crypto, reverse, forensics, OSINT, misc, stego, network, mobile, cloud, IoT, AI and web3, from entry level to hard.…",
    "tag": "CTF"
+  },
+  {
+   "id": "lk-373897",
+   "source": "링커리어",
+   "cat": "contest",
+   "title": "2027 코스노리 AI 영상 공모전",
+   "host": "코스노리",
+   "url": "https://linkareer.com/activity/373897",
+   "kind": "접수 마감",
+   "date": "2027-01-29T14:59:59Z",
+   "start": null,
+   "end": "2027-01-29T14:59:59Z",
+   "allDay": true,
+   "meta": [
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "원문 확인"
+    },
+    {
+     "label": "팀 구성",
+     "value": "원문 확인"
+    }
+   ],
+   "summary": "",
+   "tag": null
   },
   {
    "id": "ctf-3538",
@@ -2950,6 +3087,64 @@
    "tag": null
   },
   {
+   "id": "lk-373629",
+   "source": "링커리어",
+   "cat": "contest",
+   "title": "우분투하우스 AI 영상 공모전",
+   "host": "우분투하우스",
+   "url": "https://linkareer.com/activity/373629",
+   "kind": "접수 마감",
+   "date": "2027-03-10T14:59:59Z",
+   "start": null,
+   "end": "2027-03-10T14:59:59Z",
+   "allDay": true,
+   "meta": [
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "원문 확인"
+    },
+    {
+     "label": "팀 구성",
+     "value": "원문 확인"
+    }
+   ],
+   "summary": "",
+   "tag": null
+  },
+  {
+   "id": "lk-373903",
+   "source": "링커리어",
+   "cat": "contest",
+   "title": "우분투하우스 AI영상 공모전",
+   "host": "주식회사 우분투하우스",
+   "url": "https://linkareer.com/activity/373903",
+   "kind": "접수 마감",
+   "date": "2027-03-10T14:59:59Z",
+   "start": null,
+   "end": "2027-03-10T14:59:59Z",
+   "allDay": true,
+   "meta": [
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "원문 확인"
+    },
+    {
+     "label": "팀 구성",
+     "value": "원문 확인"
+    }
+   ],
+   "summary": "",
+   "tag": null
+  },
+  {
    "id": "ctf-3539",
    "source": "CTFtime",
    "cat": "ai",
@@ -3066,6 +3261,43 @@
     }
    ],
    "summary": "A CTF created as a joint effort between Sweden's intelligence organizations: * Swedish Military Intelligence and Security Service (MUST) * Swedish Security Services (SÄPO) * National Defence Radio Establishment (FRA) The CTF will consist of 24 challenges and will be open for 8 hours, between 12:00 and 20:00 local time. The CTF is not a first-blood competiti…",
+   "tag": "CTF"
+  },
+  {
+   "id": "ctf-3565",
+   "source": "CTFtime",
+   "cat": "ai",
+   "title": "VolgaCTF 2027 Qualifier",
+   "host": "VolgaCTF.org",
+   "url": "https://ctftime.org/event/3565/",
+   "kind": "대회일",
+   "date": "2027-03-27T13:00:00Z",
+   "start": "2027-03-27T13:00:00Z",
+   "end": "2027-03-28T13:00:00Z",
+   "allDay": false,
+   "meta": [
+    {
+     "label": "형식",
+     "value": "Jeopardy"
+    },
+    {
+     "label": "진행 방식",
+     "value": "온라인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "누구나"
+    },
+    {
+     "label": "진행 시간",
+     "value": "24시간"
+    },
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    }
+   ],
+   "summary": "VolgaCTF is an international interuniversity cybersecurity competition organised by a group of IT enthusiasts in collaboration with the Institute of Informatics, Mathematics and Electronics of Samara University. VolgaCTF 2027 Qualifier is an online competition. Top teams will be invited to participate in VolgaCTF 2027 Final, which will be held in Samara, Ru…",
    "tag": "CTF"
   }
  ],
