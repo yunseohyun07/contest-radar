@@ -1,148 +1,50 @@
 {
- "updatedAt": "2026-12-29T03:29:30Z",
+ "updatedAt": "2026-12-29T17:03:08Z",
  "sources": {
   "Codeforces": {
    "ok": true,
    "count": 3,
-   "checkedAt": "2026-12-29T03:29:30Z",
-   "lastSuccess": "2026-12-29T03:29:30Z"
+   "checkedAt": "2026-12-29T17:03:08Z",
+   "lastSuccess": "2026-12-29T17:03:08Z"
   },
   "AtCoder": {
    "ok": true,
    "count": 8,
-   "checkedAt": "2026-12-29T03:29:30Z",
-   "lastSuccess": "2026-12-29T03:29:30Z"
+   "checkedAt": "2026-12-29T17:03:08Z",
+   "lastSuccess": "2026-12-29T17:03:08Z"
   },
   "LeetCode": {
    "ok": true,
    "count": 2,
-   "checkedAt": "2026-12-29T03:29:30Z",
-   "lastSuccess": "2026-12-29T03:29:30Z"
+   "checkedAt": "2026-12-29T17:03:08Z",
+   "lastSuccess": "2026-12-29T17:03:08Z"
   },
   "CTFtime": {
    "ok": true,
-   "count": 26,
-   "checkedAt": "2026-12-29T03:29:30Z",
-   "lastSuccess": "2026-12-29T03:29:30Z"
+   "count": 25,
+   "checkedAt": "2026-12-29T17:03:08Z",
+   "lastSuccess": "2026-12-29T17:03:08Z"
   },
   "링커리어": {
    "ok": true,
-   "count": 54,
-   "checkedAt": "2026-12-29T03:29:30Z",
-   "lastSuccess": "2026-12-29T03:29:30Z"
+   "count": 53,
+   "checkedAt": "2026-12-29T17:03:08Z",
+   "lastSuccess": "2026-12-29T17:03:08Z"
   },
   "콘테스트코리아": {
    "ok": true,
    "count": 11,
-   "checkedAt": "2026-12-29T03:29:30Z",
-   "lastSuccess": "2026-12-29T03:29:30Z"
+   "checkedAt": "2026-12-29T17:03:08Z",
+   "lastSuccess": "2026-12-29T17:03:08Z"
   },
   "연례 대회": {
    "ok": true,
    "count": 9,
-   "checkedAt": "2026-12-29T03:29:30Z",
-   "lastSuccess": "2026-12-29T03:29:30Z"
+   "checkedAt": "2026-12-29T17:03:08Z",
+   "lastSuccess": "2026-12-29T17:03:08Z"
   }
  },
  "contests": [
-  {
-   "id": "ctf-3511",
-   "source": "CTFtime",
-   "cat": "ai",
-   "title": "THE FINAL EXPLOIT CTF 2026- QUALIFIERS $5M in prizes",
-   "host": "OxV01D",
-   "url": "https://ctftime.org/event/3511/",
-   "kind": "대회일",
-   "date": "2026-12-29T12:00:00Z",
-   "start": "2026-12-29T12:00:00Z",
-   "end": "2026-12-31T12:00:00Z",
-   "allDay": false,
-   "meta": [
-    {
-     "label": "형식",
-     "value": "Jeopardy"
-    },
-    {
-     "label": "진행 방식",
-     "value": "온라인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "누구나"
-    },
-    {
-     "label": "진행 시간",
-     "value": "2일"
-    },
-    {
-     "label": "상금",
-     "value": "# THE FINAL EXPLOIT 2026 — ONLINE PRIZES **TOP 100 TEAMS • 103 PROFESSIONAL CER…"
-    }
-   ],
-   "summary": "THE FINAL EXPLOIT CTF 2026 ━━━━━━━━━━━━━━━━━━━━━━━━ $5,000,000+ IN VOUCHERS & REWARDS Aiming to deliver the largest voucher pool in the history of CTF competitions, cybersecurity conferences, and hackathons worldwide. ━━━━━━━━━━━━━━━━━━━━━━━━ • $5 MILLION+ in exclusive rewards. • 100+ global sponsors and industry leaders. • 48 hours of real-world cybersecur…",
-   "tag": "CTF"
-  },
-  {
-   "id": "cf-2301",
-   "source": "Codeforces",
-   "cat": "algo",
-   "title": "Good Bye 2026",
-   "host": "Codeforces",
-   "url": "https://codeforces.com/contests/2301",
-   "kind": "대회일",
-   "date": "2026-12-29T14:35:00Z",
-   "start": "2026-12-29T14:35:00Z",
-   "end": "2026-12-29T17:35:00Z",
-   "allDay": false,
-   "meta": [
-    {
-     "label": "진행 시간",
-     "value": "3시간"
-    },
-    {
-     "label": "진행 방식",
-     "value": "온라인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "누구나"
-    },
-    {
-     "label": "팀 구성",
-     "value": "개인"
-    }
-   ],
-   "summary": ""
-  },
-  {
-   "id": "lk-368502",
-   "source": "링커리어",
-   "cat": "contest",
-   "title": "한국벤처투자 '스타트업에 날개를!' 대국민 AI 영상 공모전",
-   "host": "한국벤처투자",
-   "url": "https://linkareer.com/activity/368502",
-   "kind": "접수 마감",
-   "date": "2026-12-29T14:59:59Z",
-   "start": null,
-   "end": "2026-12-29T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null
-  },
   {
    "id": "ctf-3564",
    "source": "CTFtime",
@@ -1001,7 +903,7 @@
    "id": "cf-2307",
    "source": "Codeforces",
    "cat": "algo",
-   "title": "Codeforces Round (Div. 2)",
+   "title": "Codeforces Round 1145 (Div. 2)",
    "host": "Codeforces",
    "url": "https://codeforces.com/contests/2307",
    "kind": "대회일",
@@ -1777,6 +1679,38 @@
    ],
    "summary": "",
    "tag": null
+  },
+  {
+   "id": "cf-2308",
+   "source": "Codeforces",
+   "cat": "algo",
+   "title": "Educational Codeforces Round 198 (Rated for Div. 2)",
+   "host": "Codeforces",
+   "url": "https://codeforces.com/contests/2308",
+   "kind": "대회일",
+   "date": "2027-01-12T14:35:00Z",
+   "start": "2027-01-12T14:35:00Z",
+   "end": "2027-01-12T16:35:00Z",
+   "allDay": false,
+   "meta": [
+    {
+     "label": "진행 시간",
+     "value": "2시간"
+    },
+    {
+     "label": "진행 방식",
+     "value": "온라인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "누구나 (Div. 2)"
+    },
+    {
+     "label": "팀 구성",
+     "value": "개인"
+    }
+   ],
+   "summary": ""
   },
   {
    "id": "ctf-3514",
