@@ -1,47 +1,47 @@
 {
- "updatedAt": "2026-12-28T19:54:59Z",
+ "updatedAt": "2026-12-29T03:29:30Z",
  "sources": {
   "Codeforces": {
    "ok": true,
    "count": 3,
-   "checkedAt": "2026-12-28T19:54:59Z",
-   "lastSuccess": "2026-12-28T19:54:59Z"
+   "checkedAt": "2026-12-29T03:29:30Z",
+   "lastSuccess": "2026-12-29T03:29:30Z"
   },
   "AtCoder": {
    "ok": true,
    "count": 8,
-   "checkedAt": "2026-12-28T19:54:59Z",
-   "lastSuccess": "2026-12-28T19:54:59Z"
+   "checkedAt": "2026-12-29T03:29:30Z",
+   "lastSuccess": "2026-12-29T03:29:30Z"
   },
   "LeetCode": {
    "ok": true,
    "count": 2,
-   "checkedAt": "2026-12-28T19:54:59Z",
-   "lastSuccess": "2026-12-28T19:54:59Z"
+   "checkedAt": "2026-12-29T03:29:30Z",
+   "lastSuccess": "2026-12-29T03:29:30Z"
   },
   "CTFtime": {
    "ok": true,
    "count": 26,
-   "checkedAt": "2026-12-28T19:54:59Z",
-   "lastSuccess": "2026-12-28T19:54:59Z"
+   "checkedAt": "2026-12-29T03:29:30Z",
+   "lastSuccess": "2026-12-29T03:29:30Z"
   },
   "링커리어": {
    "ok": true,
-   "count": 53,
-   "checkedAt": "2026-12-28T19:54:59Z",
-   "lastSuccess": "2026-12-28T19:54:59Z"
+   "count": 54,
+   "checkedAt": "2026-12-29T03:29:30Z",
+   "lastSuccess": "2026-12-29T03:29:30Z"
   },
   "콘테스트코리아": {
    "ok": true,
-   "count": 10,
-   "checkedAt": "2026-12-28T19:54:59Z",
-   "lastSuccess": "2026-12-28T19:54:59Z"
+   "count": 11,
+   "checkedAt": "2026-12-29T03:29:30Z",
+   "lastSuccess": "2026-12-29T03:29:30Z"
   },
   "연례 대회": {
    "ok": true,
    "count": 9,
-   "checkedAt": "2026-12-28T19:54:59Z",
-   "lastSuccess": "2026-12-28T19:54:59Z"
+   "checkedAt": "2026-12-29T03:29:30Z",
+   "lastSuccess": "2026-12-29T03:29:30Z"
   }
  },
  "contests": [
@@ -384,12 +384,12 @@
    "tag": "AI"
   },
   {
-   "id": "lk-373896",
-   "source": "링커리어",
+   "id": "ck-202612280001",
+   "source": "콘테스트코리아",
    "cat": "contest",
    "title": "[국립경국대학교] 2027 AI 활용 융합인문 연구캠프 참가자 모집",
    "host": "국립경국대학교",
-   "url": "https://linkareer.com/activity/373896",
+   "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612280001",
    "kind": "접수 마감",
    "date": "2026-12-31T14:59:59Z",
    "start": null,
@@ -397,11 +397,15 @@
    "allDay": true,
    "meta": [
     {
-     "label": "상금",
+     "label": "참가 대상",
+     "value": "대학생"
+    },
+    {
+     "label": "참가비",
      "value": "원문 확인"
     },
     {
-     "label": "참가 자격",
+     "label": "상금",
      "value": "원문 확인"
     },
     {
@@ -410,7 +414,24 @@
     }
    ],
    "summary": "",
-   "tag": null
+   "tag": null,
+   "timeline": [
+    {
+     "label": "접수",
+     "start": "2026-12-27T15:00:00Z",
+     "end": "2026-12-31T14:59:59Z"
+    },
+    {
+     "label": "심사",
+     "start": "2026-12-27T15:00:00Z",
+     "end": "2026-12-31T14:59:59Z"
+    },
+    {
+     "label": "발표",
+     "start": "2026-12-30T15:00:00Z",
+     "end": "2026-12-31T14:59:59Z"
+    }
+   ]
   },
   {
    "id": "lk-373174",
@@ -2044,6 +2065,35 @@
    "title": "2026-2027년 강원국제개발협력센터 SDGs 사진 공모전「물의 증언」",
    "host": "강원국제개발협력센터",
    "url": "https://linkareer.com/activity/371896",
+   "kind": "접수 마감",
+   "date": "2027-01-17T14:59:59Z",
+   "start": null,
+   "end": "2027-01-17T14:59:59Z",
+   "allDay": true,
+   "meta": [
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "원문 확인"
+    },
+    {
+     "label": "팀 구성",
+     "value": "원문 확인"
+    }
+   ],
+   "summary": "",
+   "tag": null
+  },
+  {
+   "id": "lk-374112",
+   "source": "링커리어",
+   "cat": "contest",
+   "title": "대구국제개발협력센터 2026 대구·경북 SDGs 영상공모전",
+   "host": "대국국제개발협력센터",
+   "url": "https://linkareer.com/activity/374112",
    "kind": "접수 마감",
    "date": "2027-01-17T14:59:59Z",
    "start": null,

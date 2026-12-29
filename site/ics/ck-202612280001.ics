@@ -8,14 +8,16 @@ X-WR-TIMEZONE:Asia/Seoul
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:lk-373896@contest-radar
-DTSTAMP:20261228T195459Z
+UID:ck-202612280001@contest-radar
+DTSTAMP:20261229T032930Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:[접수 마감] [국립경국대학교] 2027 AI 활용 융합인
  문 연구캠프 참가자 모집
-URL:https://linkareer.com/activity/373896
-DESCRIPTION:국립경국대학교\nhttps://linkareer.com/activity/373896
+URL:https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=0303100
+ 01&str_no=202612280001
+DESCRIPTION:국립경국대학교\nhttps://www.contestkorea.com/sub/view.
+ php?int_gbn=1&Txt_bcode=030310001&str_no=202612280001
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D
