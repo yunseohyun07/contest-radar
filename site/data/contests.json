@@ -1,145 +1,50 @@
 {
- "updatedAt": "2026-12-30T01:46:39Z",
+ "updatedAt": "2026-12-30T19:21:39Z",
  "sources": {
   "Codeforces": {
    "ok": true,
    "count": 3,
-   "checkedAt": "2026-12-30T01:46:39Z",
-   "lastSuccess": "2026-12-30T01:46:39Z"
+   "checkedAt": "2026-12-30T19:21:39Z",
+   "lastSuccess": "2026-12-30T19:21:39Z"
   },
   "AtCoder": {
    "ok": true,
    "count": 8,
-   "checkedAt": "2026-12-30T01:46:39Z",
-   "lastSuccess": "2026-12-30T01:46:39Z"
+   "checkedAt": "2026-12-30T19:21:39Z",
+   "lastSuccess": "2026-12-30T19:21:39Z"
   },
   "LeetCode": {
    "ok": true,
    "count": 2,
-   "checkedAt": "2026-12-30T01:46:39Z",
-   "lastSuccess": "2026-12-30T01:46:39Z"
+   "checkedAt": "2026-12-30T19:21:39Z",
+   "lastSuccess": "2026-12-30T19:21:39Z"
   },
   "CTFtime": {
    "ok": true,
-   "count": 25,
-   "checkedAt": "2026-12-30T01:46:39Z",
-   "lastSuccess": "2026-12-30T01:46:39Z"
+   "count": 24,
+   "checkedAt": "2026-12-30T19:21:39Z",
+   "lastSuccess": "2026-12-30T19:21:39Z"
   },
   "링커리어": {
    "ok": true,
-   "count": 52,
-   "checkedAt": "2026-12-30T01:46:39Z",
-   "lastSuccess": "2026-12-30T01:46:39Z"
+   "count": 51,
+   "checkedAt": "2026-12-30T19:21:39Z",
+   "lastSuccess": "2026-12-30T19:21:39Z"
   },
   "콘테스트코리아": {
    "ok": true,
    "count": 11,
-   "checkedAt": "2026-12-30T01:46:39Z",
-   "lastSuccess": "2026-12-30T01:46:39Z"
+   "checkedAt": "2026-12-30T19:21:39Z",
+   "lastSuccess": "2026-12-30T19:21:39Z"
   },
   "연례 대회": {
    "ok": true,
    "count": 9,
-   "checkedAt": "2026-12-30T01:46:39Z",
-   "lastSuccess": "2026-12-30T01:46:39Z"
+   "checkedAt": "2026-12-30T19:21:39Z",
+   "lastSuccess": "2026-12-30T19:21:39Z"
   }
  },
  "contests": [
-  {
-   "id": "ctf-3564",
-   "source": "CTFtime",
-   "cat": "ai",
-   "title": "RedRoom",
-   "host": "Securinets_ISITCom",
-   "url": "https://ctftime.org/event/3564/",
-   "kind": "대회일",
-   "date": "2026-12-30T13:00:00Z",
-   "start": "2026-12-30T13:00:00Z",
-   "end": "2026-12-31T13:00:00Z",
-   "allDay": false,
-   "meta": [
-    {
-     "label": "형식",
-     "value": "Attack-Defense"
-    },
-    {
-     "label": "진행 방식",
-     "value": "오프라인 · Tunisia, Sousse"
-    },
-    {
-     "label": "참가 자격",
-     "value": "Casual"
-    },
-    {
-     "label": "진행 시간",
-     "value": "24시간"
-    },
-    {
-     "label": "상금",
-     "value": "Cash prizes, cybersecurity certifications, and sponsor-provided rewards. Detail…"
-    }
-   ],
-   "summary": "REDROOM is a 21-hour, on-site, team-based cybersecurity competition held on 30–31 January 2027 at Annexe ISITCom, Hammam Sousse, Tunisia. Teams of three participants compete through offensive and defensive cybersecurity challenges. The competition features Attack & Defence, where teams protect their own server instances while attacking opponents' infrastruc…",
-   "tag": "CTF"
-  },
-  {
-   "id": "lk-371712",
-   "source": "링커리어",
-   "cat": "contest",
-   "title": "AI 영상 공모전 - 도보고 드라마 어워즈 2027 (총상금 3만 달러)",
-   "host": "Dobogo (Fana AI)",
-   "url": "https://linkareer.com/activity/371712",
-   "kind": "접수 마감",
-   "date": "2026-12-30T14:59:59Z",
-   "start": null,
-   "end": "2026-12-30T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null
-  },
-  {
-   "id": "lk-371697",
-   "source": "링커리어",
-   "cat": "contest",
-   "title": "AI 영상 공모전 - 도보고 드라마 어워즈 2027 (총상금 3만 달러)",
-   "host": "Fanaai",
-   "url": "https://linkareer.com/activity/371697",
-   "kind": "접수 마감",
-   "date": "2026-12-30T14:59:59Z",
-   "start": null,
-   "end": "2026-12-30T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null
-  },
   {
    "id": "lk-358358",
    "source": "링커리어",
@@ -681,6 +586,35 @@
    "summary": ""
   },
   {
+   "id": "lk-374514",
+   "source": "링커리어",
+   "cat": "ai",
+   "title": "2027년 인문사회·예체능 AI 아이디어 경진대회",
+   "host": "주식회사 휘테커",
+   "url": "https://linkareer.com/activity/374514",
+   "kind": "접수 마감",
+   "date": "2027-01-03T14:59:59Z",
+   "start": null,
+   "end": "2027-01-03T14:59:59Z",
+   "allDay": true,
+   "meta": [
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "원문 확인"
+    },
+    {
+     "label": "팀 구성",
+     "value": "원문 확인"
+    }
+   ],
+   "summary": "",
+   "tag": "AI"
+  },
+  {
    "id": "ck-202612220042",
    "source": "콘테스트코리아",
    "cat": "hack",
@@ -779,35 +713,6 @@
      "end": "2027-01-29T14:59:59Z"
     }
    ]
-  },
-  {
-   "id": "lk-373954",
-   "source": "링커리어",
-   "cat": "ai",
-   "title": "[모집] 2026 AI X Solution 로컬창업 IR경진대회 참가팀 모집",
-   "host": "국립공주대학교 앵커사업단",
-   "url": "https://linkareer.com/activity/373954",
-   "kind": "접수 마감",
-   "date": "2027-01-04T14:59:59Z",
-   "start": null,
-   "end": "2027-01-04T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": "AI"
   },
   {
    "id": "cf-2306",
@@ -1417,6 +1322,35 @@
    "tag": null
   },
   {
+   "id": "lk-373954",
+   "source": "링커리어",
+   "cat": "ai",
+   "title": "[모집] 2026 AI X Solution 로컬창업 IR경진대회 참가팀 모집",
+   "host": "국립공주대학교 앵커사업단",
+   "url": "https://linkareer.com/activity/373954",
+   "kind": "접수 마감",
+   "date": "2027-01-10T14:59:59Z",
+   "start": null,
+   "end": "2027-01-10T14:59:59Z",
+   "allDay": true,
+   "meta": [
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "원문 확인"
+    },
+    {
+     "label": "팀 구성",
+     "value": "원문 확인"
+    }
+   ],
+   "summary": "",
+   "tag": "AI"
+  },
+  {
    "id": "lk-355997",
    "source": "링커리어",
    "cat": "contest",
@@ -1743,7 +1677,7 @@
     },
     {
      "label": "상금",
-     "value": "원문 확인"
+     "value": "TBA Infra sponsored by goo.gle/ctfsponsorship"
     }
    ],
    "summary": "JordanSec CTF 2027 | Online Qualifiers Get ready for JordanSec CTF, an international cybersecurity competition organized by JordanSec, Jordan's #1 cybersecurity team. Experience challenging real-world scenarios, realistic attack simulations, and advanced challenges designed to push your skills to the limit. Compete against teams worldwide for massive cash p…",
@@ -2773,10 +2707,10 @@
     },
     {
      "label": "상금",
-     "value": "Due to this is our first year running the event, there will be no prizes. Certi…"
+     "value": "As this is our first year running the event, there will be no prizes. Certifica…"
     }
    ],
-   "summary": "HackYCTF is not a beginner friendly CTF. It is designed for experienced & skilled players to enhance their skills. As so, AI/LLMs of any kind is banned with our own anti-cheat measures, and any decision (e.g. bans) from the organiser is final. There are a few easy challenges to get you started, but most of the board is medium, hard and insane challenges. Di…",
+   "summary": "HackYCTF is not a beginner friendly CTF. It is designed for experienced & skilled players to enhance their skills. As such, AI/LLMs of any kind is banned with our own anti-cheat measures, and any decision (e.g. bans) from the organiser is final. There are a few easy challenges to get you started, but most of the board is medium, hard and insane challenges.…",
    "tag": "CTF"
   },
   {
