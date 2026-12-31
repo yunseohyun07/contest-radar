@@ -7,14 +7,17 @@ X-WR-TIMEZONE:Asia/Seoul
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:lk-374514@contest-radar
-DTSTAMP:20261231T013012Z
+UID:ck-202612300007@contest-radar
+DTSTAMP:20261231T170346Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:[접수 마감] 2027년 인문사회·예체능 AI 아이디어 
  경진대회
-URL:https://linkareer.com/activity/374514
-DESCRIPTION:주식회사 휘테커\nhttps://linkareer.com/activity/374514
+URL:https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=0314100
+ 01&str_no=202612300007
+DESCRIPTION:국립창원대학교 DRIVE 부트캠프사업단\nhttps://ww
+ w.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=2026
+ 12300007
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P3D

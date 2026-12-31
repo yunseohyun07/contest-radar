@@ -1,324 +1,50 @@
 {
- "updatedAt": "2026-12-31T01:30:12Z",
+ "updatedAt": "2026-12-31T17:03:46Z",
  "sources": {
   "Codeforces": {
    "ok": true,
    "count": 3,
-   "checkedAt": "2026-12-31T01:30:12Z",
-   "lastSuccess": "2026-12-31T01:30:12Z"
+   "checkedAt": "2026-12-31T17:03:46Z",
+   "lastSuccess": "2026-12-31T17:03:46Z"
   },
   "AtCoder": {
    "ok": true,
    "count": 8,
-   "checkedAt": "2026-12-31T01:30:12Z",
-   "lastSuccess": "2026-12-31T01:30:12Z"
+   "checkedAt": "2026-12-31T17:03:46Z",
+   "lastSuccess": "2026-12-31T17:03:46Z"
   },
   "LeetCode": {
    "ok": true,
    "count": 2,
-   "checkedAt": "2026-12-31T01:30:12Z",
-   "lastSuccess": "2026-12-31T01:30:12Z"
+   "checkedAt": "2026-12-31T17:03:46Z",
+   "lastSuccess": "2026-12-31T17:03:46Z"
   },
   "CTFtime": {
    "ok": true,
    "count": 24,
-   "checkedAt": "2026-12-31T01:30:12Z",
-   "lastSuccess": "2026-12-31T01:30:12Z"
+   "checkedAt": "2026-12-31T17:03:46Z",
+   "lastSuccess": "2026-12-31T17:03:46Z"
   },
   "링커리어": {
    "ok": true,
-   "count": 51,
-   "checkedAt": "2026-12-31T01:30:12Z",
-   "lastSuccess": "2026-12-31T01:30:12Z"
+   "count": 45,
+   "checkedAt": "2026-12-31T17:03:46Z",
+   "lastSuccess": "2026-12-31T17:03:46Z"
   },
   "콘테스트코리아": {
    "ok": true,
-   "count": 12,
-   "checkedAt": "2026-12-31T01:30:12Z",
-   "lastSuccess": "2026-12-31T01:30:12Z"
+   "count": 11,
+   "checkedAt": "2026-12-31T17:03:46Z",
+   "lastSuccess": "2026-12-31T17:03:46Z"
   },
   "연례 대회": {
    "ok": true,
    "count": 9,
-   "checkedAt": "2026-12-31T01:30:12Z",
-   "lastSuccess": "2026-12-31T01:30:12Z"
+   "checkedAt": "2026-12-31T17:03:46Z",
+   "lastSuccess": "2026-12-31T17:03:46Z"
   }
  },
  "contests": [
-  {
-   "id": "lk-358358",
-   "source": "링커리어",
-   "cat": "contest",
-   "title": "2026 AI 플레이 콘텐츠 제작 공모전 공모전",
-   "host": "중앙대학교",
-   "url": "https://linkareer.com/activity/358358",
-   "kind": "접수 마감",
-   "date": "2026-12-31T14:59:59Z",
-   "start": null,
-   "end": "2026-12-31T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null
-  },
-  {
-   "id": "lk-368880",
-   "source": "링커리어",
-   "cat": "ai",
-   "title": "2026 AMT 크리스마스 AI 음악 챌린지 – 신나는 크리스마스",
-   "host": "프롬프트뱅크",
-   "url": "https://linkareer.com/activity/368880",
-   "kind": "접수 마감",
-   "date": "2026-12-31T14:59:59Z",
-   "start": null,
-   "end": "2026-12-31T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": "AI"
-  },
-  {
-   "id": "lk-374092",
-   "source": "링커리어",
-   "cat": "contest",
-   "title": "AI로 여는 새로운 건축의 상상",
-   "host": "한국여성건축가협회",
-   "url": "https://linkareer.com/activity/374092",
-   "kind": "접수 마감",
-   "date": "2026-12-31T14:59:59Z",
-   "start": null,
-   "end": "2026-12-31T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null
-  },
-  {
-   "id": "lk-363354",
-   "source": "링커리어",
-   "cat": "contest",
-   "title": "[SCENE] 2026 SCENE AI·실사 웹드라마 공모전",
-   "host": "SCENE",
-   "url": "https://linkareer.com/activity/363354",
-   "kind": "접수 마감",
-   "date": "2026-12-31T14:59:59Z",
-   "start": null,
-   "end": "2026-12-31T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null
-  },
-  {
-   "id": "lk-371007",
-   "source": "링커리어",
-   "cat": "ai",
-   "title": "[교육부] AI 온이음 DREAM 챌린지 - AI 경진대회",
-   "host": "교육부",
-   "url": "https://linkareer.com/activity/371007",
-   "kind": "접수 마감",
-   "date": "2026-12-31T14:59:59Z",
-   "start": null,
-   "end": "2026-12-31T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": "AI"
-  },
-  {
-   "id": "ck-202612280001",
-   "source": "콘테스트코리아",
-   "cat": "contest",
-   "title": "[국립경국대학교] 2027 AI 활용 융합인문 연구캠프 참가자 모집",
-   "host": "국립경국대학교",
-   "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612280001",
-   "kind": "접수 마감",
-   "date": "2026-12-31T14:59:59Z",
-   "start": null,
-   "end": "2026-12-31T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "참가 대상",
-     "value": "대학생"
-    },
-    {
-     "label": "참가비",
-     "value": "원문 확인"
-    },
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null,
-   "timeline": [
-    {
-     "label": "접수",
-     "start": "2026-12-27T15:00:00Z",
-     "end": "2026-12-31T14:59:59Z"
-    },
-    {
-     "label": "심사",
-     "start": "2026-12-27T15:00:00Z",
-     "end": "2026-12-31T14:59:59Z"
-    },
-    {
-     "label": "발표",
-     "start": "2026-12-30T15:00:00Z",
-     "end": "2026-12-31T14:59:59Z"
-    }
-   ]
-  },
-  {
-   "id": "lk-373174",
-   "source": "링커리어",
-   "cat": "contest",
-   "title": "[남서울대학교] AI로 그리는 ODA 홍보 포스터 공모전",
-   "host": "남서울대학교 교양대학",
-   "url": "https://linkareer.com/activity/373174",
-   "kind": "접수 마감",
-   "date": "2026-12-31T14:59:59Z",
-   "start": null,
-   "end": "2026-12-31T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null
-  },
-  {
-   "id": "ck-202608270057",
-   "source": "콘테스트코리아",
-   "cat": "contest",
-   "title": "제32회 도시연구세미나 발표공모 - AI와 도시",
-   "host": "인천연구원",
-   "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202608270057",
-   "kind": "접수 마감",
-   "date": "2026-12-31T14:59:59Z",
-   "start": null,
-   "end": "2026-12-31T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "참가 대상",
-     "value": "대학원생"
-    },
-    {
-     "label": "참가비",
-     "value": "원문 확인"
-    },
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": null,
-   "timeline": [
-    {
-     "label": "접수",
-     "start": "2026-09-30T15:00:00Z",
-     "end": "2026-12-31T14:59:59Z"
-    },
-    {
-     "label": "심사",
-     "start": "2026-12-31T15:00:00Z",
-     "end": "2027-01-11T14:59:59Z"
-    },
-    {
-     "label": "발표",
-     "start": "2027-01-10T15:00:00Z",
-     "end": "2027-01-11T14:59:59Z"
-    }
-   ]
-  },
   {
    "id": "lk-370697",
    "source": "링커리어",
@@ -586,12 +312,12 @@
    "summary": ""
   },
   {
-   "id": "lk-374514",
-   "source": "링커리어",
+   "id": "ck-202612300007",
+   "source": "콘테스트코리아",
    "cat": "ai",
    "title": "2027년 인문사회·예체능 AI 아이디어 경진대회",
-   "host": "주식회사 휘테커",
-   "url": "https://linkareer.com/activity/374514",
+   "host": "국립창원대학교 DRIVE 부트캠프사업단",
+   "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202612300007",
    "kind": "접수 마감",
    "date": "2027-01-03T14:59:59Z",
    "start": null,
@@ -599,11 +325,15 @@
    "allDay": true,
    "meta": [
     {
-     "label": "상금",
+     "label": "참가 대상",
+     "value": "대학생"
+    },
+    {
+     "label": "참가비",
      "value": "원문 확인"
     },
     {
-     "label": "참가 자격",
+     "label": "상금",
      "value": "원문 확인"
     },
     {
@@ -612,7 +342,19 @@
     }
    ],
    "summary": "",
-   "tag": "AI"
+   "tag": "AI",
+   "timeline": [
+    {
+     "label": "접수",
+     "start": "2026-12-27T15:00:00Z",
+     "end": "2027-01-03T14:59:59Z"
+    },
+    {
+     "label": "발표",
+     "start": "2027-01-14T15:00:00Z",
+     "end": "2027-01-15T14:59:59Z"
+    }
+   ]
   },
   {
    "id": "ck-202612220042",
@@ -2525,6 +2267,35 @@
    "tag": null
   },
   {
+   "id": "lk-374790",
+   "source": "링커리어",
+   "cat": "contest",
+   "title": "[피자먹다] 생성형 AI 영상 공모전 1인 피자 과거시험",
+   "host": "㈜피자이노베이션",
+   "url": "https://linkareer.com/activity/374790",
+   "kind": "접수 마감",
+   "date": "2027-01-31T14:59:59Z",
+   "start": null,
+   "end": "2027-01-31T14:59:59Z",
+   "allDay": true,
+   "meta": [
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "원문 확인"
+    },
+    {
+     "label": "팀 구성",
+     "value": "원문 확인"
+    }
+   ],
+   "summary": "",
+   "tag": null
+  },
+  {
    "id": "ck-202612270001",
    "source": "콘테스트코리아",
    "cat": "ai",
@@ -2901,7 +2672,7 @@
     },
     {
      "label": "상금",
-     "value": "원문 확인"
+     "value": "1st Place: CyberHx Pentest Lab voucher $100, 1x kWAPTA Exam Vouchers (Worth $75…"
     }
    ],
    "summary": "FluffyOtterCTF will be hosting its inaugural season in 2027! The FluffyOtter team, along with its otter overlords, is delighted to welcome you to a weekend of hack-ing, rev-ing and pwn-ing! The organising team was brought together by shared goals of improving opportunities and accessibility for the world’s youth in cybersecurity and tech-related industries.…",
