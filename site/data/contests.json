@@ -1,47 +1,47 @@
 {
- "updatedAt": "2026-12-30T19:21:39Z",
+ "updatedAt": "2026-12-31T01:30:12Z",
  "sources": {
   "Codeforces": {
    "ok": true,
    "count": 3,
-   "checkedAt": "2026-12-30T19:21:39Z",
-   "lastSuccess": "2026-12-30T19:21:39Z"
+   "checkedAt": "2026-12-31T01:30:12Z",
+   "lastSuccess": "2026-12-31T01:30:12Z"
   },
   "AtCoder": {
    "ok": true,
    "count": 8,
-   "checkedAt": "2026-12-30T19:21:39Z",
-   "lastSuccess": "2026-12-30T19:21:39Z"
+   "checkedAt": "2026-12-31T01:30:12Z",
+   "lastSuccess": "2026-12-31T01:30:12Z"
   },
   "LeetCode": {
    "ok": true,
    "count": 2,
-   "checkedAt": "2026-12-30T19:21:39Z",
-   "lastSuccess": "2026-12-30T19:21:39Z"
+   "checkedAt": "2026-12-31T01:30:12Z",
+   "lastSuccess": "2026-12-31T01:30:12Z"
   },
   "CTFtime": {
    "ok": true,
    "count": 24,
-   "checkedAt": "2026-12-30T19:21:39Z",
-   "lastSuccess": "2026-12-30T19:21:39Z"
+   "checkedAt": "2026-12-31T01:30:12Z",
+   "lastSuccess": "2026-12-31T01:30:12Z"
   },
   "링커리어": {
    "ok": true,
    "count": 51,
-   "checkedAt": "2026-12-30T19:21:39Z",
-   "lastSuccess": "2026-12-30T19:21:39Z"
+   "checkedAt": "2026-12-31T01:30:12Z",
+   "lastSuccess": "2026-12-31T01:30:12Z"
   },
   "콘테스트코리아": {
    "ok": true,
-   "count": 11,
-   "checkedAt": "2026-12-30T19:21:39Z",
-   "lastSuccess": "2026-12-30T19:21:39Z"
+   "count": 12,
+   "checkedAt": "2026-12-31T01:30:12Z",
+   "lastSuccess": "2026-12-31T01:30:12Z"
   },
   "연례 대회": {
    "ok": true,
    "count": 9,
-   "checkedAt": "2026-12-30T19:21:39Z",
-   "lastSuccess": "2026-12-30T19:21:39Z"
+   "checkedAt": "2026-12-31T01:30:12Z",
+   "lastSuccess": "2026-12-31T01:30:12Z"
   }
  },
  "contests": [
@@ -2119,6 +2119,56 @@
    ],
    "summary": "",
    "tag": null
+  },
+  {
+   "id": "ck-202612220041",
+   "source": "콘테스트코리아",
+   "cat": "hack",
+   "title": "제 1회 키움증권 AI 트레이딩 에이전트 해커톤",
+   "host": "키움증권",
+   "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612220041",
+   "kind": "접수 마감",
+   "date": "2027-01-22T14:59:59Z",
+   "start": null,
+   "end": "2027-01-22T14:59:59Z",
+   "allDay": true,
+   "meta": [
+    {
+     "label": "참가 대상",
+     "value": "대학생, 대학원생"
+    },
+    {
+     "label": "참가비",
+     "value": "원문 확인"
+    },
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    },
+    {
+     "label": "팀 구성",
+     "value": "원문 확인"
+    }
+   ],
+   "summary": "",
+   "tag": null,
+   "timeline": [
+    {
+     "label": "접수",
+     "start": "2026-12-16T15:00:00Z",
+     "end": "2027-01-22T14:59:59Z"
+    },
+    {
+     "label": "심사",
+     "start": "2027-01-24T15:00:00Z",
+     "end": "2027-02-26T14:59:59Z"
+    },
+    {
+     "label": "발표",
+     "start": "2027-02-25T15:00:00Z",
+     "end": "2027-02-26T14:59:59Z"
+    }
+   ]
   },
   {
    "id": "ctf-3545",
