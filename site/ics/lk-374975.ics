@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//contest-radar//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:목업 말고 실제 이체까지! 금융 AI 해커톤 참
+ 가자 모집 [Bank in Terminal]
+X-WR-TIMEZONE:Asia/Seoul
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:lk-374975@contest-radar
+DTSTAMP:20270101T171356Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:[접수 마감] 목업 말고 실제 이체까지! 금융 AI 해
+ 커톤 참가자 모집 [Bank in Terminal]
+URL:https://linkareer.com/activity/374975
+DESCRIPTION:(주)스위그\nhttps://linkareer.com/activity/374975
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:3일 전: 목업 말고 실제 이체까지! 금융 AI 해커
+ 톤 참가자 모집 [Bank in Terminal]
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:하루 전: 목업 말고 실제 이체까지! 금융 AI 해
+ 커톤 참가자 모집 [Bank in Terminal]
+END:VALARM
+END:VEVENT
+END:VCALENDAR

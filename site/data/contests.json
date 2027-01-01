@@ -1,79 +1,50 @@
 {
- "updatedAt": "2027-01-01T01:47:39Z",
+ "updatedAt": "2027-01-01T17:13:56Z",
  "sources": {
   "Codeforces": {
    "ok": true,
    "count": 3,
-   "checkedAt": "2027-01-01T01:47:39Z",
-   "lastSuccess": "2027-01-01T01:47:39Z"
+   "checkedAt": "2027-01-01T17:13:56Z",
+   "lastSuccess": "2027-01-01T17:13:56Z"
   },
   "AtCoder": {
    "ok": true,
    "count": 8,
-   "checkedAt": "2027-01-01T01:47:39Z",
-   "lastSuccess": "2027-01-01T01:47:39Z"
+   "checkedAt": "2027-01-01T17:13:56Z",
+   "lastSuccess": "2027-01-01T17:13:56Z"
   },
   "LeetCode": {
    "ok": true,
    "count": 2,
-   "checkedAt": "2027-01-01T01:47:39Z",
-   "lastSuccess": "2027-01-01T01:47:39Z"
+   "checkedAt": "2027-01-01T17:13:56Z",
+   "lastSuccess": "2027-01-01T17:13:56Z"
   },
   "CTFtime": {
    "ok": true,
    "count": 24,
-   "checkedAt": "2027-01-01T01:47:39Z",
-   "lastSuccess": "2027-01-01T01:47:39Z"
+   "checkedAt": "2027-01-01T17:13:56Z",
+   "lastSuccess": "2027-01-01T17:13:56Z"
   },
   "링커리어": {
    "ok": true,
    "count": 45,
-   "checkedAt": "2027-01-01T01:47:39Z",
-   "lastSuccess": "2027-01-01T01:47:39Z"
+   "checkedAt": "2027-01-01T17:13:56Z",
+   "lastSuccess": "2027-01-01T17:13:56Z"
   },
   "콘테스트코리아": {
    "ok": true,
    "count": 11,
-   "checkedAt": "2027-01-01T01:47:39Z",
-   "lastSuccess": "2027-01-01T01:47:39Z"
+   "checkedAt": "2027-01-01T17:13:56Z",
+   "lastSuccess": "2027-01-01T17:13:56Z"
   },
   "연례 대회": {
    "ok": true,
    "count": 9,
-   "checkedAt": "2027-01-01T01:47:39Z",
-   "lastSuccess": "2027-01-01T01:47:39Z"
+   "checkedAt": "2027-01-01T17:13:56Z",
+   "lastSuccess": "2027-01-01T17:13:56Z"
   }
  },
  "contests": [
-  {
-   "id": "lk-370697",
-   "source": "링커리어",
-   "cat": "ai",
-   "title": "[총상금 140만원!] AI 실무 역량도 쌓고 수상경력도 얻자! 2027년 AI 직무 실무 과제 경진대회",
-   "host": "우석대학교",
-   "url": "https://linkareer.com/activity/370697",
-   "kind": "접수 마감",
-   "date": "2027-01-01T14:59:59Z",
-   "start": null,
-   "end": "2027-01-01T14:59:59Z",
-   "allDay": true,
-   "meta": [
-    {
-     "label": "상금",
-     "value": "원문 확인"
-    },
-    {
-     "label": "참가 자격",
-     "value": "원문 확인"
-    },
-    {
-     "label": "팀 구성",
-     "value": "원문 확인"
-    }
-   ],
-   "summary": "",
-   "tag": "AI"
-  },
   {
    "id": "atc-abc491",
    "source": "AtCoder",
@@ -1099,6 +1070,35 @@
    "title": "[청년 콘텐츠 공모전] 《인간인 줄 알았는데, AI였습니다.》",
    "host": "루프웍스",
    "url": "https://linkareer.com/activity/355997",
+   "kind": "접수 마감",
+   "date": "2027-01-10T14:59:59Z",
+   "start": null,
+   "end": "2027-01-10T14:59:59Z",
+   "allDay": true,
+   "meta": [
+    {
+     "label": "상금",
+     "value": "원문 확인"
+    },
+    {
+     "label": "참가 자격",
+     "value": "원문 확인"
+    },
+    {
+     "label": "팀 구성",
+     "value": "원문 확인"
+    }
+   ],
+   "summary": "",
+   "tag": null
+  },
+  {
+   "id": "lk-374975",
+   "source": "링커리어",
+   "cat": "hack",
+   "title": "목업 말고 실제 이체까지! 금융 AI 해커톤 참가자 모집 [Bank in Terminal]",
+   "host": "(주)스위그",
+   "url": "https://linkareer.com/activity/374975",
    "kind": "접수 마감",
    "date": "2027-01-10T14:59:59Z",
    "start": null,
